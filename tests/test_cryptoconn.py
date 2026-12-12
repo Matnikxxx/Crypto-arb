@@ -277,9 +277,10 @@ def test_okx_snapshot_delta_sequence_and_checksum():
         run(p.handle(okx_msg("update", [], [], 99, 100), f))
     p3, f3 = OKX({"BTC/USDT": {"id": "BTC-USDT"}}), Feed()                # live behaviour: snapshot checksum 0 = not provided
     run(p3.handle(okx_msg("snapshot", [["100", "1", "0", "1"]], [["101", "1", "0", "1"]], -1, 10, 0), f3))
+    run(p3.handle(okx_msg("update", [["100", "2", "0", "1"]], [], 10, 11, 0), f3))   # checksum 0 = not provided
     assert "checksum_fail" not in f3.c
-    with pytest.raises(ResyncNeeded):                                    # ...but a bad checksum on an UPDATE is fatal
-        run(p3.handle(okx_msg("update", [["100", "2", "0", "1"]], [], 10, 11, 777), f3))
+    with pytest.raises(ResyncNeeded):                                    # a real but wrong checksum is still fatal
+        run(p3.handle(okx_msg("update", [["100", "3", "0", "1"]], [], 11, 12, 777), f3))
     p2, f2 = OKX({"BTC/USDT": {"id": "BTC-USDT"}}), Feed()
     with pytest.raises(ResyncNeeded):                                    # bad checksum
         run(p2.handle(okx_msg("snapshot", [["100", "1", "0", "1"]], [["101", "1", "0", "1"]], -1, 10, 12345), f2))   # nonzero => verified

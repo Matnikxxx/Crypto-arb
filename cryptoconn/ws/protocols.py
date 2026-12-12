@@ -180,8 +180,8 @@ class OKX(Base):
                 for x in d["asks"]:
                     book.set("a", x[0], x[1])
             self.seq[sym] = int(d["seqId"])
-            # observed live: the initial snapshot carries checksum 0 (none); updates carry real CRC32s
-            if "checksum" in d and not (m["action"] == "snapshot" and int(d["checksum"]) == 0):
+            # observed live: this channel sends checksum 0 on snapshots AND updates, so 0 means "none"; seqId continuity still guards the book
+            if int(d.get("checksum") or 0) != 0:
                 if okx_checksum(book) != int(d["checksum"]):
                     feed.count("checksum_fail")
                     if feed.counters.get("checksum_fail") <= 2:
