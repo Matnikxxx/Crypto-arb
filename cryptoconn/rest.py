@@ -96,8 +96,11 @@ class RestClient:
                               _f((lim.get("price") or {}).get("min")), _f(m.get("maker")), _f(m.get("taker")), m.get("info") or {}))
         return out
 
-    def spot_markets(self, active_only=True) -> list[Market]:
-        return [m for m in self.markets() if m.spot and not m.contract and (m.active is True or not active_only)]
+    def spot_markets(self, active_only=True, include_unknown=False) -> list[Market]:
+        """active_only: drop inactive. Markets whose status the exchange does not report (active=None) are
+        excluded unless include_unknown (an unknown status is never assumed tradable)."""
+        return [m for m in self.markets() if m.spot and not m.contract
+                and (not active_only or m.active is True or (include_unknown and m.active is None))]
 
     def timeframes(self) -> list[str]:
         return sorted((getattr(self.ex, "timeframes", None) or {}).keys())
@@ -137,7 +140,12 @@ class RestClient:
         return {"bid": (t.bid, t.bid_size), "ask": (t.ask, t.ask_size), "ts": t.exchange_ts_ms, "source": "ticker"}
 
     def order_book(self, symbol, limit=20) -> OrderBook:
-        r = self._call("fetchOrderBook", self.ex.fetch_order_book, symbol, limit)
+        try:
+            r = self._call("fetchOrderBook", self.ex.fetch_order_book, symbol, limit)
+        except E.ConnError as ex:
+            if ex.category != "exchange_error" or limit is None:    # e.g. bitfinex/htx reject unsupported depth values
+                raise
+            r = self._call("fetchOrderBook", self.ex.fetch_order_book, symbol, None)
         return OrderBook(self.id, symbol, [(float(p), float(s)) for p, s, *_ in r["bids"]], [(float(p), float(s)) for p, s, *_ in r["asks"]],
                          r.get("timestamp"), now_ms(), r.get("nonce"), "rest", r.get("info") or {})
 

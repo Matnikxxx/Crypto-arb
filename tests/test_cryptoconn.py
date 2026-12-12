@@ -226,7 +226,8 @@ def test_connectivity_connected_only_after_live_steps_pass():
 # ---- order-book integrity: books, checksums, protocols --------------------------------------
 class Feed:
     def __init__(self):
-        self.books, self.c, self.upd, self.bba = {}, {}, [], {}
+        self.books, self.c, self.upd, self.bba, self.errors = {}, {}, [], {}, []
+        self.counters = self.c
 
     def book(self, s):
         return self.books.setdefault(s, Book())
@@ -402,7 +403,7 @@ def test_ws_reconnects_with_exponential_capped_backoff():
     run(feed.run(duration=0.8))
     assert feed.counters["connects"] >= 4 and feed.counters["reconnects"] >= 3
     s = feed.sleeps
-    assert s[1] > s[0] and all(x <= 0.04 + 0.21 for x in s)              # doubles, capped (+jitter)
+    assert s[1] > s[0] and all(x <= 0.04 * 1.2 + 1e-9 for x in s)              # doubles, capped (+jitter)
 
 
 def test_ws_stale_detection_forces_reconnect():

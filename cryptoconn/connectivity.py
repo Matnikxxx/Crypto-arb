@@ -37,7 +37,7 @@ def _step(res, name, fn):
 
 
 def pick_symbols(client, prefs, n=2):
-    spot = {m.symbol: m for m in client.spot_markets()}
+    spot = {m.symbol: m for m in client.spot_markets(include_unknown=True)}
     return [s for s in prefs if s in spot][:n] or [s for s in spot if canon_asset(spot[s].base) == "BTC"][:1]
 
 
@@ -57,9 +57,10 @@ def test_rest(ex_id, cfg, client=None) -> dict:
         ms = client.markets()
         spot = client.spot_markets()
         res["total_markets"], res["spot_pairs"] = len(ms), len(spot)
-        res["spot_pairs_inactive_or_unknown"] = sum(1 for m in ms if m.spot and m.active is not True)
-        if not spot:
-            raise E.ConnError("exchange_error", "no active spot markets")
+        res["spot_pairs_unknown_status"] = sum(1 for m in ms if m.spot and not m.contract and m.active is None)
+        res["spot_pairs_inactive"] = sum(1 for m in ms if m.spot and not m.contract and m.active is False)
+        if not client.spot_markets(include_unknown=True):
+            raise E.ConnError("exchange_error", "no tradable spot markets")
         res["test_symbols"] = pick_symbols(client, cfg["test_symbols"])
         if not res["test_symbols"]:
             raise E.ConnError("bad_symbol", f"none of {cfg['test_symbols']} listed")
@@ -71,7 +72,7 @@ def test_rest(ex_id, cfg, client=None) -> dict:
             res["status"] = "restricted"
         return res
     sym = res["test_symbols"][0]
-    m = next(x for x in client.spot_markets() if x.symbol == sym)
+    m = next(x for x in client.spot_markets(include_unknown=True) if x.symbol == sym)
     res["precision_sample"] = {"symbol": sym, "price_precision": m.price_precision, "amount_precision": m.amount_precision,
                                "precision_mode": m.precision_mode, "min_amount": m.min_amount, "min_cost": m.min_cost, "taker": m.taker, "maker": m.maker}
     res["timeframes"] = client.timeframes()
@@ -212,8 +213,11 @@ def markdown(rep) -> str:
         st = r["steps"]
         f = lambda n: ("ok %dms" % st[n]["latency_ms"]) if st.get(n, {}).get("ok") else (st[n]["category"] if n in st else "-")
         w = r.get("ws", {})
-        note = "; ".join(f"{n}: {v['detail'][:70]}" for n, v in st.items() if not v["ok"])[:160]
+        note = "; ".join(f"{n}: {v.get('category')}" for n, v in st.items() if not v["ok"])[:160]
         L.append(f"| {i} | **{r['status']}** | {r.get('spot_pairs')} | {f('ticker')} | {f('order_book')} | {f('ohlcv')} | {f('trades')} | {w.get('status')} | {note} |")
+    fails = [(i, n, v) for i, r in rep["exchanges"].items() for n, v in r["steps"].items() if not v["ok"]]
+    if fails:
+        L += ["", "## Failed / unsupported steps (full detail)", ""] + [f"- **{i}** `{n}` [{v.get('category')}]: {v['detail']}" for i, n, v in fails]
     L += ["", "## WebSocket details", ""]
     for i, r in rep["exchanges"].items():
         w = r.get("ws", {})

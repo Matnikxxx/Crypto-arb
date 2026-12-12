@@ -123,7 +123,7 @@ class WsFeed:
                 break
             self.status = "reconnecting"
             self.books.clear(); self.local_ts.clear(); self.bba.clear()      # never serve pre-disconnect data
-            delay = min(self.backoff[1], self.backoff[0] * 2 ** max(fails - 1, 0)) + random.random() * 0.2
+            delay = min(self.backoff[1], self.backoff[0] * 2 ** max(fails - 1, 0)) * (1 + random.random() * 0.2)   # 20% jitter
             if end is not None:
                 delay = min(delay, max(end - self.clock(), 0))
             self.count("reconnects")
