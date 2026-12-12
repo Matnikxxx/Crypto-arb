@@ -1,0 +1,58 @@
+name: Crypto exchange connectivity test
+
+# Manual only. Public endpoints, no API keys, no secrets, no orders. Bounded runtime; exits when done.
+on:
+  workflow_dispatch:
+    inputs:
+      exchanges:
+        description: "Comma-separated exchange ids to test (empty = all enabled in configs/crypto_exchanges.json)"
+        type: string
+        default: ""
+      exclude:
+        description: "Comma-separated exchange ids to skip"
+        type: string
+        default: ""
+      ws_seconds:
+        description: "WebSocket observation window per exchange (seconds)"
+        type: string
+        default: "20"
+      no_ws:
+        description: "REST only"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  connectivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run public connectivity test
+        env:
+          ONLY: ${{ inputs.exchanges }}
+          EXCLUDE: ${{ inputs.exclude }}
+          WS_SECONDS: ${{ inputs.ws_seconds }}
+          NO_WS: ${{ inputs.no_ws }}
+        run: |
+          args="--ws-seconds $WS_SECONDS --out results_crypto"
+          [ -n "$ONLY" ] && args="$args --only $ONLY"
+          [ -n "$EXCLUDE" ] && args="$args --exclude $EXCLUDE"
+          [ "$NO_WS" = "true" ] && args="$args --no-ws"
+          python -m cryptoconn.connectivity $args
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crypto-connectivity
+          path: results_crypto
+          retention-days: 30
+          if-no-files-found: ignore

@@ -1,0 +1,26 @@
+{
+  "_doc": "Public market data only. enabled=false skips an exchange; ws=true runs the native WebSocket test where an adapter exists (binance, binanceus, bybit, okx, kraken, coinbase). Override at run time with --only/--exclude or CRYPTO_EXCHANGES_ENABLED / CRYPTO_EXCHANGES_DISABLED.",
+  "defaults": {"enabled": true, "ws": false, "timeout_ms": 15000, "retries": 2, "timeframe": "1h",
+               "test_symbols": ["BTC/USDT", "BTC/USD", "BTC/USDC", "BTC/EUR"], "markets_ttl_s": 3600},
+  "exchanges": {
+    "binance":   {"ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
+    "binanceus": {"ws": true, "ws_host": "stream.binance.us:9443", "test_symbols": ["BTC/USDT", "BTC/USD"]},
+    "bybit":     {"ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
+    "okx":       {"ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
+    "kraken":    {"ws": true, "test_symbols": ["BTC/USD", "BTC/USDT", "ETH/USD"]},
+    "coinbase":  {"ws": true, "test_symbols": ["BTC/USD", "BTC/USDT", "ETH/USD"]},
+    "kucoin":    {},
+    "gate":      {},
+    "bitget":    {},
+    "bitstamp":  {"test_symbols": ["BTC/USD", "BTC/EUR"]},
+    "mexc":      {},
+    "htx":       {},
+    "cryptocom": {},
+    "gemini":    {"test_symbols": ["BTC/USD"]},
+    "bitfinex":  {"test_symbols": ["BTC/USDT", "BTC/USD"]},
+    "whitebit":  {"enabled": false},
+    "bingx":     {"enabled": false},
+    "poloniex":  {"enabled": false},
+    "lbank":     {"enabled": false}
+  }
+}
