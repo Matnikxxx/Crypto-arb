@@ -1,47 +1,94 @@
-# Crypto-arb: stock-arbitrage research (paper/research only)
+# Crypto-arb: crypto arbitrage research, backtesting and paper trading
 
-No live trading, no orders, no brokerage. Two **independent** pipelines, each governed by its authoritative spec in `strategies/`:
+Cryptocurrency-only research platform. **Paper trading only.**
 
-| Pipeline | Spec | Code | Data | Collection config |
-|---|---|---|---|---|
-| A. Statistical arbitrage / pairs | `strategies/STATISTICAL_ARBITRAGE_STRATEGY.md` | `statarb/`, `run_research.py` | `data/statarb/` | `configs/statarb_collection.json` |
-| B. Cross-exchange arbitrage | `strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md` | `xarb/`, `run_xarb.py` | `data/xarb/` | `configs/xarb_collection.json` |
+What the code never does:
+- It never places real orders.
+- It calls no private or account endpoints.
+- It never withdraws, deposits or transfers funds.
+- It needs no exchange credentials or API keys.
+- It has no switch into live trading.
 
-Shared infrastructure: `marketdata/` (provider-agnostic; Twelve Data is the first provider). Read the specs and `strategies/*_RESEARCH_NOTES.md` before changing a strategy.
+These limits are enforced in the architecture (see `docs/ARCHITECTURE.md`, "Safety boundary") and checked by a test. They are not just a UI setting.
 
-## Twelve Data setup
-1. Get a free (Basic) key. **Never commit it.**
-2. Local: `cp .env.example .env`, put the key after `TWELVE_DATA_API_KEY=`, then `set -a; source .env; set +a`. (`.env` is git-ignored.)
-3. GitHub: repository secret `TWELVE_DATA_API_KEY` (already added). The coding agent does **not** get Actions secrets; only the collection workflow does.
-4. `pip install -r requirements.txt`
+Two strategy families are kept strictly separate:
 
-The client sends the key as `Authorization: apikey <key>` (never in the URL), redacts it from all errors, and never logs it.
+| Family | Methodology (authoritative) | Crypto adaptation | Code |
+|---|---|---|---|
+| Cross-exchange arbitrage | `strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md` | `strategies/CRYPTO_ADAPTATION.md` | `xarb/` |
+| Statistical arbitrage / pairs | `strategies/STATISTICAL_ARBITRAGE_STRATEGY.md` | `strategies/CRYPTO_ADAPTATION.md` | `statarb/` |
 
-## Collect data (independent of backtesting)
+## Layout
+
+| Path | Purpose |
+|---|---|
+| `cryptoconn/` | Public exchange connectivity: CCXT REST plus native public WebSockets. Read-only. |
+| `marketdata/` | SQLite candle and order-book store, collector, quality checks, symbol and fee resolution, live feed, book capture. |
+| `xarb/` | Order-book walking, opportunity evaluation net of all costs, cross-exchange strategy. |
+| `statarb/` | Statistical tests, pair discovery, causal spread model, pairs strategy. |
+| `backtest/` | Event-driven engine, simulated broker (candle and book models), portfolio, metrics, run CLI. |
+| `risk/` | Shared risk manager, used by backtests and paper trading. |
+| `research/` | Grid or random search, walk-forward, out-of-sample test, sensitivity, gates. |
+| `paper/` | Bounded paper-trading runner on live public data, with persistent paper accounts. |
+| `reporting/` | Result storage, job status, report and static-site builder. |
+| `dashboard/` | Static responsive dashboard (vanilla HTML/CSS/JS, no build step). |
+| `core/` | Config loading and validation, utilities. |
+| `configs/` | `platform.json` (all settings), `schema.json` (validation rules), `crypto_exchanges.json` (connectivity). |
+| `.github/workflows/` | Manual workflows. None runs on a schedule. |
+| `docs/` | Detailed documentation, listed below. |
+
+## Quick start (local)
+
 ```bash
-python -m marketdata.collect --strategy statarb --dry-run   # plan + credit estimate; no key, no network
-python -m marketdata.collect --strategy statarb             # download (verify -> download -> quality report)
-python -m marketdata.collect --strategy xarb                # daily candles + capability probe + data-gap report
-# options: --refresh (re-fetch even if fresh)  --daily-budget N (default 700, hard cap 800)
+pip install -r requirements.txt
+python -m core.config validate
+python -m pytest -q tests                      # needs no network
+python -m cryptoconn.connectivity --ws-seconds 10
+python -m marketdata.collect --exchanges okx,kraken --assets BTC,ETH --timeframes 1h --days 90
+python -m research.run --family statarb --exchange okx --timeframe 1h
+python -m backtest.run --strategy statarb --exchange okx --pair ETH/USDT,BTC/USDT --timeframe 1h
+python -m marketdata.capture --minutes 10      # records order books for the xarb backtest and research
+python -m backtest.run --strategy xarb --assets BTC,ETH
+python -m paper.engine --strategies xarb --minutes 15
+python -m reporting.build --results results --out site && python -m http.server -d site
 ```
-Output per strategy under `data/<strategy>/`: `daily/` and `intraday/` CSVs with a `.meta.json` provenance sidecar (provider, symbol, MIC, interval, adjust mode, retrieval time, request params without credentials, row count, first/last, sha256, quality results), `availability.json`, `reports/` (`collection_summary.json`, `quality.md`, and for xarb `data_gaps.md`, `capabilities.json`). Quota ledger: `data/_meta/usage.json` (account-wide, shared).
 
-Behaviour: symbols are probed (1 credit each, negative results cached) before download; fresh cache means zero calls; stale data is fetched incrementally with a 14-day overlap; if overlapping closes changed (split/dividend back-adjustment) the full history is re-downloaded so adjusted prices stay consistent; daily budget exhaustion defers remaining jobs (reported, never exceeded); 429 → exponential backoff, daily-limit 429 → stop. **Missing candles are reported, never filled.**
+## Quick start (GitHub Actions)
 
-Exit codes: `0` ok (deferred/unavailable are reported in the summary), `1` job failures (network/other), `2` key missing, `3` auth failed.
+Run the workflows from the Actions tab in this order:
+1. Exchange connectivity
+2. Historical data collection
+3. Strategy research
+4. Backtest
+5. Paper trading
+6. Reports and dashboard
 
-## GitHub Actions
-- `collect-market-data.yml` — **manual only** (`workflow_dispatch`): choose strategy, dry-run (default **on**), refresh, budget. The secret is exposed to a single step (`Collect`) as an env var. Data is uploaded as an artifact (30 days) and committed to the `market-data` branch by a separate `persist` job that has no access to the key. Previous data (and the quota ledger) are restored from that branch, avoiding duplicate downloads.
-- `research.yml` — manual, no secret: runs a strategy on the stored data.
-- `tests.yml` — pytest on PR/push, no secret, mocked HTTP only.
-Nothing is scheduled; no paid services.
+Every workflow is manual (`workflow_dispatch`) and time-bounded. Results go to the `platform-results` branch and to run artifacts. See `docs/GITHUB_ACTIONS.md`.
 
-## Run research
-`python run_research.py --source synthetic|local` (stat-arb), `python run_xarb.py [--null|--top-only|--source twelvedata]` (cross-exchange; the last reads stored data and is always UNVERIFIED without bid/ask+depth). Tests: `python -m pytest -q tests`.
+## Documentation
 
-## Known Twelve Data Basic-plan limits
-- 8 credits/minute, 800/day; **1 credit per symbol per request** (batching does not save credits). One intraday page = 5000 bars = 1 credit; 5min ≈ 64 sessions per page, so deep intraday history costs many credits and may be capped by the plan.
-- Free plan is essentially US equities/forex; non-US venues (LSE etc.) typically return a plan error. This is probed and recorded, never assumed.
-- **No bid/ask, no order-book depth** on REST: `/quote` gives last/OHLC and exchange timestamp only. Cross-exchange results therefore stay **data-limited / UNVERIFIED**; nothing is invented.
-- Corporate-action endpoints (`/splits`, `/dividends`) may be plan-restricted; adjustment is requested via `adjust=all` (back-adjusted).
-- Response shapes were implemented from the public API docs and are exercised only with mocked HTTP in this repo; the live API has not been called from this sandbox (host blocked).
+- `docs/ARCHITECTURE.md`
+- `docs/EXCHANGE_CONNECTIVITY.md`
+- `docs/MARKET_DATA.md`
+- `docs/CROSS_EXCHANGE_ARBITRAGE.md`
+- `docs/STATISTICAL_ARBITRAGE.md`
+- `docs/STRATEGY_RESEARCH.md`
+- `docs/BACKTESTING.md`
+- `docs/PAPER_TRADING.md`
+- `docs/RISK_MANAGEMENT.md`
+- `docs/DASHBOARD.md`
+- `docs/GITHUB_ACTIONS.md`
+- `docs/CONFIGURATION.md`
+
+## Honesty rules the code follows
+
+- Net profit is always computed after taker fees on both legs, book-walk slippage, a latency-risk buffer and, where relevant, transfer costs. Gross spread is reported separately and is never counted as profit.
+- Transfers are never instant. The default model is pre-funded inventory. Transfer paths are marked UNVERIFIED and carry delay, fee and price-risk costs.
+- Correlation is only a pre-filter. Pairs must pass Engle-Granger with an FDR correction and the stability checks.
+- Backtests are causal: decisions see only data available at decision time, and tests check this.
+- No data is synthesised outside the test suite. Missing data stays missing.
+- A strategy is "PASS" only if every research gate passes on an untouched test window. Most strategies fail, and that is the expected result.
+
+## Removed
+
+The previous stock-market engine was removed. That covers the Twelve Data provider, the stock statarb and xarb pipelines, and their configs and workflows. The `TWELVE_DATA_API_KEY` repository secret is no longer used by anything and can be deleted in Settings.

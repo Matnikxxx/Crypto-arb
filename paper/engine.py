@@ -279,6 +279,8 @@ def main(argv=None):
     ap.add_argument("--reset", action="store_true", help="discard saved paper accounts before starting")
     ap.add_argument("--set", action="append", default=[])
     a = ap.parse_args(argv)
+    if a.minutes is not None and not 0 < a.minutes <= 340:
+        ap.error("--minutes must be in (0, 340]: runs are bounded (GitHub Actions job limit)")
     cfg = PC.load(overrides=a.set)
     split = lambda s: [x.strip() for x in s.split(",") if x.strip()] if s else None
     if a.reset and os.path.isdir(STATE_DIR):

@@ -25,9 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
+      - uses: actions/checkout@v4   # keeps the read-only token so the private platform-results branch can be fetched
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
