@@ -84,7 +84,7 @@ def test_rest(ex_id, cfg, client=None) -> dict:
             raise E.ConnError("exchange_error", "ticker has no price")
         return {"bid": t.bid, "ask": t.ask, "last": t.last, "spread_bps": t.spread_bps, "exchange_ts_ms": t.exchange_ts_ms}
     _step(res, "ticker", ticker)
-    _step(res, "tickers_bulk", lambda: {"n": len(client.tickers(res["test_symbols"]))})
+    _step(res, "tickers_bulk", lambda: {"n": len(client.tickers(res["test_symbols"][:1]))})   # some exchanges allow one symbol per call
 
     def bba():
         r = client.best_bid_ask(sym)
@@ -97,7 +97,8 @@ def test_rest(ex_id, cfg, client=None) -> dict:
         b = client.order_book(sym, 20)
         if not b.bids or not b.asks or b.crossed:
             raise E.ConnError("exchange_error", "empty or crossed book")
-        if b.bids != sorted(b.bids, reverse=True) or b.asks != sorted(b.asks):
+        bp, ap = [x[0] for x in b.bids], [x[0] for x in b.asks]
+        if bp != sorted(bp, reverse=True) or ap != sorted(ap):
             raise E.ConnError("exchange_error", "book not sorted")
         return {"bids": len(b.bids), "asks": len(b.asks), "exchange_ts_ms": b.exchange_ts_ms, "nonce": b.nonce}
     _step(res, "order_book", ob)
@@ -205,6 +206,11 @@ def _constructible(ids):
     return {i for i in ids if i in ccxt.exchanges}
 
 
+def _pairs(r):
+    u = r.get("spot_pairs_unknown_status")
+    return f"{r.get('spot_pairs')}" + (f" (+{u} status unknown)" if u else "")
+
+
 def markdown(rep) -> str:
     L = [f"# Crypto exchange connectivity ({rep['generated']})", "",
          f"Public endpoints only, no API keys. WS window {rep['ws_seconds']}s, total runtime {rep['runtime_s']}s. Disabled in config: {', '.join(rep['disabled']) or '-'}", "",
@@ -214,7 +220,7 @@ def markdown(rep) -> str:
         f = lambda n: ("ok %dms" % st[n]["latency_ms"]) if st.get(n, {}).get("ok") else (st[n]["category"] if n in st else "-")
         w = r.get("ws", {})
         note = "; ".join(f"{n}: {v.get('category')}" for n, v in st.items() if not v["ok"])[:160]
-        L.append(f"| {i} | **{r['status']}** | {r.get('spot_pairs')} | {f('ticker')} | {f('order_book')} | {f('ohlcv')} | {f('trades')} | {w.get('status')} | {note} |")
+        L.append(f"| {i} | **{r['status']}** | {_pairs(r)} | {f('ticker')} | {f('order_book')} | {f('ohlcv')} | {f('trades')} | {w.get('status')} | {note} |")
     fails = [(i, n, v) for i, r in rep["exchanges"].items() for n, v in r["steps"].items() if not v["ok"]]
     if fails:
         L += ["", "## Failed / unsupported steps (full detail)", ""] + [f"- **{i}** `{n}` [{v.get('category')}]: {v['detail']}" for i, n, v in fails]

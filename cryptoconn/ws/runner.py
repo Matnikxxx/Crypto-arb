@@ -85,7 +85,7 @@ class WsFeed:
         return {"exchange": self.exchange, "status": self.status, **self.counters, "first_book_s": self.first_book_s,
                 "latency_median_ms": statistics.median(lat) if lat else None,
                 "latency_p95_ms": sorted(lat)[int(len(lat) * 0.95) - 1] if len(lat) >= 20 else None,
-                "symbols_with_book": sorted(s for s in self.books if self.snapshot(s) is not None), "errors": self.errors[-5:]}
+                "symbols_with_book": sorted(s for s in self.books if self.snapshot(s) is not None), "errors": self.errors[:3]}
 
     def stop(self):
         self._stop = True

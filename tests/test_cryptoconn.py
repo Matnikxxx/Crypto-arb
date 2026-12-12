@@ -193,6 +193,8 @@ def test_network_failure_retries_then_raises_classified():
 
 def test_non_retryable_errors_fail_fast_and_classify():
     for exc, cat in [(ccxt.ExchangeError("451 Service unavailable from a restricted location"), "restricted"),
+                     (ccxt.RateLimitExceeded("403 Forbidden The Amazon CloudFront distribution is configured to block access from your country"), "restricted"),
+                     (ccxt.RateLimitExceeded("429 too many requests"), "rate_limit"),
                      (ccxt.BadSymbol("bad"), "bad_symbol"), (ccxt.AuthenticationError("key required"), "requires_auth"),
                      (ccxt.NotSupported("x"), "unsupported"), (ccxt.ExchangeNotAvailable("maintenance"), "exchange_unavailable"),
                      (ccxt.ExchangeError("boom"), "exchange_error")]:

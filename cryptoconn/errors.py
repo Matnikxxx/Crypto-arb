@@ -3,8 +3,9 @@ from __future__ import annotations
 
 import ccxt
 
-RESTRICTED_HINTS = ("451", "restricted location", "unavailable for legal reasons", "not available in your",
-                    "geo", "country", "region", "forbidden", "access denied", "cloudfront", "eligibility", "vpn")
+STRONG_GEO = ("451", "restricted location", "unavailable for legal reasons", "block access from your country",
+              "not available in your", "eligibility")           # unambiguous: win even when ccxt maps them to rate-limit
+WEAK_GEO = ("geo", "country", "region", "forbidden", "access denied", "cloudfront", "vpn")
 
 
 class ConnError(Exception):
@@ -21,7 +22,7 @@ def classify(ex: BaseException) -> str:
     if isinstance(ex, ConnError):
         return ex.category
     msg = str(ex).lower()
-    if any(h in msg for h in RESTRICTED_HINTS) and not isinstance(ex, ccxt.RateLimitExceeded):
+    if any(h in msg for h in STRONG_GEO) or (any(h in msg for h in WEAK_GEO) and not isinstance(ex, ccxt.RateLimitExceeded)):
         return "restricted"
     if isinstance(ex, ccxt.NotSupported):
         return "unsupported"

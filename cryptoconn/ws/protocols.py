@@ -6,7 +6,7 @@ import json
 import math
 from datetime import datetime
 
-from .book import okx_checksum, kraken_checksum
+from .book import okx_checksum, okx_string, kraken_checksum
 
 
 class ResyncNeeded(Exception):
@@ -187,7 +187,8 @@ class OKX(Base):
                         b, a = book.sorted()
                         feed.errors.append(f"okx diag action={m['action']} levels={len(b)}/{len(a)} got={okx_checksum(book)} want={d['checksum']} "
                                            f"top_bid={b[0][1] if b else None} top_ask={a[0][1] if a else None} "
-                                           f"raw_first_bid={d['bids'][0] if d['bids'] else None} raw_first_ask={d['asks'][0] if d['asks'] else None}")
+                                           f"raw_first_bid={d['bids'][0] if d['bids'] else None} raw_first_ask={d['asks'][0] if d['asks'] else None} "
+                                           f"hashed={okx_string(book)}")
                     raise ResyncNeeded("okx checksum mismatch")
                 feed.count("checksum_ok")
             feed.updated(sym, int(d["ts"]), int(d["seqId"]))

@@ -55,8 +55,7 @@ class Book:
                          exchange_ts, local_ts or now_ms(), nonce, "ws")
 
 
-def okx_checksum(book: Book) -> int:
-    """OKX: crc32 over 'bidPx:bidSz:askPx:askSz:...' of the top 25 levels, original strings, signed int32."""
+def okx_string(book: Book) -> str:
     b, a = book.sorted()
     parts = []
     for i in range(25):
@@ -64,7 +63,12 @@ def okx_checksum(book: Book) -> int:
             parts += list(b[i][1])
         if i < len(a):
             parts += list(a[i][1])
-    c = zlib.crc32(":".join(parts).encode())
+    return ":".join(parts)
+
+
+def okx_checksum(book: Book) -> int:
+    """OKX: crc32 over 'bidPx:bidSz:askPx:askSz:...' of the top 25 levels, original strings, signed int32."""
+    c = zlib.crc32(okx_string(book).encode())
     return c - 2 ** 32 if c >= 2 ** 31 else c
 
 
