@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "backtests-20261212T220007Z",
+   "generated": "2026-12-12T22:00:07Z",
+   "family": "statarb",
+   "strategy": "statarb:okx:LTC/USDT~XRP/USDT",
+   "label": "run 49031570669",
+   "data_mode": "historical_candles",
+   "trades": 163,
+   "roi": -0.1976969801113626,
+   "max_drawdown": -0.20151584116913746,
+   "sharpe": -3.96696089206401,
+   "days": 364.99,
+   "status": null
+  },
+  {
    "id": "backtests-20261212T213225Z",
    "generated": "2026-12-12T21:32:25Z",
    "family": "xarb",
