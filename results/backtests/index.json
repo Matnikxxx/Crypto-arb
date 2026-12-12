@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "id": "backtests-20261212T213209Z",
+   "generated": "2026-12-12T21:32:09Z",
+   "family": "statarb",
+   "strategy": "statarb:okx:ETH/USDT~BTC/USDT",
+   "label": "run 49028808478",
+   "data_mode": "historical_candles",
+   "trades": 94,
+   "roi": -0.19975497146532428,
+   "max_drawdown": -0.20109685636836994,
+   "sharpe": -5.398059654325961,
+   "days": 364.958,
+   "status": null
+  }
+ ]
+}

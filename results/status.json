@@ -4,6 +4,11 @@
    "state": "completed",
    "updated": "2026-12-12T21:30:40Z",
    "run_id": "49025716473"
+  },
+  "backtest": {
+   "state": "completed",
+   "updated": "2026-12-12T21:32:09Z",
+   "run_id": "49028808478"
   }
  }
 }
