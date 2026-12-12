@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T21:02:20Z",
- "ws_seconds": 20.0,
- "runtime_s": 45.7,
+ "generated": "2026-12-12T21:37:34Z",
+ "ws_seconds": 15.0,
+ "runtime_s": 37.7,
  "disabled": [
   "whitebit",
   "bingx",
@@ -15,13 +15,13 @@
     "health": {
      "ok": false,
      "category": "restricted",
-     "latency_ms": 263,
+     "latency_ms": 219,
      "detail": "restricted: ExchangeNotAvailable on fetchTime: binance GET https://api.binance.com/api/v3/time 451  {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please c"
     },
     "markets": {
      "ok": false,
      "category": "restricted",
-     "latency_ms": 4,
+     "latency_ms": 7,
      "detail": "restricted: ExchangeNotAvailable on load_markets: binance GET https://api.binance.com/api/v3/exchangeInfo 451  {\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. "
     }
    },
@@ -49,18 +49,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 578,
+     "latency_ms": 704,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 578,
-      "server_time_ms": 1797109295687,
-      "clock_offset_ms": 201
+      "latency_ms": 704,
+      "server_time_ms": 1797111417474,
+      "clock_offset_ms": 252
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 455,
+     "latency_ms": 741,
      "detail": {
       "spot": 267,
       "total": 631
@@ -76,58 +76,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 519,
+     "latency_ms": 228,
      "detail": {
-      "bid": 47840.5,
-      "ask": 47840.79,
-      "last": 47845.51,
-      "spread_bps": 0.06061809554684276,
-      "exchange_ts_ms": 1797109295002
+      "bid": 47930.97,
+      "ask": 47931.01,
+      "last": 47917.92,
+      "spread_bps": 0.008345334968366614,
+      "exchange_ts_ms": 1797111415985
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 490,
+     "latency_ms": 759,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 197,
+     "latency_ms": 178,
      "detail": {
-      "bid": 47837.69,
-      "ask": 47838.04,
+      "bid": 47934.88,
+      "ask": 47934.89,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 304,
+     "latency_ms": 178,
      "detail": {
       "bids": 20,
       "asks": 20,
       "exchange_ts_ms": null,
-      "nonce": 3601246662
+      "nonce": 3601311807
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 242,
+     "latency_ms": 179,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 355,
+     "latency_ms": 384,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 181,
+     "latency_ms": 178,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -182,16 +182,16 @@
     "8h"
    ],
    "latency_ms": {
-    "health": 578,
-    "markets": 455,
+    "health": 704,
+    "markets": 741,
     "timeframes": 0,
-    "ticker": 519,
-    "tickers_bulk": 490,
-    "best_bid_ask": 197,
-    "order_book": 304,
-    "order_book_depth": 242,
-    "trades": 355,
-    "ohlcv": 181
+    "ticker": 228,
+    "tickers_bulk": 759,
+    "best_bid_ask": 178,
+    "order_book": 178,
+    "order_book_depth": 179,
+    "trades": 384,
+    "ohlcv": 178
    },
    "retries_used": 0,
    "calls": 10,
@@ -200,13 +200,13 @@
     "ok": true,
     "status": "connected",
     "connects": 1,
-    "messages": 171,
+    "messages": 219,
     "snapshots": 2,
-    "bba_updates": 42,
-    "book_updates": 126,
-    "first_book_s": 3.471038341522217,
-    "latency_median_ms": 80.0,
-    "latency_p95_ms": 81,
+    "bba_updates": 107,
+    "book_updates": 109,
+    "first_book_s": 2.8766543865203857,
+    "latency_median_ms": 77,
+    "latency_p95_ms": 78,
     "symbols_with_book": [
      "BTC/USD",
      "BTC/USDT"
@@ -221,13 +221,13 @@
     "health": {
      "ok": false,
      "category": "restricted",
-     "latency_ms": 229,
+     "latency_ms": 122,
      "detail": "restricted: RateLimitExceeded on fetchTime: bybit GET https://api.bybit.com/v5/market/time 403 Forbidden {\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}"
     },
     "markets": {
      "ok": false,
      "category": "restricted",
-     "latency_ms": 3,
+     "latency_ms": 8,
      "detail": "restricted: RateLimitExceeded on load_markets: bybit GET https://api.bybit.com/v5/market/instruments-info?category=spot 403 Forbidden {\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}"
     }
    },
@@ -255,18 +255,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 283,
+     "latency_ms": 237,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 283,
-      "server_time_ms": 1797109295424,
-      "clock_offset_ms": 56
+      "latency_ms": 237,
+      "server_time_ms": 1797111417030,
+      "clock_offset_ms": 35
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 1966,
+     "latency_ms": 1517,
      "detail": {
       "spot": 1253,
       "total": 5118
@@ -282,58 +282,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 258,
+     "latency_ms": 188,
      "detail": {
-      "bid": 47840.3,
-      "ask": 47840.4,
-      "last": 47842.3,
-      "spread_bps": 0.02090287895321409,
-      "exchange_ts_ms": 1797109297066
+      "bid": 47929.9,
+      "ask": 47930.0,
+      "last": 47930.0,
+      "spread_bps": 0.020863803178922717,
+      "exchange_ts_ms": 1797111418227
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 569,
+     "latency_ms": 378,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 190,
+     "latency_ms": 173,
      "detail": {
-      "bid": 47840.3,
-      "ask": 47840.4,
+      "bid": 47934.7,
+      "ask": 47934.8,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 297,
+     "latency_ms": 240,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109298650,
+      "exchange_ts_ms": 1797111419508,
       "nonce": null
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 233,
+     "latency_ms": 223,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 406,
+     "latency_ms": 402,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 197,
+     "latency_ms": 191,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -386,16 +386,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 283,
-    "markets": 1966,
+    "health": 237,
+    "markets": 1517,
     "timeframes": 0,
-    "ticker": 258,
-    "tickers_bulk": 569,
-    "best_bid_ask": 190,
-    "order_book": 297,
-    "order_book_depth": 233,
-    "trades": 406,
-    "ohlcv": 197
+    "ticker": 188,
+    "tickers_bulk": 378,
+    "best_bid_ask": 173,
+    "order_book": 240,
+    "order_book_depth": 223,
+    "trades": 402,
+    "ohlcv": 191
    },
    "retries_used": 0,
    "calls": 10,
@@ -404,11 +404,11 @@
     "ok": true,
     "status": "connected",
     "connects": 1,
-    "messages": 299,
-    "book_updates": 296,
-    "first_book_s": 2.0481255054473877,
-    "latency_median_ms": 89.0,
-    "latency_p95_ms": 90,
+    "messages": 222,
+    "book_updates": 219,
+    "first_book_s": 2.024866819381714,
+    "latency_median_ms": 92,
+    "latency_p95_ms": 93,
     "symbols_with_book": [
      "BTC/USDT",
      "ETH/USDT"
@@ -422,18 +422,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 138,
+     "latency_ms": 168,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 139,
-      "server_time_ms": 1797109295000,
-      "clock_offset_ms": -282
+      "latency_ms": 168,
+      "server_time_ms": 1797111416000,
+      "clock_offset_ms": -962
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 2369,
+     "latency_ms": 2050,
      "detail": {
       "spot": 1336,
       "total": 1438
@@ -449,34 +449,34 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 504,
+     "latency_ms": 914,
      "detail": {
-      "bid": 47817.5,
-      "ask": 47817.6,
-      "last": 47818.9,
-      "spread_bps": 0.02091284571517641,
+      "bid": 47914.7,
+      "ask": 47914.8,
+      "last": 47914.4,
+      "spread_bps": 0.020870421813310062,
       "exchange_ts_ms": null
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 1029,
+     "latency_ms": 885,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 980,
+     "latency_ms": 1001,
      "detail": {
-      "bid": 47817.5,
-      "ask": 47817.6,
+      "bid": 47914.7,
+      "ask": 47914.8,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 1203,
+     "latency_ms": 1309,
      "detail": {
       "bids": 20,
       "asks": 20,
@@ -486,21 +486,21 @@
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 1238,
+     "latency_ms": 1091,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 2452,
+     "latency_ms": 2401,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 1114,
+     "latency_ms": 1201,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -548,16 +548,16 @@
     "5m"
    ],
    "latency_ms": {
-    "health": 138,
-    "markets": 2369,
+    "health": 168,
+    "markets": 2050,
     "timeframes": 0,
-    "ticker": 504,
-    "tickers_bulk": 1029,
-    "best_bid_ask": 980,
-    "order_book": 1203,
-    "order_book_depth": 1238,
-    "trades": 2452,
-    "ohlcv": 1114
+    "ticker": 914,
+    "tickers_bulk": 885,
+    "best_bid_ask": 1001,
+    "order_book": 1309,
+    "order_book_depth": 1091,
+    "trades": 2401,
+    "ohlcv": 1201
    },
    "retries_used": 0,
    "calls": 10,
@@ -566,12 +566,12 @@
     "ok": true,
     "status": "connected",
     "connects": 1,
-    "messages": 1945,
-    "checksum_ok": 1922,
-    "book_updates": 1922,
-    "first_book_s": 0.7326877117156982,
+    "messages": 841,
+    "checksum_ok": 824,
+    "book_updates": 824,
+    "first_book_s": 0.5282399654388428,
     "latency_median_ms": 49.0,
-    "latency_p95_ms": 92,
+    "latency_p95_ms": 99,
     "symbols_with_book": [
      "BTC/USD",
      "BTC/USDT"
@@ -585,18 +585,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 69,
+     "latency_ms": 56,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 70,
-      "server_time_ms": 1797109295000,
-      "clock_offset_ms": -252
+      "latency_ms": 57,
+      "server_time_ms": 1797111416000,
+      "clock_offset_ms": -908
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 1300,
+     "latency_ms": 1305,
      "detail": {
       "spot": 895,
       "total": 1001
@@ -612,58 +612,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 31,
+     "latency_ms": 57,
      "detail": {
-      "bid": 47827.56,
-      "ask": 47827.57,
-      "last": 47827.56,
-      "spread_bps": 0.002090844693318511,
-      "exchange_ts_ms": 1797109295971
+      "bid": 47913.04,
+      "ask": 47913.05,
+      "last": 47913.04,
+      "spread_bps": 0.0020871144895079226,
+      "exchange_ts_ms": 1797111417642
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 155,
+     "latency_ms": 136,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 51,
+     "latency_ms": 141,
      "detail": {
-      "bid": 47827.56,
-      "ask": 47827.57,
+      "bid": 47913.04,
+      "ask": 47913.05,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 104,
+     "latency_ms": 52,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109295990,
+      "exchange_ts_ms": 1797111417913,
       "nonce": null
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 120,
+     "latency_ms": 171,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 291,
+     "latency_ms": 119,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 103,
+     "latency_ms": 219,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -710,16 +710,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 69,
-    "markets": 1300,
+    "health": 56,
+    "markets": 1305,
     "timeframes": 0,
-    "ticker": 31,
-    "tickers_bulk": 155,
-    "best_bid_ask": 51,
-    "order_book": 104,
-    "order_book_depth": 120,
-    "trades": 291,
-    "ohlcv": 103
+    "ticker": 57,
+    "tickers_bulk": 136,
+    "best_bid_ask": 141,
+    "order_book": 52,
+    "order_book_depth": 171,
+    "trades": 119,
+    "ohlcv": 219
    },
    "retries_used": 0,
    "calls": 10,
@@ -728,11 +728,11 @@
     "ok": true,
     "status": "connected",
     "connects": 1,
-    "messages": 557,
-    "book_updates": 535,
-    "first_book_s": 0.2493603229522705,
+    "messages": 413,
+    "book_updates": 396,
+    "first_book_s": 0.14290571212768555,
     "latency_median_ms": 25.0,
-    "latency_p95_ms": 60,
+    "latency_p95_ms": 64,
     "symbols_with_book": [
      "BTC/USD",
      "BTC/USDT"
@@ -746,18 +746,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 277,
+     "latency_ms": 269,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 277,
-      "server_time_ms": 1797109295631,
-      "clock_offset_ms": 47
+      "latency_ms": 269,
+      "server_time_ms": 1797111417193,
+      "clock_offset_ms": 53
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 2261,
+     "latency_ms": 1441,
      "detail": {
       "spot": 965,
       "total": 1700
@@ -773,58 +773,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 189,
+     "latency_ms": 175,
      "detail": {
-      "bid": 47836.1,
-      "ask": 47836.2,
-      "last": 47844.0,
-      "spread_bps": 0.020904714221800024,
-      "exchange_ts_ms": 1797109296991
+      "bid": 47930.9,
+      "ask": 47931.0,
+      "last": 47928.7,
+      "spread_bps": 0.020863367889721412,
+      "exchange_ts_ms": 1797111418716
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 599,
+     "latency_ms": 381,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 210,
+     "latency_ms": 194,
      "detail": {
-      "bid": 47836.1,
-      "ask": 47836.2,
+      "bid": 47930.9,
+      "ask": 47931.0,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 184,
+     "latency_ms": 180,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109298900,
-      "nonce": 42681191736
+      "exchange_ts_ms": 1797111419390,
+      "nonce": 42682155189
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 184,
+     "latency_ms": 190,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 385,
+     "latency_ms": 427,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 177,
+     "latency_ms": 181,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -877,16 +877,16 @@
     "8h"
    ],
    "latency_ms": {
-    "health": 277,
-    "markets": 2261,
+    "health": 269,
+    "markets": 1441,
     "timeframes": 0,
-    "ticker": 189,
-    "tickers_bulk": 599,
-    "best_bid_ask": 210,
-    "order_book": 184,
-    "order_book_depth": 184,
-    "trades": 385,
-    "ohlcv": 177
+    "ticker": 175,
+    "tickers_bulk": 381,
+    "best_bid_ask": 194,
+    "order_book": 180,
+    "order_book_depth": 190,
+    "trades": 427,
+    "ohlcv": 181
    },
    "retries_used": 0,
    "calls": 10,
@@ -901,18 +901,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 851,
+     "latency_ms": 860,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 851,
-      "server_time_ms": 1797109296245,
-      "clock_offset_ms": 339
+      "latency_ms": 860,
+      "server_time_ms": 1797111417878,
+      "clock_offset_ms": 353
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 13161,
+     "latency_ms": 11447,
      "detail": {
       "spot": 2119,
       "total": 6512
@@ -928,58 +928,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 161,
+     "latency_ms": 183,
      "detail": {
-      "bid": 47838.7,
-      "ask": 47838.8,
-      "last": 47838.8,
-      "spread_bps": 0.020903578066674214,
+      "bid": 47937.6,
+      "ask": 47937.7,
+      "last": 47942.4,
+      "spread_bps": 0.020860451920526855,
       "exchange_ts_ms": null
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 291,
+     "latency_ms": 307,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 248,
+     "latency_ms": 252,
      "detail": {
-      "bid": 47842.4,
-      "ask": 47842.5,
+      "bid": 47937.6,
+      "ask": 47937.7,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 161,
+     "latency_ms": 158,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109309434,
-      "nonce": 42786005663
+      "exchange_ts_ms": 1797111428806,
+      "nonce": 42786742392
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 191,
+     "latency_ms": 214,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 425,
+     "latency_ms": 323,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 534,
+     "latency_ms": 191,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -1030,16 +1030,16 @@
     "8h"
    ],
    "latency_ms": {
-    "health": 851,
-    "markets": 13161,
+    "health": 860,
+    "markets": 11447,
     "timeframes": 0,
-    "ticker": 161,
-    "tickers_bulk": 291,
-    "best_bid_ask": 248,
-    "order_book": 161,
-    "order_book_depth": 191,
-    "trades": 425,
-    "ohlcv": 534
+    "ticker": 183,
+    "tickers_bulk": 307,
+    "best_bid_ask": 252,
+    "order_book": 158,
+    "order_book_depth": 214,
+    "trades": 323,
+    "ohlcv": 191
    },
    "retries_used": 0,
    "calls": 10,
@@ -1054,18 +1054,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 650,
+     "latency_ms": 350,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 651,
-      "server_time_ms": 1797109298039,
-      "clock_offset_ms": 242
+      "latency_ms": 349,
+      "server_time_ms": 1797111419418,
+      "clock_offset_ms": 91
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 3232,
+     "latency_ms": 3042,
      "detail": {
       "spot": 3645,
       "total": 4635
@@ -1081,58 +1081,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 204,
+     "latency_ms": 175,
      "detail": {
-      "bid": 47836.89,
-      "ask": 47836.9,
-      "last": 47837.0,
-      "spread_bps": 0.0020904368996473785,
-      "exchange_ts_ms": 1797109300352
+      "bid": 47937.8,
+      "ask": 47937.81,
+      "last": 47937.8,
+      "spread_bps": 0.002086036487857455,
+      "exchange_ts_ms": 1797111421463
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 437,
+     "latency_ms": 861,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 181,
+     "latency_ms": 196,
      "detail": {
-      "bid": 47843.88,
-      "ask": 47843.89,
+      "bid": 47933.61,
+      "ask": 47933.62,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 202,
+     "latency_ms": 387,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109302053,
+      "exchange_ts_ms": 1797111423420,
       "nonce": null
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 178,
+     "latency_ms": 184,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 405,
+     "latency_ms": 444,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 183,
+     "latency_ms": 177,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -1185,16 +1185,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 650,
-    "markets": 3232,
+    "health": 350,
+    "markets": 3042,
     "timeframes": 0,
-    "ticker": 204,
-    "tickers_bulk": 437,
-    "best_bid_ask": 181,
-    "order_book": 202,
-    "order_book_depth": 178,
-    "trades": 405,
-    "ohlcv": 183
+    "ticker": 175,
+    "tickers_bulk": 861,
+    "best_bid_ask": 196,
+    "order_book": 387,
+    "order_book_depth": 184,
+    "trades": 444,
+    "ohlcv": 177
    },
    "retries_used": 0,
    "calls": 10,
@@ -1209,18 +1209,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 737,
+     "latency_ms": 521,
      "detail": {
       "ok": true,
       "source": "load_markets",
-      "latency_ms": 736.9200659999962,
+      "latency_ms": 521.0622649999976,
       "server_time_ms": null,
       "clock_offset_ms": null
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 3,
+     "latency_ms": 2,
      "detail": {
       "spot": 254,
       "total": 278
@@ -1236,58 +1236,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 8,
+     "latency_ms": 215,
      "detail": {
-      "bid": 47816.77,
-      "ask": 47816.78,
-      "last": 47818.37,
-      "spread_bps": 0.002091316498801,
-      "exchange_ts_ms": 1797109298000
+      "bid": 47916.55,
+      "ask": 47916.56,
+      "last": 47916.55,
+      "spread_bps": 0.002086961601943652,
+      "exchange_ts_ms": 1797111420000
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 218,
+     "latency_ms": 136,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 4,
+     "latency_ms": 19,
      "detail": {
-      "bid": 47816.77,
-      "ask": 47816.78,
+      "bid": 47916.55,
+      "ask": 47916.56,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 121,
+     "latency_ms": 214,
      "detail": {
-      "bids": 1519,
-      "asks": 4918,
-      "exchange_ts_ms": 1797109299123,
-      "nonce": 1797109299123628
+      "bids": 1513,
+      "asks": 4903,
+      "exchange_ts_ms": 1797111420709,
+      "nonce": 1797111420709390
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 69,
+     "latency_ms": 19,
      "detail": {
-      "levels": 1519
+      "levels": 1513
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 179,
+     "latency_ms": 210,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 160,
+     "latency_ms": 166,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -1338,16 +1338,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 737,
-    "markets": 3,
+    "health": 521,
+    "markets": 2,
     "timeframes": 0,
-    "ticker": 8,
-    "tickers_bulk": 218,
-    "best_bid_ask": 4,
-    "order_book": 121,
-    "order_book_depth": 69,
-    "trades": 179,
-    "ohlcv": 160
+    "ticker": 215,
+    "tickers_bulk": 136,
+    "best_bid_ask": 19,
+    "order_book": 214,
+    "order_book_depth": 19,
+    "trades": 210,
+    "ohlcv": 166
    },
    "retries_used": 0,
    "calls": 9,
@@ -1362,18 +1362,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 252,
+     "latency_ms": 256,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 252,
-      "server_time_ms": 1797109299814,
-      "clock_offset_ms": 45
+      "latency_ms": 256,
+      "server_time_ms": 1797111420612,
+      "clock_offset_ms": 48
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 2823,
+     "latency_ms": 2559,
      "detail": {
       "spot": 1535,
       "total": 2770
@@ -1389,58 +1389,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 622,
+     "latency_ms": 911,
      "detail": {
-      "bid": 47843.2,
-      "ask": 47843.21,
-      "last": 47851.14,
-      "spread_bps": 0.002090161193657044,
-      "exchange_ts_ms": 1797109302601
+      "bid": 47937.5,
+      "ask": 47937.51,
+      "last": 47929.91,
+      "spread_bps": 0.0020860495441016465,
+      "exchange_ts_ms": 1797111422493
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 1113,
+     "latency_ms": 1040,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 1245,
+     "latency_ms": 1253,
      "detail": {
-      "bid": 47843.2,
-      "ask": 47843.21,
+      "bid": 47934.4,
+      "ask": 47934.41,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 307,
+     "latency_ms": 299,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109305474,
-      "nonce": 89299568266
+      "exchange_ts_ms": 1797111426474,
+      "nonce": 89300911987
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 169,
+     "latency_ms": 171,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 365,
+     "latency_ms": 345,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 171,
+     "latency_ms": 173,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -1489,16 +1489,16 @@
     "8h"
    ],
    "latency_ms": {
-    "health": 252,
-    "markets": 2823,
+    "health": 256,
+    "markets": 2559,
     "timeframes": 0,
-    "ticker": 622,
-    "tickers_bulk": 1113,
-    "best_bid_ask": 1245,
-    "order_book": 307,
-    "order_book_depth": 169,
-    "trades": 365,
-    "ohlcv": 171
+    "ticker": 911,
+    "tickers_bulk": 1040,
+    "best_bid_ask": 1253,
+    "order_book": 299,
+    "order_book_depth": 171,
+    "trades": 345,
+    "ohlcv": 173
    },
    "retries_used": 0,
    "calls": 10,
@@ -1513,18 +1513,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 389,
+     "latency_ms": 421,
      "detail": {
       "ok": true,
       "source": "fetch_time",
-      "latency_ms": 389,
-      "server_time_ms": 1797109300213,
-      "clock_offset_ms": 96
+      "latency_ms": 421,
+      "server_time_ms": 1797111420782,
+      "clock_offset_ms": 121
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 3116,
+     "latency_ms": 3303,
      "detail": {
       "spot": 632,
       "total": 2670
@@ -1540,58 +1540,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 176,
+     "latency_ms": 181,
      "detail": {
-      "bid": 47834.93,
-      "ask": 47834.94,
-      "last": 47862.21,
-      "spread_bps": 0.0020905225537148834,
-      "exchange_ts_ms": 1797109303524
+      "bid": 47929.75,
+      "ask": 47929.76,
+      "last": 47906.11,
+      "spread_bps": 0.002086386847842367,
+      "exchange_ts_ms": 1797111424270
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 37,
+     "latency_ms": 28,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 238,
+     "latency_ms": 257,
      "detail": {
-      "bid": 47834.93,
-      "ask": 47834.94,
+      "bid": 47929.75,
+      "ask": 47929.76,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 173,
+     "latency_ms": 187,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109303018,
-      "nonce": 196509752273
+      "exchange_ts_ms": 1797111423651,
+      "nonce": 196510455569
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 175,
+     "latency_ms": 185,
      "detail": {
       "levels": 150
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 356,
+     "latency_ms": 369,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 183,
+     "latency_ms": 181,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -1640,16 +1640,16 @@
     "5m"
    ],
    "latency_ms": {
-    "health": 389,
-    "markets": 3116,
+    "health": 421,
+    "markets": 3303,
     "timeframes": 0,
-    "ticker": 176,
-    "tickers_bulk": 37,
-    "best_bid_ask": 238,
-    "order_book": 173,
-    "order_book_depth": 175,
-    "trades": 356,
-    "ohlcv": 183
+    "ticker": 181,
+    "tickers_bulk": 28,
+    "best_bid_ask": 257,
+    "order_book": 187,
+    "order_book_depth": 185,
+    "trades": 369,
+    "ohlcv": 181
    },
    "retries_used": 0,
    "calls": 11,
@@ -1664,18 +1664,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 332,
+     "latency_ms": 654,
      "detail": {
       "ok": true,
       "source": "load_markets",
-      "latency_ms": 331.92085599999643,
+      "latency_ms": 653.8298830000002,
       "server_time_ms": null,
       "clock_offset_ms": null
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 8,
+     "latency_ms": 5,
      "detail": {
       "spot": 528,
       "total": 947
@@ -1691,58 +1691,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 194,
+     "latency_ms": 187,
      "detail": {
-      "bid": 47837.55,
-      "ask": 47837.56,
-      "last": 47843.88,
-      "spread_bps": 0.0020904080570098827,
-      "exchange_ts_ms": 1797109300097
+      "bid": 47937.88,
+      "ask": 47937.89,
+      "last": 47937.12,
+      "spread_bps": 0.0020860330081424686,
+      "exchange_ts_ms": 1797111420781
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 227,
+     "latency_ms": 186,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 256,
+     "latency_ms": 222,
      "detail": {
-      "bid": 47837.55,
-      "ask": 47837.56,
+      "bid": 47932.78,
+      "ask": 47932.79,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 279,
+     "latency_ms": 191,
      "detail": {
       "bids": 20,
       "asks": 20,
-      "exchange_ts_ms": 1797109301159,
+      "exchange_ts_ms": 1797111423265,
       "nonce": null
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 216,
+     "latency_ms": 219,
      "detail": {
       "levels": 50
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 407,
+     "latency_ms": 415,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 224,
+     "latency_ms": 197,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -1793,16 +1793,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 332,
-    "markets": 8,
+    "health": 654,
+    "markets": 5,
     "timeframes": 0,
-    "ticker": 194,
-    "tickers_bulk": 227,
-    "best_bid_ask": 256,
-    "order_book": 279,
-    "order_book_depth": 216,
-    "trades": 407,
-    "ohlcv": 224
+    "ticker": 187,
+    "tickers_bulk": 186,
+    "best_bid_ask": 222,
+    "order_book": 191,
+    "order_book_depth": 219,
+    "trades": 415,
+    "ohlcv": 197
    },
    "retries_used": 0,
    "calls": 9,
@@ -1817,18 +1817,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 636,
+     "latency_ms": 695,
      "detail": {
       "ok": true,
       "source": "load_markets",
-      "latency_ms": 636.1494890000046,
+      "latency_ms": 694.7515040000028,
       "server_time_ms": null,
       "clock_offset_ms": null
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 3,
+     "latency_ms": 2,
      "detail": {
       "spot": 0,
       "total": 346
@@ -1844,18 +1844,18 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 381,
+     "latency_ms": 320,
      "detail": {
-      "bid": 47821.46,
-      "ask": 47826.89,
-      "last": 47826.0,
-      "spread_bps": 1.1354734882624435,
-      "exchange_ts_ms": 1797109260000
+      "bid": 47913.36,
+      "ask": 47924.0,
+      "last": 47920.0,
+      "spread_bps": 2.2206749850144964,
+      "exchange_ts_ms": 1797111420000
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 515,
+     "latency_ms": 517,
      "detail": {
       "n": 1
      }
@@ -1864,14 +1864,14 @@
      "ok": true,
      "latency_ms": 483,
      "detail": {
-      "bid": 47819.98,
-      "ask": 47826.89,
+      "bid": 47913.36,
+      "ask": 47924.0,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 499,
+     "latency_ms": 500,
      "detail": {
       "bids": 20,
       "asks": 20,
@@ -1881,21 +1881,21 @@
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 500,
+     "latency_ms": 498,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 999,
+     "latency_ms": 1000,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 518,
+     "latency_ms": 522,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797037200000,
@@ -1940,16 +1940,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 636,
-    "markets": 3,
+    "health": 695,
+    "markets": 2,
     "timeframes": 0,
-    "ticker": 381,
-    "tickers_bulk": 515,
+    "ticker": 320,
+    "tickers_bulk": 517,
     "best_bid_ask": 483,
-    "order_book": 499,
-    "order_book_depth": 500,
-    "trades": 999,
-    "ohlcv": 518
+    "order_book": 500,
+    "order_book_depth": 498,
+    "trades": 1000,
+    "ohlcv": 522
    },
    "retries_used": 0,
    "calls": 9,
@@ -1964,18 +1964,18 @@
    "steps": {
     "health": {
      "ok": true,
-     "latency_ms": 710,
+     "latency_ms": 699,
      "detail": {
       "ok": true,
       "source": "load_markets",
-      "latency_ms": 709.7694799999986,
+      "latency_ms": 699.263062,
       "server_time_ms": null,
       "clock_offset_ms": null
      }
     },
     "markets": {
      "ok": true,
-     "latency_ms": 3,
+     "latency_ms": 2,
      "detail": {
       "spot": 196,
       "total": 290
@@ -1991,58 +1991,58 @@
     },
     "ticker": {
      "ok": true,
-     "latency_ms": 687,
+     "latency_ms": 665,
      "detail": {
-      "bid": 47840.0,
-      "ask": 47856.0,
-      "last": 47848.0,
-      "spread_bps": 3.3444816053511706,
+      "bid": 47923.0,
+      "ask": 47942.0,
+      "last": 47926.0,
+      "spread_bps": 3.9646933622686396,
       "exchange_ts_ms": null
      }
     },
     "tickers_bulk": {
      "ok": true,
-     "latency_ms": 762,
+     "latency_ms": 856,
      "detail": {
       "n": 1
      }
     },
     "best_bid_ask": {
      "ok": true,
-     "latency_ms": 559,
+     "latency_ms": 493,
      "detail": {
-      "bid": 47840.0,
-      "ask": 47856.0,
+      "bid": 47923.0,
+      "ask": 47942.0,
       "source": "ticker"
      }
     },
     "order_book": {
      "ok": true,
-     "latency_ms": 1080,
+     "latency_ms": 660,
      "detail": {
       "bids": 25,
       "asks": 25,
-      "exchange_ts_ms": 1797109306959,
+      "exchange_ts_ms": 1797111428357,
       "nonce": null
      }
     },
     "order_book_depth": {
      "ok": true,
-     "latency_ms": 122,
+     "latency_ms": 204,
      "detail": {
       "levels": 100
      }
     },
     "trades": {
      "ok": true,
-     "latency_ms": 1242,
+     "latency_ms": 1239,
      "detail": {
       "n": 20
      }
     },
     "ohlcv": {
      "ok": true,
-     "latency_ms": 922,
+     "latency_ms": 809,
      "detail": {
       "n": 20,
       "first_ts_ms": 1797040800000,
@@ -2094,16 +2094,16 @@
     "6h"
    ],
    "latency_ms": {
-    "health": 710,
-    "markets": 3,
+    "health": 699,
+    "markets": 2,
     "timeframes": 0,
-    "ticker": 687,
-    "tickers_bulk": 762,
-    "best_bid_ask": 559,
-    "order_book": 1080,
-    "order_book_depth": 122,
-    "trades": 1242,
-    "ohlcv": 922
+    "ticker": 665,
+    "tickers_bulk": 856,
+    "best_bid_ask": 493,
+    "order_book": 660,
+    "order_book_depth": 204,
+    "trades": 1239,
+    "ohlcv": 809
    },
    "retries_used": 0,
    "calls": 10,

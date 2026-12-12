@@ -9,6 +9,11 @@
    "state": "completed",
    "updated": "2026-12-12T21:33:42Z",
    "run_id": "49028777195"
+  },
+  "connectivity": {
+   "state": "completed",
+   "updated": "2026-12-12T21:37:34Z",
+   "run_id": "49029318237"
   }
  }
 }

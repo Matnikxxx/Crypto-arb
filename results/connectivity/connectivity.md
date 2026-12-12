@@ -1,24 +1,24 @@
-# Crypto exchange connectivity (2026-12-12T21:02:20Z)
+# Crypto exchange connectivity (2026-12-12T21:37:34Z)
 
-Public endpoints only, no API keys. WS window 20.0s, total runtime 45.7s. Disabled in config: whitebit, bingx, poloniex, lbank
+Public endpoints only, no API keys. WS window 15.0s, total runtime 37.7s. Disabled in config: whitebit, bingx, poloniex, lbank
 
 | exchange | status | spot pairs | ticker | order book | ohlcv | trades | WS | notes |
 |---|---|---|---|---|---|---|---|---|
 | binance | **restricted** | None | - | - | - | - | skipped | health: restricted; markets: restricted |
-| binanceus | **connected** | 267 | ok 519ms | ok 304ms | ok 181ms | ok 355ms | connected |  |
+| binanceus | **connected** | 267 | ok 228ms | ok 178ms | ok 178ms | ok 384ms | connected |  |
 | bybit | **restricted** | None | - | - | - | - | skipped | health: restricted; markets: restricted |
-| okx | **connected** | 1253 | ok 258ms | ok 297ms | ok 197ms | ok 406ms | connected |  |
-| kraken | **connected** | 1336 | ok 504ms | ok 1203ms | ok 1114ms | ok 2452ms | connected |  |
-| coinbase | **connected** | 895 | ok 31ms | ok 104ms | ok 103ms | ok 291ms | connected |  |
-| kucoin | **connected** | 965 | ok 189ms | ok 184ms | ok 177ms | ok 385ms | not_tested |  |
-| gate | **connected** | 2119 | ok 161ms | ok 161ms | ok 534ms | ok 425ms | not_tested |  |
-| bitget | **connected** | 3645 | ok 204ms | ok 202ms | ok 183ms | ok 405ms | not_tested |  |
-| bitstamp | **connected** | 254 | ok 8ms | ok 121ms | ok 160ms | ok 179ms | not_tested |  |
-| mexc | **connected** | 1535 | ok 622ms | ok 307ms | ok 171ms | ok 365ms | not_tested |  |
-| htx | **connected** | 632 | ok 176ms | ok 173ms | ok 183ms | ok 356ms | not_tested |  |
-| cryptocom | **connected** | 528 | ok 194ms | ok 279ms | ok 224ms | ok 407ms | not_tested |  |
-| gemini | **connected** | 0 (+333 status unknown) | ok 381ms | ok 499ms | ok 518ms | ok 999ms | not_tested |  |
-| bitfinex | **connected** | 196 | ok 687ms | ok 1080ms | ok 922ms | ok 1242ms | not_tested |  |
+| okx | **connected** | 1253 | ok 188ms | ok 240ms | ok 191ms | ok 402ms | connected |  |
+| kraken | **connected** | 1336 | ok 914ms | ok 1309ms | ok 1201ms | ok 2401ms | connected |  |
+| coinbase | **connected** | 895 | ok 57ms | ok 52ms | ok 219ms | ok 119ms | connected |  |
+| kucoin | **connected** | 965 | ok 175ms | ok 180ms | ok 181ms | ok 427ms | not_tested |  |
+| gate | **connected** | 2119 | ok 183ms | ok 158ms | ok 191ms | ok 323ms | not_tested |  |
+| bitget | **connected** | 3645 | ok 175ms | ok 387ms | ok 177ms | ok 444ms | not_tested |  |
+| bitstamp | **connected** | 254 | ok 215ms | ok 214ms | ok 166ms | ok 210ms | not_tested |  |
+| mexc | **connected** | 1535 | ok 911ms | ok 299ms | ok 173ms | ok 345ms | not_tested |  |
+| htx | **connected** | 632 | ok 181ms | ok 187ms | ok 181ms | ok 369ms | not_tested |  |
+| cryptocom | **connected** | 528 | ok 187ms | ok 191ms | ok 197ms | ok 415ms | not_tested |  |
+| gemini | **connected** | 0 (+333 status unknown) | ok 320ms | ok 500ms | ok 522ms | ok 1000ms | not_tested |  |
+| bitfinex | **connected** | 196 | ok 665ms | ok 660ms | ok 809ms | ok 1239ms | not_tested |  |
 
 ## Failed / unsupported steps (full detail)
 
@@ -38,8 +38,8 @@ Public endpoints only, no API keys. WS window 20.0s, total runtime 45.7s. Disabl
 ## WebSocket details
 
 - **binance** skipped: detail=REST status restricted
-- **binanceus** connected: messages=171, book_updates=126, snapshots=2, first_book_s=3.471038341522217, latency_median_ms=80.0, ws_vs_rest_mid_ok=True
+- **binanceus** connected: messages=219, book_updates=109, snapshots=2, first_book_s=2.8766543865203857, latency_median_ms=77, ws_vs_rest_mid_ok=True
 - **bybit** skipped: detail=REST status restricted
-- **okx** connected: messages=299, book_updates=296, first_book_s=2.0481255054473877, latency_median_ms=89.0, ws_vs_rest_mid_ok=True
-- **kraken** connected: messages=1945, book_updates=1922, checksum_ok=1922, first_book_s=0.7326877117156982, latency_median_ms=49.0, ws_vs_rest_mid_ok=True
-- **coinbase** connected: messages=557, book_updates=535, first_book_s=0.2493603229522705, latency_median_ms=25.0, ws_vs_rest_mid_ok=True
+- **okx** connected: messages=222, book_updates=219, first_book_s=2.024866819381714, latency_median_ms=92, ws_vs_rest_mid_ok=True
+- **kraken** connected: messages=841, book_updates=824, checksum_ok=824, first_book_s=0.5282399654388428, latency_median_ms=49.0, ws_vs_rest_mid_ok=True
+- **coinbase** connected: messages=413, book_updates=396, first_book_s=0.14290571212768555, latency_median_ms=25.0, ws_vs_rest_mid_ok=True
