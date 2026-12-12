@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "research-statarb-20261212T221118Z",
+   "generated": "2026-12-12T22:11:18Z",
+   "family": "statarb",
+   "status": "no_valid_pairs",
+   "verdict": "FAIL: no pair passed the statistical screens on the training window",
+   "exchange": "okx",
+   "timeframe": "4h",
+   "candles_available": 26280,
+   "runtime_s": 1.6
+  },
+  {
    "id": "research-statarb-20261212T215900Z",
    "generated": "2026-12-12T21:59:00Z",
    "family": "statarb",
