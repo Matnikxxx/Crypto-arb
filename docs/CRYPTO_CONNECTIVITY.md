@@ -10,7 +10,7 @@ An exchange is `connected` only when a live test passes markets, ticker, order b
 | binance | restricted | n/a | not reachable | HTTP 451 from GitHub runner IPs. Option for later: public mirrors `data-api.binance.vision`, `data-stream.binance.vision` (not implemented). |
 | binanceus | connected | 267 | connected | depth diff + REST snapshot sync |
 | bybit | restricted | n/a | not reachable | CloudFront geo-block from runner IPs |
-| okx | connected | 1253 | see below | seqId validated. The `books` channel sends checksum 0, so the CRC check runs only when a nonzero checksum arrives |
+| okx | connected | 1253 | connected | seqId validated. The `books` channel sends checksum 0, so the CRC check runs only when a nonzero checksum arrives |
 | kraken | connected | 1336 | connected | CRC32 checksum verified live |
 | coinbase | connected | 895 | connected | Advanced Trade public feed, gapless sequence validated |
 | kucoin | connected | 965 | none (REST only) | |
