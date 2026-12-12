@@ -628,3 +628,28 @@ def test_results_and_dashboard_build(tmp_path):
     for f in ("index.html", "app.js", "validate.js", "style.css", "data/manifest.json", "data/config/schema.json"):
         assert os.path.exists(tmp_path / "site" / f), f
     assert "Static snapshot" in m["notice"]
+
+
+# ---------------------------------------------------------------- results branch sync (concurrent jobs)
+def test_results_sync_merges_and_never_reverts(tmp_path):
+    from reporting import results as R
+    branch, job = tmp_path / "branch", tmp_path / "job"
+    for root in (branch, job):
+        R.set_status("connectivity", "completed", root=str(root))
+        R.save("backtests", {"x": 1}, rid="bt-old", root=str(root))
+        (root / "connectivity").mkdir()
+        (root / "connectivity" / "connectivity.json").write_text('{"v": "old"}')
+    R.mark_pulled(str(job))
+    # another job pushes meanwhile: new backtest, new status, newer connectivity report
+    R.save("backtests", {"x": 2}, rid="bt-other", root=str(branch))
+    R.set_status("backtest", "completed", root=str(branch))
+    (branch / "connectivity" / "connectivity.json").write_text('{"v": "new"}')
+    # this job writes its own results
+    R.save("research", {"y": 1}, rid="rs-mine", root=str(job))
+    R.set_status("research", "completed", root=str(job))
+    changed = R.sync(str(job), str(branch))
+    assert "connectivity/connectivity.json" not in changed
+    assert json.loads((branch / "connectivity" / "connectivity.json").read_text()) == {"v": "new"}
+    assert set(json.loads((branch / "status.json").read_text())["jobs"]) == {"connectivity", "backtest", "research"}
+    assert {i["id"] for i in json.loads((branch / "backtests" / "index.json").read_text())["items"]} == {"bt-old", "bt-other"}
+    assert (branch / "research" / "rs-mine.json").exists() and not (branch / ".pulled").exists()

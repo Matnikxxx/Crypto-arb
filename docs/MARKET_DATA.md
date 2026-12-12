@@ -29,6 +29,16 @@ python -m marketdata.collect --exchanges okx,kraken --assets BTC,ETH --timeframe
 - **Validation before insert** (`quality.validate_rows`). Rows are rejected if they contain NaN, non-positive prices, inconsistent OHLC (high below open, close or low, and so on), negative volume, a timestamp not aligned to the timeframe, a bar that is still open or in the future, or a duplicate. Rejections are counted, not repaired.
 - **Coverage report.** `results/history/coverage.json` and the dashboard Overview list per-series bars, range, gaps and outliers (`quality.check_series`).
 
+### Exchange-side history limits (observed 2026-12-12)
+
+- **Kraken** public OHLCV returns only the latest 720 bars per timeframe: 30 days of 1h and 120 days of 4h. Its 1d history is complete. Repeated collection runs extend the stored history forward over time.
+- **Coinbase** has no 4h timeframe. It is listed under `unsupported_timeframes` in the coverage report and is never resampled.
+
+The first full run stored **809,916 candles**:
+- 7 exchanges × 12 assets × 1h, 4h and 1d over 365 days, with 240 series in total, all `ok`.
+- 2,364 requests over 517 s.
+- 216 still-open bars were rejected. No other rows were rejected.
+
 ## Order-book capture (`marketdata/capture.py`)
 
 Candles cannot show executable cross-exchange prices. Executable xarb research needs recorded books:

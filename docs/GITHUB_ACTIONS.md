@@ -28,7 +28,7 @@ Inputs are passed to scripts through environment variables, never interpolated i
 
 ## Where results go
 
-- **Small results (JSON).** Committed to the `platform-results` branch by `scripts/results_branch.sh push`, which retries on concurrent pushes. Every job pulls this branch first, so results accumulate across runs. Job status (`results/status.json`) is updated at start and at end (`if: always()`).
+- **Small results (JSON).** Committed to the `platform-results` branch by `scripts/results_branch.sh push`. The script pushes only the files the job changed since its pull, merges `status.json` and every `index.json` with the branch copy, and retries on concurrent pushes. Jobs that run at the same time therefore never drop or revert each other's results. Every job pulls this branch first, so results accumulate across runs. Job status (`results/status.json`) is updated at start and at end (`if: always()`).
 - **Market database.** `data/market.sqlite` is carried between runs by `actions/cache`. It is not committed. Each collection run saves a new cache entry, and research and backtest restore the newest one. Cache entries unused for 7 days are evicted, and the repository cache limit is 10 GB. If the cache is gone, run collection again.
 - **Artifacts.** Every run uploads its outputs, kept for 30 days. Raw market data is uploaded only by the collection run when Parquet export is on.
 

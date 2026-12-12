@@ -51,6 +51,60 @@ def set_status(job: str, state: str, detail: dict | None = None, root=None):
     write_json(p, st)
 
 
-if __name__ == "__main__":       # python -m reporting.results <job> <state> [key=value ...]
+MANIFEST = ".pulled"
+
+
+def _digests(root) -> dict:
+    import hashlib
+    out = {}
+    for d, _, files in os.walk(root):
+        for f in files:
+            p = os.path.join(d, f)
+            rel = os.path.relpath(p, root)
+            if rel != MANIFEST:
+                out[rel] = hashlib.sha1(open(p, "rb").read()).hexdigest()
+    return out
+
+
+def mark_pulled(root=None):
+    """Record what was pulled, so `sync` can tell which files this job changed."""
+    root = root or ROOT
+    write_json(os.path.join(root, MANIFEST), _digests(root))
+
+
+def sync(local, branch) -> list[str]:
+    """Copy into `branch` only the files this job changed since `mark_pulled`, merging the shared files
+    (status.json, */index.json) with the branch copy, so concurrent jobs never drop or revert each other's results."""
+    import shutil
+    pulled = read_json(os.path.join(local, MANIFEST), {})
+    changed = [r for r, h in _digests(local).items() if pulled.get(r) != h and not r.endswith(".tmp")]
+    for rel in changed:
+        src, dst = os.path.join(local, rel), os.path.join(branch, rel)
+        name = os.path.basename(rel)
+        if os.path.exists(dst) and name == "status.json":
+            a, b = read_json(dst, {"jobs": {}}), read_json(src, {"jobs": {}})
+            for job, v in b["jobs"].items():
+                if v.get("updated", "") >= a["jobs"].get(job, {}).get("updated", ""):
+                    a["jobs"][job] = v
+            write_json(dst, a)
+        elif os.path.exists(dst) and name == "index.json" and "items" in read_json(src, {}):
+            mine = read_json(src, {})
+            ids = {i.get("id") for i in mine["items"]}
+            items = mine["items"] + [i for i in read_json(dst, {"items": []}).get("items", []) if i.get("id") not in ids]
+            mine["items"] = sorted(items, key=lambda i: i.get("generated", ""), reverse=True)[:500]
+            write_json(dst, mine)
+        else:
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copy2(src, dst)
+    return changed
+
+
+if __name__ == "__main__":
+    # python -m reporting.results <job> <state> [key=value ...] | mark-pulled | sync <branch_results_dir>
     import sys
-    set_status(sys.argv[1], sys.argv[2], dict(a.split("=", 1) for a in sys.argv[3:]))
+    if sys.argv[1] == "mark-pulled":
+        mark_pulled()
+    elif sys.argv[1] == "sync":
+        print(f"{len(sync(ROOT, sys.argv[2]))} changed result files")
+    else:
+        set_status(sys.argv[1], sys.argv[2], dict(a.split("=", 1) for a in sys.argv[3:]))

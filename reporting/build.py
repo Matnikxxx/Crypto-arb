@@ -58,7 +58,7 @@ def build(results_dir="results", out="site", dashboard_dir="dashboard", config_d
     shutil.copytree(dashboard_dir, out)
     data = os.path.join(out, "data")
     if os.path.isdir(results_dir):
-        shutil.copytree(results_dir, data, dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.tmp", "*.md", "STOP"))
+        shutil.copytree(results_dir, data, dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.tmp", "*.md", "STOP", ".pulled"))
     os.makedirs(os.path.join(data, "config"), exist_ok=True)
     for f in ("platform.json", "schema.json", "crypto_exchanges.json"):
         shutil.copy(os.path.join(config_dir, f), os.path.join(data, "config", f))

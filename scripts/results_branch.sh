@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Small-results persistence on the `platform-results` branch (JSON reports only; raw market data never goes here).
 #   scripts/results_branch.sh pull            restore results/ from the branch (no-op if the branch does not exist yet)
-#   scripts/results_branch.sh push "message"  copy results/ onto the branch and push (retries on concurrent pushes)
+#   scripts/results_branch.sh push "message"  copy the result files this job changed onto the branch, merging
+#                                             status.json and index.json, and push (retries on concurrent pushes)
 set -euo pipefail
 B=platform-results
 WT=$(mktemp -d)
@@ -15,7 +16,8 @@ case "${1:-}" in
       echo "restored results/ from $B"
     else
       echo "branch $B does not exist yet; starting with empty results/"
-    fi ;;
+    fi
+    python -m reporting.results mark-pulled ;;
   push)
     msg="${2:-update results}"
     for i in 1 2 3 4 5; do
@@ -27,8 +29,7 @@ case "${1:-}" in
         (cd "$WT/rb" && git checkout -q --orphan "$B-new" && git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +)
       fi
       mkdir -p "$WT/rb/results"
-      cp -a results/. "$WT/rb/results/"
-      find "$WT/rb/results" -name '*.tmp' -delete
+      python -m reporting.results sync "$WT/rb/results"   # only files this job changed; status/index files merged
       cat > "$WT/rb/README.md" <<'MD'
 # platform-results
 
