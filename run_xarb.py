@@ -31,18 +31,18 @@ for f in ("experiments.jsonl", "test_lock.json"):
         os.remove(f"{a.out}/{f}")
 
 if a.source == "twelvedata":
-    from statarb.data import TwelveData
-    td = TwelveData()
-    ent = td.entitlements()
-    syms = os.environ.get("XARB_SYMBOLS", "SHEL,SHEL.LSE").split(",")
-    ser = td.time_series(syms)
-    cov = coverage.coverage_report(ser, None)
+    # coverage from STORED xarb data only (collect first). No bid/ask or depth is ever fabricated.
+    from marketdata.store import DatasetStore
+    st = DatasetStore("xarb")
+    close, _ = st.load_panels()
+    caps = os.path.join(st.base, "capabilities.json")
+    cov = coverage.coverage_report({c: close[[c]].rename(columns={c: "close"}).dropna() for c in close}, None)
     cov.to_csv(f"{a.out}/coverage.csv", index=False)
     open(f"{a.out}/REPORT.md", "w").write(
-        "# Cross-exchange arbitrage — UNVERIFIED (data-limited)\n\nOnly daily candles available; no timestamped bid/ask or depth.\n"
-        "Daily closes of different venues are non-synchronous, so daily discrepancies are preliminary only (never Class A).\n"
-        f"\nEntitlements: `{ent}`\n\n" + cov.to_markdown(index=False) +
-        "\n\n**Needed:** timestamped bid/ask quotes (+ depth) from both venues, historical FX at quote timestamps, verified ISIN/ADR-ratio metadata.\n")
+        "# Cross-exchange arbitrage — UNVERIFIED (data-limited)\n\nOnly daily candles / last prices available; no timestamped bid/ask or depth.\n"
+        "Daily closes of different venues are non-synchronous, so daily discrepancies are preliminary only (never Class A).\n\n"
+        + cov.to_markdown(index=False) + f"\n\nProvider capability probe: `{caps}` (see data/xarb/reports/data_gaps.md).\n"
+        "\n**Needed:** timestamped bid/ask quotes (+ depth) from both venues, historical FX at quote timestamps, verified ISIN/ADR-ratio metadata.\n")
     raise SystemExit("coverage report written; verdict UNVERIFIED")
 
 d = synthetic.make(n_days=a.days, seed=a.seed, null=a.null)

@@ -1,0 +1,101 @@
+name: Collect market data (Twelve Data)
+
+# Manual only: no schedule, no pull_request/push trigger, so it never runs unattended or on untrusted code.
+on:
+  workflow_dispatch:
+    inputs:
+      strategy:
+        description: Which independent pipeline to collect
+        type: choice
+        options: [statarb, xarb]
+        default: statarb
+      dry_run:
+        description: Plan only (no API calls, no credits spent)
+        type: boolean
+        default: true
+      refresh:
+        description: Force re-fetch even if cached data is fresh
+        type: boolean
+        default: false
+      daily_budget:
+        description: Max credits to spend this run (Basic plan hard limit is 800/day)
+        type: string
+        default: "700"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect-market-data          # one run at a time: the quota is account-wide
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore previously collected data (cache + quota ledger)
+        uses: actions/checkout@v4
+        continue-on-error: true            # first run: market-data branch does not exist yet
+        with:
+          ref: market-data
+          path: _md
+          persist-credentials: false
+      - run: '[ -d _md/data ] && cp -r _md/data . || echo "no previous data"'
+      - name: Collect
+        env:
+          # The secret is exposed to this single step only, as an environment variable.
+          TWELVE_DATA_API_KEY: ${{ secrets.TWELVE_DATA_API_KEY }}
+          STRATEGY: ${{ inputs.strategy }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          REFRESH: ${{ inputs.refresh }}
+          BUDGET: ${{ inputs.daily_budget }}
+        run: |
+          args="--strategy $STRATEGY --daily-budget $BUDGET"
+          [ "$DRY_RUN" = "true" ] && args="$args --dry-run"
+          [ "$REFRESH" = "true" ] && args="$args --refresh"
+          python -m marketdata.collect $args
+      - name: Upload datasets and reports
+        if: always() && inputs.dry_run != true
+        uses: actions/upload-artifact@v4
+        with:
+          name: market-data-${{ inputs.strategy }}
+          path: |
+            data/${{ inputs.strategy }}
+            data/_meta
+          retention-days: 30
+          if-no-files-found: ignore
+
+  persist:                      # no access to the API key: only commits files produced above
+    needs: collect
+    if: inputs.dry_run != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: market-data-${{ inputs.strategy }}
+          path: _artifact
+      - name: Commit data to the market-data branch
+        run: |
+          if git ls-remote --exit-code --heads origin market-data >/dev/null 2>&1; then
+            git fetch origin market-data && git checkout -f -B market-data FETCH_HEAD
+          else
+            git checkout --orphan market-data && git rm -rf -q .
+          fi
+          mkdir -p data && cp -r _artifact/. data/
+          git add -f data
+          git -c user.name=github-actions -c user.email=actions@users.noreply.github.com \
+              commit -m "market data: ${{ inputs.strategy }} $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+          git push origin market-data

@@ -1,0 +1,22 @@
+{
+  "strategy": "xarb",
+  "_doc": "Cross-exchange research (strategies/CROSS_EXCHANGE_ARBITRAGE_STRATEGY.md §5-6). Candidates are UNVERIFIED: equivalence/ADR ratios must be confirmed from authoritative metadata before any strict-arbitrage claim. Non-US venues usually need a paid Twelve Data plan; availability is probed at runtime and recorded.",
+  "years": 5,
+  "adjust": "all",
+  "verify_first": true,
+  "max_age_hours": 20,
+  "capabilities_probe": true,
+  "instruments": [
+    {"id": "SHEL_NYSE", "symbol": "SHEL", "mic_code": "XNYS", "role": "adr_candidate", "ctype": "stock"},
+    {"id": "SHEL_LSE", "symbol": "SHEL", "mic_code": "XLON", "role": "underlying_candidate", "ctype": "stock"},
+    {"id": "BP_NYSE", "symbol": "BP", "mic_code": "XNYS", "role": "adr_candidate", "ctype": "stock"},
+    {"id": "BP_LSE", "symbol": "BP", "mic_code": "XLON", "role": "underlying_candidate", "ctype": "stock"}
+  ],
+  "candidate_pairs": [
+    {"a": "SHEL_NYSE", "b": "SHEL_LSE", "relationship": "unverified"},
+    {"a": "BP_NYSE", "b": "BP_LSE", "relationship": "unverified"}
+  ],
+  "fx_pairs": ["GBP/USD"],
+  "daily": true,
+  "intraday": [{"interval": "5min", "max_pages": 1}]
+}

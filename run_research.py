@@ -13,8 +13,7 @@ from statarb.walkforward import Runner, assess, chrono_splits
 
 warnings.filterwarnings("ignore")
 ap = argparse.ArgumentParser()
-ap.add_argument("--source", default="synthetic", choices=["synthetic", "twelvedata"])
-ap.add_argument("--symbols", default="KO,PEP,V,MA,XOM,CVX,HD,LOW,JPM,BAC")
+ap.add_argument("--source", default="synthetic", choices=["synthetic", "local", "twelvedata"])  # twelvedata == local (collect first)
 ap.add_argument("--null", action="store_true")
 ap.add_argument("--seed", type=int, default=1)
 ap.add_argument("--out", default="results")
@@ -28,14 +27,15 @@ if a.source == "synthetic":
     prices, volume, sectors, truth = synthetic.make_universe(null=a.null, seed=a.seed)
     note = f"SYNTHETIC (seed={a.seed}, null={a.null}). Validates machinery only; proves nothing about real markets."
 else:
-    td = data.TwelveData()
-    print("entitlements:", td.entitlements())
-    close, volume = data.build_panel(td.time_series(a.symbols.split(",")))
+    from marketdata.store import DatasetStore
+    close, volume = DatasetStore("statarb").load_panels()      # filled by: python -m marketdata.collect --strategy statarb
+    assert close.shape[1] >= 2, "no stored statarb data: run the data-collection workflow/CLI first"
     q = data.quality_report(close)
     q.to_csv(f"{a.out}/data_quality.csv")
     assert q["pass"].all(), f"data-quality failures:\n{q[~q['pass']]}"
     prices, sectors = close.dropna(), None
-    note = "Twelve Data daily, adjust=all. Universe from CURRENT listings => survivorship bias present."
+    volume = volume.reindex(prices.index)[prices.columns]
+    note = "Twelve Data daily, adjust=all, from data/statarb. Universe from CURRENT listings => survivorship bias present."
 
 base = Config(same_sector_only=sectors is not None)
 R = Runner(prices, sectors, volume, log_path=f"{a.out}/experiments.jsonl")

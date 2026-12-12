@@ -28,7 +28,7 @@ Scope: research/paper only. Rulebook sections referenced as §n.
 Run: `python run_research.py [--source synthetic|twelvedata] [--null]` · Tests: `pytest tests`.
 
 ## 3. Status — honest
-- **No real-market result exists.** The sandbox blocks `api.twelvedata.com` and holds no API key, so the Twelve Data client is exercised only structurally (never against the live API) and **entitlements were not checked** (§7). Do that first: set `TWELVEDATA_API_KEY`, run `TwelveData().entitlements()`, then `run_research.py --source twelvedata`.
+- **No real-market result exists.** The sandbox blocks `api.twelvedata.com` and holds no API key, so the Twelve Data client is exercised only structurally (never against the live API) and **entitlements were not checked** (§7). Do that first: set `TWELVE_DATA_API_KEY`, run `python -m marketdata.collect --strategy statarb`, then `run_research.py --source local`.
 - **Synthetic validation (machinery only)**: planted cointegrated pairs are recovered (≥3/4 with 504-day formation; only ~2/4 at 252 days — EG has low power on noisy spreads); a null universe yields zero accepted pairs (FDR works) and FAILs all profit gates; cost scaling lowers profit; accounting identity (daily P&L = trade P&L) holds; truncating future data changes no past P&L.
 - Synthetic demo verdict is **FAIL** (`results/synthetic_demo/REPORT.md`): OOS net positive but only 7 trades and no trials-adjusted significance — the gates are doing their job. The 288-config grid is logged in full.
 

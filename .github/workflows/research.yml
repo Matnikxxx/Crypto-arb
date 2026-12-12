@@ -1,0 +1,39 @@
+name: Run research on collected data
+# Manual, secret-free: reads data previously collected on the market-data branch. Independent of collection.
+on:
+  workflow_dispatch:
+    inputs:
+      strategy:
+        type: choice
+        options: [statarb, xarb]
+        default: statarb
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/checkout@v4
+        with:
+          ref: market-data
+          path: _md
+          persist-credentials: false
+      - run: cp -r _md/data .
+      - run: |
+          if [ "${{ inputs.strategy }}" = "statarb" ]; then python run_research.py --source local --out results_real; else python run_xarb.py --source twelvedata --out results_xarb_real; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-${{ inputs.strategy }}
+          path: |
+            results_real
+            results_xarb_real
+          if-no-files-found: ignore

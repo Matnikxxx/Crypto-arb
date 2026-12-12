@@ -2,3 +2,10 @@ __pycache__/
 *.pyc
 data/cache/
 .pytest_cache/
+.env
+.env.*
+!.env.example
+# collected market data lives on the `market-data` branch / workflow artifacts, not on code branches
+data/statarb/
+data/xarb/
+data/_meta/
