@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "research-statarb-20261212T221314Z",
+   "generated": "2026-12-12T22:13:14Z",
+   "family": "statarb",
+   "status": "no_valid_pairs",
+   "verdict": "FAIL: no pair passed the statistical screens on the training window",
+   "exchange": "kucoin",
+   "timeframe": "4h",
+   "candles_available": 26280,
+   "runtime_s": 1.6
+  },
+  {
    "id": "research-statarb-20261212T221219Z",
    "generated": "2026-12-12T22:12:19Z",
    "family": "statarb",
