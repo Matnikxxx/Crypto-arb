@@ -1,14 +1,9 @@
 {
  "jobs": {
-  "connectivity": {
+  "history": {
    "state": "completed",
-   "updated": "2026-12-12T21:02:21Z",
-   "run_id": "49025714429"
-  },
-  "paper": {
-   "state": "completed",
-   "updated": "2026-12-12T21:22:59Z",
-   "run_id": "49026327514"
+   "updated": "2026-12-12T21:30:40Z",
+   "run_id": "49025716473"
   }
  }
 }

@@ -1,0 +1,6926 @@
+{
+ "generated": "2026-12-12T21:01:32Z",
+ "exchanges": {
+  "okx": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT",
+    "SOL": "SOL/USDT",
+    "XRP": "XRP/USDT",
+    "ADA": "ADA/USDT",
+    "DOGE": "DOGE/USDT",
+    "LTC": "LTC/USDT",
+    "LINK": "LINK/USDT",
+    "AVAX": "AVAX/USDT",
+    "DOT": "DOT/USDT",
+    "BCH": "BCH/USDT",
+    "XLM": "XLM/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "kraken": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USD",
+    "ETH": "ETH/USD",
+    "SOL": "SOL/USD",
+    "XRP": "XRP/USD",
+    "ADA": "ADA/USD",
+    "DOGE": "DOGE/USD",
+    "LTC": "LTC/USD",
+    "LINK": "LINK/USD",
+    "AVAX": "AVAX/USD",
+    "DOT": "DOT/USD",
+    "BCH": "BCH/USD",
+    "XLM": "XLM/USD"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "coinbase": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USD",
+    "ETH": "ETH/USD",
+    "SOL": "SOL/USD",
+    "XRP": "XRP/USD",
+    "ADA": "ADA/USD",
+    "DOGE": "DOGE/USD",
+    "LTC": "LTC/USD",
+    "LINK": "LINK/USD",
+    "AVAX": "AVAX/USD",
+    "DOT": "DOT/USD",
+    "BCH": "BCH/USD",
+    "XLM": "XLM/USD"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": [
+    "4h"
+   ]
+  },
+  "binanceus": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT",
+    "SOL": "SOL/USDT",
+    "XRP": "XRP/USDT",
+    "ADA": "ADA/USDT",
+    "DOGE": "DOGE/USDT",
+    "LTC": "LTC/USDT",
+    "LINK": "LINK/USDT",
+    "AVAX": "AVAX/USDT",
+    "DOT": "DOT/USDT",
+    "BCH": "BCH/USDT",
+    "XLM": "XLM/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "kucoin": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT",
+    "SOL": "SOL/USDT",
+    "XRP": "XRP/USDT",
+    "ADA": "ADA/USDT",
+    "DOGE": "DOGE/USDT",
+    "LTC": "LTC/USDT",
+    "LINK": "LINK/USDT",
+    "AVAX": "AVAX/USDT",
+    "DOT": "DOT/USDT",
+    "BCH": "BCH/USDT",
+    "XLM": "XLM/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "gate": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USDT",
+    "ETH": "ETH/USDT",
+    "SOL": "SOL/USDT",
+    "XRP": "XRP/USDT",
+    "ADA": "ADA/USDT",
+    "DOGE": "DOGE/USDT",
+    "LTC": "LTC/USDT",
+    "LINK": "LINK/USDT",
+    "AVAX": "AVAX/USDT",
+    "DOT": "DOT/USDT",
+    "BCH": "BCH/USDT",
+    "XLM": "XLM/USDT"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  },
+  "bitstamp": {
+   "status": "ok",
+   "resolved": {
+    "BTC": "BTC/USD",
+    "ETH": "ETH/USD",
+    "SOL": "SOL/USD",
+    "XRP": "XRP/USD",
+    "ADA": "ADA/USD",
+    "DOGE": "DOGE/USD",
+    "LTC": "LTC/USD",
+    "LINK": "LINK/USD",
+    "AVAX": "AVAX/USD",
+    "DOT": "DOT/USD",
+    "BCH": "BCH/USD",
+    "XLM": "XLM/USD"
+   },
+   "missing_assets": [],
+   "unsupported_timeframes": []
+  }
+ },
+ "series": [
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "requests": 88,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "requests": 22,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "requests": 4,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LTC/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LTC/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LTC/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LINK/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LINK/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LINK/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BCH/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BCH/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BCH/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XLM/USD",
+   "timeframe": "1h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1794517200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XLM/USD",
+   "timeframe": "4h",
+   "requests": 1,
+   "fetched": 720,
+   "inserted": 720,
+   "rejected": 0,
+   "first_ts": 1786737600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {}
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XLM/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "SOL/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "SOL/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XRP/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XRP/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ADA/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ADA/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOGE/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOGE/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LTC/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LTC/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LINK/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LINK/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "AVAX/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "AVAX/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOT/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOT/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BCH/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BCH/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XLM/USD",
+   "timeframe": "1h",
+   "requests": 30,
+   "fetched": 8760,
+   "inserted": 8759,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XLM/USD",
+   "timeframe": "1d",
+   "requests": 2,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8752,
+   "inserted": 8751,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2189,
+   "inserted": 2188,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "requests": 6,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "requests": 2,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ADA/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ADA/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ADA/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOGE/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOGE/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOGE/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LTC/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LTC/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LTC/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LINK/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LINK/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LINK/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "AVAX/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "AVAX/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "AVAX/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOT/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOT/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOT/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BCH/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BCH/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BCH/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XLM/USD",
+   "timeframe": "1h",
+   "requests": 9,
+   "fetched": 8761,
+   "inserted": 8760,
+   "rejected": 1,
+   "first_ts": 1765573200000,
+   "last_ts": 1797105600000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XLM/USD",
+   "timeframe": "4h",
+   "requests": 3,
+   "fetched": 2191,
+   "inserted": 2190,
+   "rejected": 1,
+   "first_ts": 1765569600000,
+   "last_ts": 1797091200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XLM/USD",
+   "timeframe": "1d",
+   "requests": 1,
+   "fetched": 366,
+   "inserted": 365,
+   "rejected": 1,
+   "first_ts": 1765497600000,
+   "last_ts": 1796947200000,
+   "status": "ok",
+   "detail": "",
+   "reject_reasons": {
+    "incomplete_or_future": 1
+   }
+  }
+ ],
+ "budget_start": 6000,
+ "budget_left": 3636,
+ "coverage": [
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled",
+    "11.1% zero-volume candles (illiquid)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled",
+    "26.5% zero-volume candles (illiquid)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled",
+    "30.3% zero-volume candles (illiquid)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled",
+    "7.6% zero-volume candles (illiquid)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled",
+    "5.9% zero-volume candles (illiquid)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled",
+    "10.3% zero-volume candles (illiquid)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "candles": 8751,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.999,
+   "missing": 9,
+   "warnings": [
+    "9 missing candles in 1 gaps (largest 9 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "candles": 2188,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 0.9991,
+   "missing": 2,
+   "warnings": [
+    "2 missing candles in 1 gaps (largest 2 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ADA/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ADA/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ADA/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "AVAX/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "AVAX/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "AVAX/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BCH/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BCH/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BCH/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOGE/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOGE/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOGE/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOT/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOT/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "DOT/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LINK/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LINK/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LINK/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LTC/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LTC/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "LTC/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XLM/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XLM/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XLM/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USD",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USD",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ADA/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ADA/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "AVAX/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "AVAX/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BCH/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BCH/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOGE/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOGE/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOT/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOT/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LINK/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LINK/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LTC/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "LTC/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "SOL/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "SOL/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XLM/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XLM/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XRP/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XRP/USD",
+   "timeframe": "1h",
+   "candles": 8759,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 0.9999,
+   "missing": 1,
+   "warnings": [
+    "1 missing candles in 1 gaps (largest 1 bars); NOT filled"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BCH/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BCH/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BCH/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LINK/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LINK/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LINK/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LTC/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LTC/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "LTC/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XLM/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XLM/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XLM/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USD",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USD",
+   "timeframe": "1h",
+   "candles": 720,
+   "first": "2026-11-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USD",
+   "timeframe": "4h",
+   "candles": 720,
+   "first": "2026-08-14T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BCH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "2 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BCH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BCH/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [
+    "1 log-returns beyond 25% (possible bad tick)"
+   ],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LINK/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LINK/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LINK/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LTC/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LTC/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "LTC/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XLM/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XLM/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XLM/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "timeframe": "1d",
+   "candles": 365,
+   "first": "2025-12-12T00:00:00Z",
+   "last": "2026-12-11T00:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "timeframe": "1h",
+   "candles": 8760,
+   "first": "2025-12-12T21:00:00Z",
+   "last": "2026-12-12T20:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "timeframe": "4h",
+   "candles": 2190,
+   "first": "2025-12-12T20:00:00Z",
+   "last": "2026-12-12T16:00:00Z",
+   "coverage": 1.0,
+   "missing": 0,
+   "warnings": [],
+   "ok": true
+  }
+ ],
+ "total_candles": 809916,
+ "runtime_s": 516.6
+}

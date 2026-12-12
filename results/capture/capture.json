@@ -1,0 +1,788 @@
+{
+ "generated": "2026-12-12T21:30:38Z",
+ "started": "2026-12-12T21:10:28Z",
+ "minutes": 20.0,
+ "groups": {
+  "BTC/USDT:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/USDT:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "XRP/USDT:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "BTC/USDC:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/USDC:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "SOL/USDC:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ETH/BTC:spot": [
+   "binanceus",
+   "bitstamp",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "SOL/USDT:spot": [
+   "binanceus",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "DOGE/USDT:spot": [
+   "binanceus",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "ADA/USDT:spot": [
+   "binanceus",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "AVAX/USDT:spot": [
+   "binanceus",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ],
+  "DOT/USDT:spot": [
+   "binanceus",
+   "coinbase",
+   "gate",
+   "kraken",
+   "kucoin",
+   "okx"
+  ]
+ },
+ "failed_exchanges": {},
+ "health": {
+  "okx": {
+   "source": "ws",
+   "rest_ok": 12,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797109831746,
+   "latency_ms": 205,
+   "rejected": {
+    "stale": 13
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 57157,
+    "book_updates": 57085,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 98.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "kraken": {
+   "source": "ws",
+   "rest_ok": 15,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797110984036,
+   "latency_ms": 102,
+   "rejected": {
+    "stale": 64
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 269505,
+    "book_updates": 268255,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 45.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "coinbase": {
+   "source": "ws",
+   "rest_ok": 292,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797111014220,
+   "latency_ms": 165,
+   "rejected": {
+    "stale": 187
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 77907,
+    "book_updates": 28790,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 28.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "binanceus": {
+   "source": "ws",
+   "rest_ok": 49,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797110984119,
+   "latency_ms": 184,
+   "rejected": {
+    "stale": 165
+   },
+   "ws": {
+    "status": "connected",
+    "messages": 33497,
+    "book_updates": 18181,
+    "reconnects": null,
+    "resyncs": null,
+    "latency_median_ms": 78.0,
+    "errors": []
+   },
+   "valid_books": 0
+  },
+  "kucoin": {
+   "source": "rest",
+   "rest_ok": 960,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797111016164,
+   "latency_ms": 173,
+   "rejected": {
+    "stale": 543
+   },
+   "valid_books": 0
+  },
+  "gate": {
+   "source": "rest",
+   "rest_ok": 960,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797111016726,
+   "latency_ms": 329,
+   "rejected": {
+    "stale": 566
+   },
+   "valid_books": 0
+  },
+  "bitstamp": {
+   "source": "rest",
+   "rest_ok": 560,
+   "rest_errors": 0,
+   "last_error": null,
+   "last_update_ms": 1797111015077,
+   "latency_ms": 111,
+   "rejected": {
+    "stale": 169
+   },
+   "valid_books": 0
+  }
+ },
+ "snapshots": [
+  {
+   "exchange": "binanceus",
+   "symbol": "ADA/USDT",
+   "n": 63,
+   "first_ts": 1797109842212,
+   "last_ts": 1797111014827
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "AVAX/USDT",
+   "n": 57,
+   "first_ts": 1797109902512,
+   "last_ts": 1797111016303
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDC",
+   "n": 74,
+   "first_ts": 1797109840688,
+   "last_ts": 1797111016185
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "BTC/USDT",
+   "n": 79,
+   "first_ts": 1797109843702,
+   "last_ts": 1797111016285
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOGE/USDT",
+   "n": 70,
+   "first_ts": 1797109843214,
+   "last_ts": 1797111015718
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "DOT/USDT",
+   "n": 44,
+   "first_ts": 1797109918515,
+   "last_ts": 1797111015918
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/BTC",
+   "n": 53,
+   "first_ts": 1797109840401,
+   "last_ts": 1797111012191
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDC",
+   "n": 60,
+   "first_ts": 1797109839140,
+   "last_ts": 1797111015531
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "ETH/USDT",
+   "n": 79,
+   "first_ts": 1797109843702,
+   "last_ts": 1797111016285
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDC",
+   "n": 63,
+   "first_ts": 1797109873419,
+   "last_ts": 1797111015220
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "SOL/USDT",
+   "n": 75,
+   "first_ts": 1797109843094,
+   "last_ts": 1797111016079
+  },
+  {
+   "exchange": "binanceus",
+   "symbol": "XRP/USDT",
+   "n": 78,
+   "first_ts": 1797109843094,
+   "last_ts": 1797111016193
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USDC",
+   "n": 55,
+   "first_ts": 1797110159429,
+   "last_ts": 1797111014745
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "BTC/USDT",
+   "n": 71,
+   "first_ts": 1797109888936,
+   "last_ts": 1797111014217
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/BTC",
+   "n": 40,
+   "first_ts": 1797110384709,
+   "last_ts": 1797111015077
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USDC",
+   "n": 53,
+   "first_ts": 1797110204502,
+   "last_ts": 1797111014855
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "ETH/USDT",
+   "n": 64,
+   "first_ts": 1797110039073,
+   "last_ts": 1797111014489
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "SOL/USDC",
+   "n": 46,
+   "first_ts": 1797110234552,
+   "last_ts": 1797111014966
+  },
+  {
+   "exchange": "bitstamp",
+   "symbol": "XRP/USDT",
+   "n": 62,
+   "first_ts": 1797110039248,
+   "last_ts": 1797111014613
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ADA/USDT",
+   "n": 51,
+   "first_ts": 1797109888444,
+   "last_ts": 1797111001044
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "AVAX/USDT",
+   "n": 56,
+   "first_ts": 1797109858945,
+   "last_ts": 1797111015789
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USDC",
+   "n": 76,
+   "first_ts": 1797109843907,
+   "last_ts": 1797111014011
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "BTC/USDT",
+   "n": 80,
+   "first_ts": 1797109828915,
+   "last_ts": 1797111016313
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOGE/USDT",
+   "n": 52,
+   "first_ts": 1797109857374,
+   "last_ts": 1797111015173
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "DOT/USDT",
+   "n": 49,
+   "first_ts": 1797109843583,
+   "last_ts": 1797111000089
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/BTC",
+   "n": 79,
+   "first_ts": 1797109843384,
+   "last_ts": 1797111016332
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USDC",
+   "n": 69,
+   "first_ts": 1797109949016,
+   "last_ts": 1797111014054
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "ETH/USDT",
+   "n": 79,
+   "first_ts": 1797109843920,
+   "last_ts": 1797111016220
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "SOL/USDC",
+   "n": 66,
+   "first_ts": 1797110039115,
+   "last_ts": 1797111014220
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "SOL/USDT",
+   "n": 74,
+   "first_ts": 1797109843791,
+   "last_ts": 1797111016066
+  },
+  {
+   "exchange": "coinbase",
+   "symbol": "XRP/USDT",
+   "n": 43,
+   "first_ts": 1797109873953,
+   "last_ts": 1797110983981
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ADA/USDT",
+   "n": 12,
+   "first_ts": 1797110820719,
+   "last_ts": 1797111016206
+  },
+  {
+   "exchange": "gate",
+   "symbol": "AVAX/USDT",
+   "n": 9,
+   "first_ts": 1797110850888,
+   "last_ts": 1797111001091
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDC",
+   "n": 47,
+   "first_ts": 1797110279625,
+   "last_ts": 1797111014965
+  },
+  {
+   "exchange": "gate",
+   "symbol": "BTC/USDT",
+   "n": 66,
+   "first_ts": 1797110039103,
+   "last_ts": 1797111014112
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOGE/USDT",
+   "n": 16,
+   "first_ts": 1797110700407,
+   "last_ts": 1797111016024
+  },
+  {
+   "exchange": "gate",
+   "symbol": "DOT/USDT",
+   "n": 2,
+   "first_ts": 1797110911024,
+   "last_ts": 1797110986176
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/BTC",
+   "n": 28,
+   "first_ts": 1797110580125,
+   "last_ts": 1797111015599
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDC",
+   "n": 39,
+   "first_ts": 1797110399755,
+   "last_ts": 1797111015243
+  },
+  {
+   "exchange": "gate",
+   "symbol": "ETH/USDT",
+   "n": 63,
+   "first_ts": 1797110039275,
+   "last_ts": 1797111014535
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDC",
+   "n": 35,
+   "first_ts": 1797110489990,
+   "last_ts": 1797111015420
+  },
+  {
+   "exchange": "gate",
+   "symbol": "SOL/USDT",
+   "n": 21,
+   "first_ts": 1797110640290,
+   "last_ts": 1797111015785
+  },
+  {
+   "exchange": "gate",
+   "symbol": "XRP/USDT",
+   "n": 56,
+   "first_ts": 1797110159415,
+   "last_ts": 1797111014743
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ADA/USDT",
+   "n": 59,
+   "first_ts": 1797109841988,
+   "last_ts": 1797111015461
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "AVAX/USDT",
+   "n": 71,
+   "first_ts": 1797109842675,
+   "last_ts": 1797111016283
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USDC",
+   "n": 79,
+   "first_ts": 1797109843114,
+   "last_ts": 1797111016288
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "BTC/USDT",
+   "n": 80,
+   "first_ts": 1797109828899,
+   "last_ts": 1797111016326
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOGE/USDT",
+   "n": 68,
+   "first_ts": 1797109842146,
+   "last_ts": 1797111015383
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "DOT/USDT",
+   "n": 67,
+   "first_ts": 1797109842426,
+   "last_ts": 1797111016345
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/BTC",
+   "n": 79,
+   "first_ts": 1797109843902,
+   "last_ts": 1797111016270
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USDC",
+   "n": 79,
+   "first_ts": 1797109843900,
+   "last_ts": 1797111015882
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "ETH/USDT",
+   "n": 79,
+   "first_ts": 1797109843887,
+   "last_ts": 1797111016325
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USDC",
+   "n": 79,
+   "first_ts": 1797109843884,
+   "last_ts": 1797111015801
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "SOL/USDT",
+   "n": 79,
+   "first_ts": 1797109843911,
+   "last_ts": 1797111015974
+  },
+  {
+   "exchange": "kraken",
+   "symbol": "XRP/USDT",
+   "n": 78,
+   "first_ts": 1797109843886,
+   "last_ts": 1797111016299
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ADA/USDT",
+   "n": 13,
+   "first_ts": 1797110835762,
+   "last_ts": 1797111015755
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "AVAX/USDT",
+   "n": 9,
+   "first_ts": 1797110895981,
+   "last_ts": 1797111015991
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDC",
+   "n": 48,
+   "first_ts": 1797110309637,
+   "last_ts": 1797111014676
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "BTC/USDT",
+   "n": 69,
+   "first_ts": 1797109994080,
+   "last_ts": 1797111014122
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOGE/USDT",
+   "n": 19,
+   "first_ts": 1797110745609,
+   "last_ts": 1797111015578
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "DOT/USDT",
+   "n": 5,
+   "first_ts": 1797110956134,
+   "last_ts": 1797111016164
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/BTC",
+   "n": 30,
+   "first_ts": 1797110580208,
+   "last_ts": 1797111015218
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDC",
+   "n": 41,
+   "first_ts": 1797110414841,
+   "last_ts": 1797111014849
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "ETH/USDT",
+   "n": 65,
+   "first_ts": 1797110039260,
+   "last_ts": 1797111014306
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDC",
+   "n": 35,
+   "first_ts": 1797110505000,
+   "last_ts": 1797111015039
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "SOL/USDT",
+   "n": 24,
+   "first_ts": 1797110670369,
+   "last_ts": 1797111015397
+  },
+  {
+   "exchange": "kucoin",
+   "symbol": "XRP/USDT",
+   "n": 59,
+   "first_ts": 1797110144441,
+   "last_ts": 1797111014493
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ADA/USDT",
+   "n": 79,
+   "first_ts": 1797109843898,
+   "last_ts": 1797111016099
+  },
+  {
+   "exchange": "okx",
+   "symbol": "AVAX/USDT",
+   "n": 79,
+   "first_ts": 1797109843805,
+   "last_ts": 1797111016306
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDC",
+   "n": 79,
+   "first_ts": 1797109843600,
+   "last_ts": 1797111016301
+  },
+  {
+   "exchange": "okx",
+   "symbol": "BTC/USDT",
+   "n": 79,
+   "first_ts": 1797109843805,
+   "last_ts": 1797111016306
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOGE/USDT",
+   "n": 79,
+   "first_ts": 1797109843905,
+   "last_ts": 1797111016006
+  },
+  {
+   "exchange": "okx",
+   "symbol": "DOT/USDT",
+   "n": 79,
+   "first_ts": 1797109842407,
+   "last_ts": 1797111016207
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/BTC",
+   "n": 78,
+   "first_ts": 1797109842101,
+   "last_ts": 1797111015302
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDC",
+   "n": 79,
+   "first_ts": 1797109843898,
+   "last_ts": 1797111016299
+  },
+  {
+   "exchange": "okx",
+   "symbol": "ETH/USDT",
+   "n": 79,
+   "first_ts": 1797109843898,
+   "last_ts": 1797111016299
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDC",
+   "n": 79,
+   "first_ts": 1797109843902,
+   "last_ts": 1797111015703
+  },
+  {
+   "exchange": "okx",
+   "symbol": "SOL/USDT",
+   "n": 79,
+   "first_ts": 1797109843901,
+   "last_ts": 1797111016201
+  },
+  {
+   "exchange": "okx",
+   "symbol": "XRP/USDT",
+   "n": 79,
+   "first_ts": 1797109843905,
+   "last_ts": 1797111016306
+  }
+ ]
+}
