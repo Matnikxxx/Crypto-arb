@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "research-xarb-20261212T213342Z",
+   "generated": "2026-12-12T21:33:42Z",
+   "family": "xarb",
+   "status": "ok",
+   "verdict": "FAIL: no configuration produced positive arbitrage PnL after costs on the selection window",
+   "exchange": null,
+   "timeframe": null,
+   "candles_available": null,
+   "runtime_s": 106.7
+  },
+  {
+   "id": "research-statarb-20261212T213155Z",
+   "generated": "2026-12-12T21:31:55Z",
+   "family": "statarb",
+   "status": "no_valid_pairs",
+   "verdict": "FAIL: no pair passed the statistical screens on the training window",
+   "exchange": "okx",
+   "timeframe": "1h",
+   "candles_available": 105120,
+   "runtime_s": 7.5
+  }
+ ]
+}

@@ -1,0 +1,2042 @@
+{
+ "id": "research-xarb-20261212T213342Z",
+ "kind": "research",
+ "generated": "2026-12-12T21:33:42Z",
+ "family": "xarb",
+ "status": "ok",
+ "data_mode": "recorded_order_books+indicative_candles",
+ "executable": {
+  "status": "ok",
+  "recorded_span": [
+   1797109828899,
+   1797111016345
+  ],
+  "selection_until": 1797110541366,
+  "experiments": [
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 0,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 5,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 10,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 20,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 0,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 5,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 10,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 20,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 0,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 5,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 10,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 20,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 0,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 5,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 10,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 20,
+     "latency_ms": 250
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 0,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 5,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 10,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 25,
+     "min_net_edge_bps": 20,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 0,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 5,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 10,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 50,
+     "min_net_edge_bps": 20,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 0,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 5,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 10,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 100,
+     "min_net_edge_bps": 20,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 0,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 5,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 10,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   },
+   {
+    "params": {
+     "max_notional_quote": 250,
+     "min_net_edge_bps": 20,
+     "latency_ms": 1000
+    },
+    "trades": 0,
+    "arb_net_pnl": 0,
+    "roi": -5.350478992061092e-05,
+    "fees": 0.0,
+    "classes": {
+     "D": 242790
+    },
+    "leg_mismatches": 0
+   }
+  ],
+  "verdict": "FAIL: no configuration produced positive arbitrage PnL after costs on the selection window"
+ },
+ "indicative": {
+  "status": "ok",
+  "timeframe": "1h",
+  "pairs": [
+   {
+    "instrument": "DOT/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 34.572169403630504,
+    "p95_abs_gap_bps": 142.85714285714235,
+    "max_abs_gap_bps": 786.868686868687,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.6256427836818649,
+    "longest_run_bars": 25,
+    "mean_gap_bps": -7.771177566252232
+   },
+   {
+    "instrument": "DOT/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 34.201954397394815,
+    "p95_abs_gap_bps": 143.3549384551347,
+    "max_abs_gap_bps": 786.868686868687,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.5605073705862187,
+    "longest_run_bars": 25,
+    "mean_gap_bps": -7.783355983037464
+   },
+   {
+    "instrument": "DOT/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 33.9558573853993,
+    "p95_abs_gap_bps": 142.63669374604493,
+    "max_abs_gap_bps": 790.909090909091,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.49982859101816934,
+    "longest_run_bars": 19,
+    "mean_gap_bps": -7.782027872850777
+   },
+   {
+    "instrument": "BCH/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 23.981900452488823,
+    "p95_abs_gap_bps": 128.1190447767122,
+    "max_abs_gap_bps": 591.6262135922334,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.4997143183636156,
+    "longest_run_bars": 30,
+    "mean_gap_bps": -2.628619362891568
+   },
+   {
+    "instrument": "BCH/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 23.719165085388518,
+    "p95_abs_gap_bps": 127.42540229809086,
+    "max_abs_gap_bps": 588.5922330097093,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.4332076334133242,
+    "longest_run_bars": 25,
+    "mean_gap_bps": -2.7827137900382746
+   },
+   {
+    "instrument": "BCH/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 23.84341637010734,
+    "p95_abs_gap_bps": 128.50904301948464,
+    "max_abs_gap_bps": 595.8737864077679,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.38498457319163526,
+    "longest_run_bars": 25,
+    "mean_gap_bps": -3.69283214066605
+   },
+   {
+    "instrument": "XLM/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 17.331022530329143,
+    "p95_abs_gap_bps": 90.57374079325331,
+    "max_abs_gap_bps": 360.15756893640895,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.37721403268197923,
+    "longest_run_bars": 16,
+    "mean_gap_bps": -2.843869454264088
+   },
+   {
+    "instrument": "AVAX/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 14.487154722810924,
+    "p95_abs_gap_bps": 69.61325966850785,
+    "max_abs_gap_bps": 338.3004430124847,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.3184778882413438,
+    "longest_run_bars": 11,
+    "mean_gap_bps": -2.7035115411580355
+   },
+   {
+    "instrument": "XLM/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 16.916525695619413,
+    "p95_abs_gap_bps": 90.05317376739708,
+    "max_abs_gap_bps": 360.15756893640895,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.3133356187864244,
+    "longest_run_bars": 16,
+    "mean_gap_bps": -2.5681348321643696
+   },
+   {
+    "instrument": "LINK/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 13.038674033150066,
+    "p95_abs_gap_bps": 54.441996420758755,
+    "max_abs_gap_bps": 230.5836503665215,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.26682664838304193,
+    "longest_run_bars": 9,
+    "mean_gap_bps": -1.6744691507509446
+   },
+   {
+    "instrument": "XLM/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 16.72886372410254,
+    "p95_abs_gap_bps": 89.39000336748936,
+    "max_abs_gap_bps": 359.0320765334831,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.25894183521883213,
+    "longest_run_bars": 16,
+    "mean_gap_bps": -3.1453592379847146
+   },
+   {
+    "instrument": "AVAX/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 14.568158168575263,
+    "p95_abs_gap_bps": 69.82933524286916,
+    "max_abs_gap_bps": 338.3004430124847,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.2524282939092675,
+    "longest_run_bars": 9,
+    "mean_gap_bps": -2.1763161053991986
+   },
+   {
+    "instrument": "LTC/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 10.816657652785722,
+    "p95_abs_gap_bps": 71.32352032008683,
+    "max_abs_gap_bps": 337.6365441906648,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.24705747914524054,
+    "longest_run_bars": 16,
+    "mean_gap_bps": -3.627863143167859
+   },
+   {
+    "instrument": "ADA/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 11.2082492714638,
+    "p95_abs_gap_bps": 51.1800222554365,
+    "max_abs_gap_bps": 170.97126227719085,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.2284310364529768,
+    "longest_run_bars": 9,
+    "mean_gap_bps": -1.6883417475218818
+   },
+   {
+    "instrument": "LINK/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 13.023916646934808,
+    "p95_abs_gap_bps": 54.099439786367,
+    "max_abs_gap_bps": 231.97550338684204,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.20157696263284197,
+    "longest_run_bars": 8,
+    "mean_gap_bps": -1.6275073855545785
+   },
+   {
+    "instrument": "AVAX/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 14.596602972397621,
+    "p95_abs_gap_bps": 69.83230458840194,
+    "max_abs_gap_bps": 339.64290508793124,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.200091418123643,
+    "longest_run_bars": 8,
+    "mean_gap_bps": -2.293264891777192
+   },
+   {
+    "instrument": "LTC/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 10.737294201861314,
+    "p95_abs_gap_bps": 71.2753268663796,
+    "max_abs_gap_bps": 339.91583036581454,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.1951776939778311,
+    "longest_run_bars": 16,
+    "mean_gap_bps": -2.9475771024913677
+   },
+   {
+    "instrument": "ADA/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 11.118093488664549,
+    "p95_abs_gap_bps": 51.27191187628999,
+    "max_abs_gap_bps": 167.3335758457617,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.16843789281225002,
+    "longest_run_bars": 6,
+    "mean_gap_bps": -1.7264516939835592
+   },
+   {
+    "instrument": "LTC/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 10.71811361200492,
+    "p95_abs_gap_bps": 71.13277147895059,
+    "max_abs_gap_bps": 341.360476663356,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.1550679922294595,
+    "longest_run_bars": 13,
+    "mean_gap_bps": -3.0337291622864333
+   },
+   {
+    "instrument": "LINK/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 12.924071082390798,
+    "p95_abs_gap_bps": 54.015074716007305,
+    "max_abs_gap_bps": 231.04760137329427,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.1527825391383842,
+    "longest_run_bars": 7,
+    "mean_gap_bps": -1.801339457772233
+   },
+   {
+    "instrument": "DOGE/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 7.71280325340129,
+    "p95_abs_gap_bps": 35.65510793130888,
+    "max_abs_gap_bps": 152.98048180059754,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.12844246371843218,
+    "longest_run_bars": 5,
+    "mean_gap_bps": -0.4074125916195183
+   },
+   {
+    "instrument": "ADA/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 11.061182163842886,
+    "p95_abs_gap_bps": 51.166632074166046,
+    "max_abs_gap_bps": 178.24663514004914,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.12558564735458805,
+    "longest_run_bars": 6,
+    "mean_gap_bps": -1.9109736359051646
+   },
+   {
+    "instrument": "DOGE/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 7.819219641878039,
+    "p95_abs_gap_bps": 35.68685324203902,
+    "max_abs_gap_bps": 152.98048180059754,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.08707576276996914,
+    "longest_run_bars": 5,
+    "mean_gap_bps": 0.01693269222399609
+   },
+   {
+    "instrument": "DOGE/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 7.799442896936348,
+    "p95_abs_gap_bps": 35.44757102111551,
+    "max_abs_gap_bps": 156.49727448566964,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.05633641869500629,
+    "longest_run_bars": 4,
+    "mean_gap_bps": -0.32085970472242514
+   },
+   {
+    "instrument": "SOL/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 4.354136429608468,
+    "p95_abs_gap_bps": 21.31462362693126,
+    "max_abs_gap_bps": 102.38095238095268,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.035538795566221006,
+    "longest_run_bars": 14,
+    "mean_gap_bps": -0.7750884791791696
+   },
+   {
+    "instrument": "XRP/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 4.000923289990688,
+    "p95_abs_gap_bps": 19.917078604698712,
+    "max_abs_gap_bps": 81.39792081397923,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.030967889384070392,
+    "longest_run_bars": 3,
+    "mean_gap_bps": -0.7103282012902912
+   },
+   {
+    "instrument": "SOL/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 4.491858506456836,
+    "p95_abs_gap_bps": 21.449779295794613,
+    "max_abs_gap_bps": 100.79365079365022,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.022397440292537995,
+    "longest_run_bars": 7,
+    "mean_gap_bps": -0.6375562788841451
+   },
+   {
+    "instrument": "DOT/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 11.868889303523478,
+    "p95_abs_gap_bps": 57.0775416636151,
+    "max_abs_gap_bps": 110.9418336653778,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.018055555555555554,
+    "longest_run_bars": 1,
+    "mean_gap_bps": -2.135231307267139
+   },
+   {
+    "instrument": "XRP/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 4.070832485243425,
+    "p95_abs_gap_bps": 19.88318104135356,
+    "max_abs_gap_bps": 81.10300081102918,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.016340989601188436,
+    "longest_run_bars": 3,
+    "mean_gap_bps": -0.6107461391765165
+   },
+   {
+    "instrument": "SOL/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 4.544421722334491,
+    "p95_abs_gap_bps": 21.51908499503086,
+    "max_abs_gap_bps": 100.00000000000009,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.013712718546451834,
+    "longest_run_bars": 7,
+    "mean_gap_bps": -0.7658311902575657
+   },
+   {
+    "instrument": "ETH/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 2.864761233168922,
+    "p95_abs_gap_bps": 15.219181756136457,
+    "max_abs_gap_bps": 66.57893201428733,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.013369900582790539,
+    "longest_run_bars": 2,
+    "mean_gap_bps": -0.6267286950488135
+   },
+   {
+    "instrument": "BTC/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "kucoin",
+    "bars": 8751,
+    "median_abs_gap_bps": 1.9536740688508303,
+    "p95_abs_gap_bps": 13.21025066707393,
+    "max_abs_gap_bps": 113.05075292805333,
+    "round_trip_cost_bps": 24.0,
+    "frac_bars_gap_exceeds_cost": 0.012341446691806651,
+    "longest_run_bars": 5,
+    "mean_gap_bps": -0.6251104731105057
+   },
+   {
+    "instrument": "XRP/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 4.363001745200101,
+    "p95_abs_gap_bps": 20.385950883407553,
+    "max_abs_gap_bps": 78.89110078891149,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.009827448291623814,
+    "longest_run_bars": 3,
+    "mean_gap_bps": -0.7765661416039982
+   },
+   {
+    "instrument": "ETH/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 2.9661802484182154,
+    "p95_abs_gap_bps": 15.426457023399731,
+    "max_abs_gap_bps": 67.12997478169002,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.006970631927779683,
+    "longest_run_bars": 2,
+    "mean_gap_bps": -0.3515311211108218
+   },
+   {
+    "instrument": "LINK/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 6.351284753413622,
+    "p95_abs_gap_bps": 33.24103479023882,
+    "max_abs_gap_bps": 146.58701037209676,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.006944444444444444,
+    "longest_run_bars": 1,
+    "mean_gap_bps": 1.27764937154283
+   },
+   {
+    "instrument": "BTC/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "okx",
+    "bars": 8751,
+    "median_abs_gap_bps": 2.144465761666492,
+    "p95_abs_gap_bps": 13.426824071894327,
+    "max_abs_gap_bps": 112.88343558282233,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.006399268655010856,
+    "longest_run_bars": 4,
+    "mean_gap_bps": -0.49870815331330237
+   },
+   {
+    "instrument": "BCH/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 3.283918190751245,
+    "p95_abs_gap_bps": 14.184515625797129,
+    "max_abs_gap_bps": 58.079945336523274,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0058219178082191785,
+    "longest_run_bars": 4,
+    "mean_gap_bps": -0.14946152617673125
+   },
+   {
+    "instrument": "BCH/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 6.701773393824606,
+    "p95_abs_gap_bps": 29.80504740121653,
+    "max_abs_gap_bps": 118.86404523258732,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.004166666666666667,
+    "longest_run_bars": 1,
+    "mean_gap_bps": -0.7375990110282298
+   },
+   {
+    "instrument": "ETH/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 2.828424981200506,
+    "p95_abs_gap_bps": 15.368863319764614,
+    "max_abs_gap_bps": 67.35687474473728,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0038852702548280195,
+    "longest_run_bars": 1,
+    "mean_gap_bps": -0.4436567545778665
+   },
+   {
+    "instrument": "BTC/USDT",
+    "exchange_a": "binanceus",
+    "exchange_b": "gate",
+    "bars": 8751,
+    "median_abs_gap_bps": 2.0518682785719555,
+    "p95_abs_gap_bps": 13.164630960351143,
+    "max_abs_gap_bps": 113.09537088678101,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0030853616729516627,
+    "longest_run_bars": 4,
+    "mean_gap_bps": -0.6781872519900806
+   },
+   {
+    "instrument": "BCH/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 4.069749965279756,
+    "p95_abs_gap_bps": 16.075138796250773,
+    "max_abs_gap_bps": 61.10835274796722,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0027397260273972603,
+    "longest_run_bars": 1,
+    "mean_gap_bps": 1.072456147384202
+   },
+   {
+    "instrument": "LTC/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 6.020038419879414,
+    "p95_abs_gap_bps": 26.53454710875591,
+    "max_abs_gap_bps": 77.23023216890223,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.001388888888888889,
+    "longest_run_bars": 1,
+    "mean_gap_bps": 1.3539237815326695
+   },
+   {
+    "instrument": "ADA/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.812148481440291,
+    "p95_abs_gap_bps": 9.246630852839107,
+    "max_abs_gap_bps": 33.95585738539819,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0005707762557077625,
+    "longest_run_bars": 2,
+    "mean_gap_bps": -0.03935863418720642
+   },
+   {
+    "instrument": "AVAX/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.9448632452018222,
+    "p95_abs_gap_bps": 6.953643536968368,
+    "max_abs_gap_bps": 36.04902667628029,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0005707762557077625,
+    "longest_run_bars": 2,
+    "mean_gap_bps": 0.5281424978076906
+   },
+   {
+    "instrument": "AVAX/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.176633842218556,
+    "p95_abs_gap_bps": 8.74648322020821,
+    "max_abs_gap_bps": 35.98117907556042,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.00034246575342465754,
+    "longest_run_bars": 2,
+    "mean_gap_bps": -0.40447534287421744
+   },
+   {
+    "instrument": "DOT/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 3.1626388025263186,
+    "p95_abs_gap_bps": 11.754391984944101,
+    "max_abs_gap_bps": 37.82894736842013,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.00022831050228310502,
+    "longest_run_bars": 1,
+    "mean_gap_bps": 0.011375590640827006
+   },
+   {
+    "instrument": "DOT/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.5035994040373266,
+    "p95_abs_gap_bps": 10.954707942660043,
+    "max_abs_gap_bps": 41.118421052630524,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.00022831050228310502,
+    "longest_run_bars": 1,
+    "mean_gap_bps": -0.0002113678805605796
+   },
+   {
+    "instrument": "DOT/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 11.10729114325748,
+    "p95_abs_gap_bps": 49.57846340887385,
+    "max_abs_gap_bps": 221.84300341296927,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.00011416828405069072,
+    "longest_run_bars": 1,
+    "mean_gap_bps": -1.1067156769767046
+   },
+   {
+    "instrument": "ADA/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.871500418129558,
+    "p95_abs_gap_bps": 9.038741617281127,
+    "max_abs_gap_bps": 35.09113948727993,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.00011415525114155251,
+    "longest_run_bars": 1,
+    "mean_gap_bps": 0.22719957677792726
+   },
+   {
+    "instrument": "DOT/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.391248055940709,
+    "p95_abs_gap_bps": 8.661144898473355,
+    "max_abs_gap_bps": 32.97156202775042,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.00011415525114155251,
+    "longest_run_bars": 1,
+    "mean_gap_bps": -0.010582253169888763
+   },
+   {
+    "instrument": "XLM/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.8865595698346347,
+    "p95_abs_gap_bps": 10.000000000000009,
+    "max_abs_gap_bps": 31.507876969243398,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.00011415525114155251,
+    "longest_run_bars": 1,
+    "mean_gap_bps": 0.27887637084980843
+   },
+   {
+    "instrument": "ADA/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.7428571485899056,
+    "p95_abs_gap_bps": 8.048451741041903,
+    "max_abs_gap_bps": 29.62962962962834,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.18650259323135304
+   },
+   {
+    "instrument": "AVAX/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.1821356295387284,
+    "p95_abs_gap_bps": 8.438980476732524,
+    "max_abs_gap_bps": 34.443168771527425,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.12293975771874531
+   },
+   {
+    "instrument": "BCH/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 3.4497358028062752,
+    "p95_abs_gap_bps": 12.224307640689988,
+    "max_abs_gap_bps": 34.31661409407649,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.9193528200034131
+   },
+   {
+    "instrument": "BTC/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.5276342245308374,
+    "p95_abs_gap_bps": 1.7879680851828335,
+    "max_abs_gap_bps": 7.423763883922518,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.05296006607784528
+   },
+   {
+    "instrument": "BTC/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.5226319117812572,
+    "p95_abs_gap_bps": 1.6183407344381724,
+    "max_abs_gap_bps": 3.905502523675608,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.17963704661918478
+   },
+   {
+    "instrument": "BTC/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.6586939370334388,
+    "p95_abs_gap_bps": 2.0826327678074565,
+    "max_abs_gap_bps": 6.4924583034642325,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.12673808973814074
+   },
+   {
+    "instrument": "DOGE/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.5825917933309785,
+    "p95_abs_gap_bps": 5.663310606584979,
+    "max_abs_gap_bps": 24.043715846995273,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.08563953414803757
+   },
+   {
+    "instrument": "DOGE/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.1291142135005927,
+    "p95_abs_gap_bps": 3.577209603090103,
+    "max_abs_gap_bps": 14.746155466610622,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.3391022076197141
+   },
+   {
+    "instrument": "DOGE/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.542138955889505,
+    "p95_abs_gap_bps": 5.724164000107445,
+    "max_abs_gap_bps": 23.986044483209625,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.42540454572688824
+   },
+   {
+    "instrument": "ETH/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.5637119401508128,
+    "p95_abs_gap_bps": 1.9114636585982336,
+    "max_abs_gap_bps": 9.616074632219362,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.1833162635084881
+   },
+   {
+    "instrument": "ETH/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.5734986284350319,
+    "p95_abs_gap_bps": 1.8345779403741134,
+    "max_abs_gap_bps": 9.422659311584258,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.09177626095197226
+   },
+   {
+    "instrument": "ETH/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.7003581382586388,
+    "p95_abs_gap_bps": 2.2756056593492002,
+    "max_abs_gap_bps": 9.422659311584258,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.27516268878979083
+   },
+   {
+    "instrument": "LINK/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.8124038545153098,
+    "p95_abs_gap_bps": 6.9544848113659565,
+    "max_abs_gap_bps": 21.257651641625188,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.12792690181505442
+   },
+   {
+    "instrument": "LINK/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.6803898978945409,
+    "p95_abs_gap_bps": 6.496494690274576,
+    "max_abs_gap_bps": 22.515278224510826,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.17476481508771716
+   },
+   {
+    "instrument": "LINK/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.643974212796051,
+    "p95_abs_gap_bps": 5.789801919896858,
+    "max_abs_gap_bps": 20.379252926410185,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.04730678370397463
+   },
+   {
+    "instrument": "LTC/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.9529344513496971,
+    "p95_abs_gap_bps": 6.728399743273272,
+    "max_abs_gap_bps": 23.45215759850028,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.5928778331625679
+   },
+   {
+    "instrument": "LTC/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.8744142455479063,
+    "p95_abs_gap_bps": 6.008712633318591,
+    "max_abs_gap_bps": 22.543678376856224,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.08752351394582054
+   },
+   {
+    "instrument": "LTC/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.8959143217106567,
+    "p95_abs_gap_bps": 5.777216247193404,
+    "max_abs_gap_bps": 23.397285914834587,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.6809643662885309
+   },
+   {
+    "instrument": "SOL/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.1530700528389337,
+    "p95_abs_gap_bps": 3.5323519334572446,
+    "max_abs_gap_bps": 12.154888001387754,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.008472750658271567
+   },
+   {
+    "instrument": "SOL/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.042970390986997,
+    "p95_abs_gap_bps": 2.7281593814822975,
+    "max_abs_gap_bps": 11.081014528441235,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.12801293487594265
+   },
+   {
+    "instrument": "SOL/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.1683607898127502,
+    "p95_abs_gap_bps": 3.553702375056533,
+    "max_abs_gap_bps": 11.26601887058154,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.13670201896197184
+   },
+   {
+    "instrument": "XLM/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 3.2486872271098033,
+    "p95_abs_gap_bps": 11.037649447734776,
+    "max_abs_gap_bps": 33.44481605351169,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.30164993027466386
+   },
+   {
+    "instrument": "XLM/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 2.2734592781153973,
+    "p95_abs_gap_bps": 8.677054892325176,
+    "max_abs_gap_bps": 34.36222525031063,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.5786756921494818
+   },
+   {
+    "instrument": "XRP/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "kucoin",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.5452751834515999,
+    "p95_abs_gap_bps": 5.844847219062529,
+    "max_abs_gap_bps": 14.912891986063048,
+    "round_trip_cost_bps": 34.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.06750137314152466
+   },
+   {
+    "instrument": "XRP/USDT",
+    "exchange_a": "gate",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 1.4306151645210319,
+    "p95_abs_gap_bps": 5.79311358078993,
+    "max_abs_gap_bps": 16.02787456445931,
+    "round_trip_cost_bps": 39.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.16648753297043747
+   },
+   {
+    "instrument": "XRP/USDT",
+    "exchange_a": "kucoin",
+    "exchange_b": "okx",
+    "bars": 8760,
+    "median_abs_gap_bps": 0.9377156030188072,
+    "p95_abs_gap_bps": 3.263854008366926,
+    "max_abs_gap_bps": 11.66558651976679,
+    "round_trip_cost_bps": 29.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.09914874160108933
+   },
+   {
+    "instrument": "ADA/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 3.990622038210212,
+    "p95_abs_gap_bps": 17.917459640374616,
+    "max_abs_gap_bps": 87.03980169572745,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.018557356452629414
+   },
+   {
+    "instrument": "ADA/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 3.3134735358392176,
+    "p95_abs_gap_bps": 13.742662688003271,
+    "max_abs_gap_bps": 55.832100094175274,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.6990206392767959
+   },
+   {
+    "instrument": "ADA/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 3.224760478603983,
+    "p95_abs_gap_bps": 13.681990160460677,
+    "max_abs_gap_bps": 34.836212457889374,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.9105075687802532
+   },
+   {
+    "instrument": "AVAX/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 5.197891141307531,
+    "p95_abs_gap_bps": 20.968276800381936,
+    "max_abs_gap_bps": 64.80144958692979,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.025734095610815282
+   },
+   {
+    "instrument": "AVAX/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 4.605823271022214,
+    "p95_abs_gap_bps": 20.75056198569419,
+    "max_abs_gap_bps": 54.83832150040335,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.31247304976647317
+   },
+   {
+    "instrument": "AVAX/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 4.493040732774789,
+    "p95_abs_gap_bps": 16.725768321513392,
+    "max_abs_gap_bps": 46.203603881100896,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 1.6025843199165248
+   },
+   {
+    "instrument": "BCH/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 4.476897664293933,
+    "p95_abs_gap_bps": 20.187545543788993,
+    "max_abs_gap_bps": 139.68936211780746,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.14680207696727118
+   },
+   {
+    "instrument": "BCH/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 6.675147388883751,
+    "p95_abs_gap_bps": 25.263377858997686,
+    "max_abs_gap_bps": 87.19522041014116,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.09443225278308841
+   },
+   {
+    "instrument": "BTC/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 0.7731926492748897,
+    "p95_abs_gap_bps": 2.710742482778695,
+    "max_abs_gap_bps": 21.50442923293694,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.15137867474997352
+   },
+   {
+    "instrument": "BTC/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 0.7887466741102189,
+    "p95_abs_gap_bps": 3.123259836367186,
+    "max_abs_gap_bps": 18.153541502772264,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.36607634822354795
+   },
+   {
+    "instrument": "BTC/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 0.8694415287824331,
+    "p95_abs_gap_bps": 3.9852612544714057,
+    "max_abs_gap_bps": 18.694521600075564,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.7292868833758666
+   },
+   {
+    "instrument": "DOGE/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 2.1848372296251473,
+    "p95_abs_gap_bps": 9.40137285820053,
+    "max_abs_gap_bps": 72.08853690729877,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.06654868283315885
+   },
+   {
+    "instrument": "DOGE/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 2.232061758103976,
+    "p95_abs_gap_bps": 9.329883620879823,
+    "max_abs_gap_bps": 25.149865637703606,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.09448082682636527
+   },
+   {
+    "instrument": "DOGE/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 3.1129649822941863,
+    "p95_abs_gap_bps": 13.257481663272673,
+    "max_abs_gap_bps": 74.71875639190051,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.6421668580935387
+   },
+   {
+    "instrument": "DOT/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 4.582043883861742,
+    "p95_abs_gap_bps": 16.85220853955392,
+    "max_abs_gap_bps": 39.98769609351083,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 1.2588732565097656
+   },
+   {
+    "instrument": "ETH/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 1.0370919940472234,
+    "p95_abs_gap_bps": 3.986487960560559,
+    "max_abs_gap_bps": 34.90907811895427,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.012111155790842806
+   },
+   {
+    "instrument": "ETH/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 1.191001269302272,
+    "p95_abs_gap_bps": 4.656872697029127,
+    "max_abs_gap_bps": 24.767519601287535,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.23227744227616462
+   },
+   {
+    "instrument": "ETH/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 0.9992997131191839,
+    "p95_abs_gap_bps": 4.489776470033677,
+    "max_abs_gap_bps": 15.774432686321838,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.363399543252613
+   },
+   {
+    "instrument": "LINK/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 5.503144654088743,
+    "p95_abs_gap_bps": 27.59139288209822,
+    "max_abs_gap_bps": 146.0089766006978,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.20931615576748078
+   },
+   {
+    "instrument": "LINK/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 4.124657793274089,
+    "p95_abs_gap_bps": 15.203926345016438,
+    "max_abs_gap_bps": 131.95767195767206,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 2.399637736690621
+   },
+   {
+    "instrument": "LTC/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 3.3986631924776134,
+    "p95_abs_gap_bps": 15.636118855233754,
+    "max_abs_gap_bps": 94.30840502978155,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.4425977676074777
+   },
+   {
+    "instrument": "LTC/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 2.3103284703446247,
+    "p95_abs_gap_bps": 9.34538401307131,
+    "max_abs_gap_bps": 18.80536447765646,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.8658140627424826
+   },
+   {
+    "instrument": "SOL/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 1.230365418529722,
+    "p95_abs_gap_bps": 4.905120825461019,
+    "max_abs_gap_bps": 29.36874213337104,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.1862585636746463
+   },
+   {
+    "instrument": "SOL/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 1.6339000707288331,
+    "p95_abs_gap_bps": 6.044179438835116,
+    "max_abs_gap_bps": 45.524595681363245,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.5209063180642662
+   },
+   {
+    "instrument": "SOL/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 1.4137272990688565,
+    "p95_abs_gap_bps": 5.2123437009842775,
+    "max_abs_gap_bps": 51.40021269053552,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.5016585642335631
+   },
+   {
+    "instrument": "XLM/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 3.5682948230486566,
+    "p95_abs_gap_bps": 14.804159189227951,
+    "max_abs_gap_bps": 89.38769429408522,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.6049561185844021
+   },
+   {
+    "instrument": "XLM/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 3.5008970391509076,
+    "p95_abs_gap_bps": 19.620924644905557,
+    "max_abs_gap_bps": 45.993474974138636,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -1.6898807681150314
+   },
+   {
+    "instrument": "XLM/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 3.425383192870446,
+    "p95_abs_gap_bps": 12.827317233506603,
+    "max_abs_gap_bps": 37.29190871200716,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.10372655247880647
+   },
+   {
+    "instrument": "XRP/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "coinbase",
+    "bars": 8759,
+    "median_abs_gap_bps": 1.2441099171112135,
+    "p95_abs_gap_bps": 4.986443049350032,
+    "max_abs_gap_bps": 22.369750324721103,
+    "round_trip_cost_bps": 164.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.3462716410140189
+   },
+   {
+    "instrument": "XRP/USD",
+    "exchange_a": "bitstamp",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 1.4523199397659114,
+    "p95_abs_gap_bps": 6.054368283932298,
+    "max_abs_gap_bps": 14.995576844241132,
+    "round_trip_cost_bps": 70.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": 0.12401179867928579
+   },
+   {
+    "instrument": "XRP/USD",
+    "exchange_a": "coinbase",
+    "exchange_b": "kraken",
+    "bars": 720,
+    "median_abs_gap_bps": 1.4210050618235215,
+    "p95_abs_gap_bps": 5.5286044951676745,
+    "max_abs_gap_bps": 15.328083989502028,
+    "round_trip_cost_bps": 150.0,
+    "frac_bars_gap_exceeds_cost": 0.0,
+    "longest_run_bars": 0,
+    "mean_gap_bps": -0.7657954092726063
+   }
+  ],
+  "label": "INDICATIVE ONLY: candle closes are not simultaneous executable bid/ask prices; no profitability claim is made",
+  "candles_compared": 1505568
+ },
+ "strategies": [],
+ "verdict": "FAIL: no configuration produced positive arbitrage PnL after costs on the selection window",
+ "runtime_s": 106.7,
+ "config_fingerprint": "f268b2b95b0ec3c0",
+ "config_snapshot": {
+  "statarb": {
+   "exchange": "okx",
+   "timeframe": "1h",
+   "corr_min": 0.6,
+   "fdr_alpha": 0.1,
+   "adf_alpha": 0.1,
+   "require_kpss": false,
+   "halflife_min": 2,
+   "halflife_max": 200,
+   "beta_drift_max": 0.5,
+   "max_pairs": 6,
+   "max_pairs_per_asset": 2,
+   "spread_type": "hedge",
+   "hedge_method": "rolling",
+   "lookback": 120,
+   "z_entry": 2.0,
+   "z_exit": 0.5,
+   "z_stop": 3.5,
+   "max_hold_bars": 240,
+   "allow_short": true,
+   "short_cost_bps_per_day": 3.0,
+   "pair_notional_pct": 0.4
+  },
+  "xarb": {
+   "mode": "prefunded",
+   "min_net_edge_bps": 5.0,
+   "max_notional_quote": 50.0,
+   "inventory_split": 0.5,
+   "latency_vol_bps_per_sqrt_s": 2.0,
+   "book_depth": 20,
+   "transfer": {
+    "default_delay_min": 30,
+    "default_withdraw_fee_quote": 5.0,
+    "risk_z": 2.0,
+    "assumed_vol_bps_per_sqrt_min": 15.0
+   }
+  },
+  "research": {
+   "search": "grid",
+   "n_random": 40,
+   "seed": 7,
+   "train_frac": 0.6,
+   "val_frac": 0.2,
+   "wf_folds": 3,
+   "min_trades": 10,
+   "workers": 2,
+   "statarb_grid": {
+    "z_entry": [
+     1.5,
+     2.0,
+     2.5
+    ],
+    "z_exit": [
+     0.0,
+     0.5
+    ],
+    "z_stop": [
+     3.0,
+     4.0
+    ],
+    "lookback": [
+     60,
+     120,
+     240
+    ],
+    "hedge_method": [
+     "rolling",
+     "static"
+    ]
+   },
+   "xarb_grid": {
+    "min_net_edge_bps": [
+     0,
+     5,
+     10,
+     20
+    ],
+    "max_notional_quote": [
+     25,
+     50,
+     100,
+     250
+    ],
+    "latency_ms": [
+     250,
+     1000
+    ]
+   }
+  },
+  "risk": {
+   "max_capital_allocation": 1.0,
+   "max_position_pct": 0.5,
+   "max_open_positions": 4,
+   "max_daily_loss_pct": 0.05,
+   "max_drawdown_pct": 0.2,
+   "max_asset_exposure_pct": 0.6,
+   "max_exchange_exposure_pct": 0.7,
+   "min_net_profit_bps": 5.0,
+   "max_slippage_bps": 30.0,
+   "min_liquidity_quote": 500.0,
+   "max_data_age_ms": 5000
+  },
+  "fees": {
+   "source_order": [
+    "override",
+    "ccxt_market",
+    "default"
+   ],
+   "default_taker_bps": 10.0,
+   "default_maker_bps": 8.0,
+   "overrides_taker_bps": {}
+  },
+  "execution": {
+   "order_type": "market",
+   "slippage_buffer_bps": 2.0,
+   "latency_ms": 500,
+   "max_participation": 0.1,
+   "max_book_wait_ms": 5000
+  },
+  "backtest": {
+   "capital": 100.0,
+   "fee_multiplier": 1.0,
+   "candle_slippage_bps": 5.0,
+   "monte_carlo_runs": 500
+  }
+ }
+}
