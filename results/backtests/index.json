@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "backtests-20261212T220025Z",
+   "generated": "2026-12-12T22:00:25Z",
+   "family": "statarb",
+   "strategy": "statarb:okx:AVAX/USDT~ADA/USDT",
+   "label": "run 49031589047",
+   "data_mode": "historical_candles",
+   "trades": 161,
+   "roi": -0.1942437481074185,
+   "max_drawdown": -0.2029742449000026,
+   "sharpe": -3.4964719683272922,
+   "days": 364.99,
+   "status": null
+  },
+  {
    "id": "backtests-20261212T220018Z",
    "generated": "2026-12-12T22:00:18Z",
    "family": "statarb",
