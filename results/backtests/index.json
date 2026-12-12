@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "backtests-20261212T220018Z",
+   "generated": "2026-12-12T22:00:18Z",
+   "family": "statarb",
+   "strategy": "statarb:okx:XRP/USDT~AVAX/USDT",
+   "label": "run 49031579864",
+   "data_mode": "historical_candles",
+   "trades": 136,
+   "roi": -0.20092338012397648,
+   "max_drawdown": -0.20328596494982332,
+   "sharpe": -4.092955522139014,
+   "days": 364.99,
+   "status": null
+  },
+  {
    "id": "backtests-20261212T220007Z",
    "generated": "2026-12-12T22:00:07Z",
    "family": "statarb",
