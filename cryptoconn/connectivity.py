@@ -1,5 +1,5 @@
 """Public connectivity test. Reports what ACTUALLY worked; an exchange is 'connected' only if live calls passed.
-  python -m cryptoconn.connectivity [--only binance,bybit] [--exclude x] [--ws-seconds 20] [--out results_crypto]
+  python -m cryptoconn.connectivity [--only binance,bybit] [--exclude x] [--ws-seconds 20] [--out results/connectivity]
 Bounded runtime; no keys; read-only public endpoints."""
 from __future__ import annotations
 
@@ -163,7 +163,7 @@ async def test_ws(ex_id, cfg, client, symbols, seconds) -> dict:
     return out
 
 
-def run(cfgfile=None, only=None, exclude=None, ws_seconds=20, out_dir="results_crypto", workers=6, no_ws=False) -> dict:
+def run(cfgfile=None, only=None, exclude=None, ws_seconds=20, out_dir="results/connectivity", workers=6, no_ws=False) -> dict:
     cfg = C.load(cfgfile or C.DEFAULT_PATH, only, exclude)
     ids = list(cfg["exchanges"])
     t0 = time.time()
@@ -240,7 +240,7 @@ def main(argv=None) -> int:
     ap.add_argument("--exclude")
     ap.add_argument("--ws-seconds", type=float, default=20)
     ap.add_argument("--no-ws", action="store_true")
-    ap.add_argument("--out", default="results_crypto")
+    ap.add_argument("--out", default="results/connectivity")
     a = ap.parse_args(argv)
     rep = run(a.config, a.only.split(",") if a.only else None, a.exclude.split(",") if a.exclude else None, a.ws_seconds, a.out, no_ws=a.no_ws)
     print(markdown(rep))

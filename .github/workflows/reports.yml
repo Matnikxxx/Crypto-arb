@@ -1,0 +1,59 @@
+name: 6. Reports and dashboard
+
+# Manual only. Builds the static dashboard from the saved results (platform-results branch) and uploads it as an
+# artifact. Optionally publishes it with GitHub Pages (free for public repositories; private repositories need a
+# paid plan for Pages, in which case download the artifact and open index.html locally via a static server).
+on:
+  workflow_dispatch:
+    inputs:
+      deploy_pages:
+        description: "Also deploy to GitHub Pages (Settings > Pages > Source: GitHub Actions must be enabled)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - name: Build site and report
+        run: |
+          python -m reporting.build --results results --out site
+          cat results/REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-site
+          path: site
+          retention-days: 30
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ inputs.deploy_pages }}
+        with:
+          path: site
+  deploy:
+    if: ${{ inputs.deploy_pages }}
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

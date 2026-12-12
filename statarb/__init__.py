@@ -1,1 +1,1 @@
-"""Statistical arbitrage research framework (research/paper only, no live trading)."""
+"""Statistical arbitrage / pairs trading for crypto (research/paper only)."""

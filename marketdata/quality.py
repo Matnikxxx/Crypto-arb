@@ -1,110 +1,115 @@
-"""Data-quality checks. Report only: this module NEVER fills, drops or alters market data
-(a filled gap can fabricate a trading opportunity)."""
+"""Data-quality checks for 24/7 crypto candles and order books.
+Policy: impossible rows (non-positive/NaN price, high<low, OHLC inconsistent, negative volume, future or still-forming
+candle) are REJECTED before storage and counted. Everything else (gaps, outliers, flat runs, cross-exchange deviations)
+is REPORTED, never filled, dropped or altered: a filled gap can fabricate a trading opportunity."""
 from __future__ import annotations
+
+import math
 
 import numpy as np
 import pandas as pd
-from pandas.tseries.holiday import (AbstractHolidayCalendar, GoodFriday, Holiday, USLaborDay,
-                                    USMartinLutherKingJr, USMemorialDay, USPresidentsDay, USThanksgivingDay,
-                                    nearest_workday)
 
-INTERVAL_MIN = {"1min": 1, "5min": 5, "15min": 15, "30min": 30, "45min": 45, "1h": 60, "2h": 120, "4h": 240}
+from core.util import now_ms, tf_ms
 
 
-class NYSEApprox(AbstractHolidayCalendar):
-    """Approximate NYSE full-day closures (no early closes, no ad-hoc closures). Missing-candle counts for
-    US equities are therefore approximate: dates it flags must be reviewed, not auto-filled."""
-    rules = [Holiday("NewYear", month=1, day=1, observance=nearest_workday), USMartinLutherKingJr, USPresidentsDay,
-             GoodFriday, USMemorialDay, Holiday("Juneteenth", month=6, day=19, start_date="2022-01-01", observance=nearest_workday),
-             Holiday("July4", month=7, day=4, observance=nearest_workday), USLaborDay, USThanksgivingDay,
-             Holiday("Xmas", month=12, day=25, observance=nearest_workday)]
+def validate_rows(rows, timeframe, now=None):
+    """rows: [(ts, o, h, l, c, v)] from an exchange. Returns (good_rows_sorted_unique, rejected: dict[reason]=count).
+    The newest candle is rejected while still forming (ts + tf > now): it would change after we stored it."""
+    now = now or now_ms()
+    step = tf_ms(timeframe)
+    good, rej, seen = [], {}, set()
+
+    def bad(r):
+        rej[r] = rej.get(r, 0) + 1
+    for r in rows:
+        ts, o, h, l, c, v = r[:6]
+        vals = (o, h, l, c)
+        if any(x is None or (isinstance(x, float) and math.isnan(x)) for x in vals):
+            bad("nan_price"); continue
+        o, h, l, c = map(float, vals)
+        v = float(v or 0)
+        if min(o, h, l, c) <= 0:
+            bad("nonpositive_price"); continue
+        if h < max(o, c, l) - 1e-12 or l > min(o, c, h) + 1e-12:
+            bad("ohlc_inconsistent"); continue
+        if v < 0:
+            bad("negative_volume"); continue
+        if ts % step:
+            bad("misaligned_timestamp"); continue
+        if ts + step > now:
+            bad("incomplete_or_future"); continue
+        if ts in seen:
+            bad("duplicate_in_batch"); continue
+        seen.add(ts)
+        good.append((int(ts), o, h, l, c, v))
+    good.sort()
+    return good, rej
 
 
-def check(df: pd.DataFrame, interval: str, *, kind="stock", exchange_tz="America/New_York", max_ret=None) -> dict:
-    """kind: 'stock' (weekday+NYSE-holiday calendar for daily) | 'fx' (weekdays, no holidays, no volume)."""
-    hard, warn, st = [], [], {"n": len(df)}
+def check_series(df: pd.DataFrame, timeframe: str, max_ret: float | None = None) -> dict:
+    """Report on a stored series (index = UTC timestamps). Never mutates df."""
+    st = {"n": int(len(df))}
+    warn, hard = [], []
     if df.empty:
         return {"ok": False, "hard": ["empty"], "warnings": [], "stats": st}
-    intraday = interval in INTERVAL_MIN
     idx = df.index
     st["first"], st["last"] = str(idx.min()), str(idx.max())
-    dups = int(idx.duplicated().sum())
-    st["duplicates"] = dups
-    if dups:
-        hard.append(f"{dups} duplicate timestamps")
+    if idx.duplicated().any():
+        hard.append(f"{int(idx.duplicated().sum())} duplicate timestamps")
     if not idx.is_monotonic_increasing:
-        hard.append("timestamps not ascending")
-    if intraday and (idx.tz is None or str(idx.tz) != "UTC"):
-        hard.append("intraday index must be tz-aware UTC")
-    if not intraday and idx.tz is not None:
-        hard.append("daily index must be naive calendar dates")
-    if st["last"] and pd.Timestamp(idx.max()).tz_localize(None) > pd.Timestamp.now() + pd.Timedelta(days=1):
-        hard.append("timestamps in the future")
-    px = df[["open", "high", "low", "close"]]
-    nonpos = int((px <= 0).any(axis=1).sum()) + int(px.isna().any(axis=1).sum())
-    st["nonpositive_or_nan_price"] = nonpos
-    if nonpos:
-        hard.append(f"{nonpos} rows with non-positive/NaN prices")
-    bad = int(((df.high < df[["open", "close", "low"]].max(axis=1) - 1e-9) | (df.low > df[["open", "close", "high"]].min(axis=1) + 1e-9)).sum())
-    st["ohlc_inconsistent"] = bad
-    if bad:
-        hard.append(f"{bad} rows violate high>=max(o,c,l) / low<=min(o,c,h)")
-    if kind != "fx" and "volume" in df:
-        v = df["volume"]
-        if (v < 0).any():
-            hard.append("negative volume")
-        st["zero_volume_frac"] = float((v == 0).mean())
-        if st["zero_volume_frac"] > 0.05:
-            warn.append(f"{st['zero_volume_frac']:.1%} zero-volume bars")
-    # --- gaps (reported, never filled) ---
-    if not intraday:
-        days = pd.DatetimeIndex(idx).normalize()
-        exp = pd.bdate_range(days.min(), days.max())
-        if kind == "stock":
-            exp = exp.difference(NYSEApprox().holidays(days.min(), days.max()))
-        missing = exp.difference(days)
-        extra = days.difference(exp)
-        st["missing_candles"], st["unexpected_candles"] = len(missing), len(extra)
-        st["missing_sample"] = [str(d.date()) for d in missing[:20]]
-        if len(missing):
-            warn.append(f"{len(missing)} missing daily candles vs approximate calendar")
-        if len(extra) and kind == "stock":
-            warn.append(f"{len(extra)} candles on non-trading days (weekend/holiday)")
-    else:
-        step = pd.Timedelta(minutes=INTERVAL_MIN[interval])
-        loc = idx.tz_convert(exchange_tz) if idx.tz is not None else idx
-        s = pd.Series(loc)
-        same_day = s.dt.date == s.dt.date.shift()
-        gap = s.diff()
-        inday_gaps = gap[same_day & (gap > step * 1.5)]
-        st["intraday_gaps"] = int(len(inday_gaps))
-        st["intraday_missing_bars"] = int(((inday_gaps / step).round() - 1).sum())
-        if len(inday_gaps):
-            warn.append(f"{len(inday_gaps)} intra-session gaps (~{st['intraday_missing_bars']} bars)")
-    # --- outliers / staleness (flag only) ---
-    r = df["close"].pct_change().dropna()
-    lim = max_ret if max_ret is not None else (0.40 if not intraday else 0.15)
-    big = r[r.abs() > lim]
-    mad = (r - r.median()).abs().median() or 1e-12
-    robust = r[((r - r.median()).abs() / (1.4826 * mad)) > 12] if len(r) > 30 else r.iloc[0:0]
-    st["return_outliers"], st["robust_outliers"] = int(len(big)), int(len(robust))
-    st["outlier_sample"] = [str(i) for i in big.index[:10]]
-    if len(big):
-        warn.append(f"{len(big)} returns > {lim:.0%} (bad tick or unadjusted split?)")
-    run = (df["close"].diff() == 0).astype(int)
-    longest = int(run.groupby((run == 0).cumsum()).sum().max()) if len(run) else 0
-    st["longest_flat_run"] = longest
-    if longest >= 5 and not intraday:
-        warn.append(f"stale price: {longest} consecutive unchanged closes")
+        hard.append("timestamps out of order")
+    step = pd.Timedelta(milliseconds=tf_ms(timeframe))
+    expected = int((idx.max() - idx.min()) / step) + 1
+    st["expected"], st["missing"] = expected, expected - len(idx)
+    st["coverage"] = round(len(idx) / expected, 4) if expected else None
+    gaps = idx.to_series().diff()
+    big = gaps[gaps > step]
+    st["gaps"] = int(len(big))
+    st["largest_gap_bars"] = int((big.max() / step) - 1) if len(big) else 0
+    if st["missing"]:
+        warn.append(f"{st['missing']} missing candles in {st['gaps']} gaps (largest {st['largest_gap_bars']} bars); NOT filled")
+    r = np.log(df["close"]).diff().dropna()
+    if len(r) > 30:
+        mad = (r - r.median()).abs().median() or 1e-12
+        z = (r - r.median()).abs() / (1.4826 * mad)
+        lim = max_ret if max_ret is not None else 0.25
+        st["return_outliers"] = int(((z > 15) & (r.abs() > lim / 5)).sum())
+        st["extreme_moves"] = int((r.abs() > lim).sum())
+        if st["extreme_moves"]:
+            warn.append(f"{st['extreme_moves']} log-returns beyond {lim:.0%} (possible bad tick)")
+    st["zero_volume_frac"] = float((df["volume"] == 0).mean())
+    if st["zero_volume_frac"] > 0.05:
+        warn.append(f"{st['zero_volume_frac']:.1%} zero-volume candles (illiquid)")
+    flat = (df["close"].diff() == 0).astype(int)
+    st["longest_flat_run"] = int(flat.groupby((flat == 0).cumsum()).sum().max()) if len(flat) else 0
+    if st["longest_flat_run"] >= 24:
+        warn.append(f"stale price: {st['longest_flat_run']} unchanged closes")
     return {"ok": not hard, "hard": hard, "warnings": warn, "stats": st}
 
 
-def merge_incremental(old: pd.DataFrame, new: pd.DataFrame, rel_tol=1e-6):
-    """Merge a re-fetched tail into stored history. Returns (merged, adjusted_flag).
-    adjusted_flag=True when overlapping closes differ => back-adjustment (split/dividend) happened and the
-    caller must re-download the full history to keep prices consistent."""
-    ov = old.index.intersection(new.index)
-    if len(ov) and not np.allclose(old.loc[ov, "close"], new.loc[ov, "close"], rtol=rel_tol, atol=0):
-        return old, True
-    merged = pd.concat([old[~old.index.isin(new.index)], new]).sort_index()
-    return merged, False
+def cross_exchange_deviation(closes: pd.DataFrame, threshold=0.05) -> dict:
+    """closes: ts x exchange for ONE equivalent instrument (same base AND quote). Flags bars where an exchange
+    deviates from the cross-exchange median by more than threshold (abnormal price / wrong mapping)."""
+    med = closes.median(axis=1)
+    dev = closes.div(med, axis=0) - 1
+    flags = (dev.abs() > threshold)
+    return {"bars": int(len(closes)), "flagged": {c: int(flags[c].sum()) for c in closes},
+            "max_abs_dev": {c: float(dev[c].abs().max()) if dev[c].notna().any() else None for c in closes}}
+
+
+def book_problems(ob, max_age_ms: int, now=None) -> list[str]:
+    """Reasons an order book must NOT be treated as executable. Empty list = usable."""
+    p = []
+    if not ob.bids or not ob.asks:
+        p.append("empty_side")
+    elif ob.crossed:
+        p.append("crossed")
+    if ob.is_stale(max_age_ms, now):
+        p.append("stale")
+    for side, desc in ((ob.bids, True), (ob.asks, False)):
+        prices = [x[0] for x in side]
+        if prices != sorted(prices, reverse=desc):
+            p.append("unsorted"); break
+        if any(s <= 0 or q <= 0 for q, s in side):
+            p.append("nonpositive_level"); break
+    return p

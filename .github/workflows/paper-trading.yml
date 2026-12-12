@@ -1,0 +1,91 @@
+name: 5. Paper trading
+
+# Manual only. Simulated fills on live PUBLIC market data for a bounded time, then the paper account is saved and
+# the job exits. A GitHub Actions job is not a server: it stops at `minutes` (max 340) or when cancelled.
+# Cancelling sends a signal; the runner saves state and the final step still persists it.
+on:
+  workflow_dispatch:
+    inputs:
+      strategies:
+        description: "xarb, statarb or both (comma separated)"
+        type: string
+        default: "xarb"
+      minutes:
+        description: "Runtime in minutes (1-340)"
+        type: string
+        default: "30"
+      capital:
+        description: "Virtual starting capital per strategy (only used for a new account)"
+        type: string
+        default: "100"
+      exchanges:
+        description: "Exchanges (empty = universe.exchanges)"
+        type: string
+        default: "okx,kraken,coinbase,binanceus,kucoin,gate,bitstamp"
+      assets:
+        description: "Assets (empty = first 4 of universe.assets)"
+        type: string
+        default: "BTC,ETH"
+      allow_unvalidated:
+        description: "Allow statarb candidates that FAILED research (clearly labelled)"
+        type: boolean
+        default: false
+      reset:
+        description: "Discard saved paper accounts and start fresh"
+        type: boolean
+        default: false
+      set:
+        description: "Config overrides key=value, space separated (e.g. risk.max_drawdown_pct=0.1)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-trading        # one paper session at a time (they share saved accounts)
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: scripts/results_branch.sh pull
+      - run: python -m reporting.results paper running run_id=${{ github.run_id }}
+      - name: Paper trade (bounded)
+        env:
+          STRATS: ${{ inputs.strategies }}
+          MINUTES: ${{ inputs.minutes }}
+          CAPITAL: ${{ inputs.capital }}
+          EXCHANGES: ${{ inputs.exchanges }}
+          ASSETS: ${{ inputs.assets }}
+          ALLOW: ${{ inputs.allow_unvalidated }}
+          RESET: ${{ inputs.reset }}
+          SETS: ${{ inputs.set }}
+        run: |
+          set -- --strategies "$STRATS" --minutes "$MINUTES" --capital "$CAPITAL"
+          [ -n "$EXCHANGES" ] && set -- "$@" --exchanges "$EXCHANGES"
+          [ -n "$ASSETS" ] && set -- "$@" --assets "$ASSETS"
+          [ "$ALLOW" = "true" ] && set -- "$@" --allow-unvalidated
+          [ "$RESET" = "true" ] && set -- "$@" --reset
+          for s in $SETS; do set -- "$@" --set "$s"; done
+          python -m paper.engine "$@"
+      - name: Record status and persist results
+        if: always()
+        run: |
+          python -m reporting.results paper ${{ job.status == 'success' && 'completed' || (job.status == 'cancelled' && 'cancelled' || 'failed') }} run_id=${{ github.run_id }}
+          scripts/results_branch.sh push "paper run ${{ github.run_id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paper-state
+          path: results/paper
+          retention-days: 30
+          if-no-files-found: ignore

@@ -1,15 +1,16 @@
 name: Tests
-# No secrets here: tests use mocked HTTP only, so this is safe for pull requests from anyone.
+# Mocked/deterministic tests only: no network, no secrets. Safe for pull requests from anyone.
 on:
   pull_request:
   push:
-    branches: [main]
+    branches-ignore: [platform-results]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   pytest:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,5 +19,9 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
       - run: pip install -r requirements.txt
+      - run: python -m core.config validate
       - run: python -m pytest -q tests

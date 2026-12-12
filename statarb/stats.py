@@ -96,3 +96,15 @@ def holm_pvalues(p: np.ndarray) -> np.ndarray:
     out = np.empty(n)
     out[order] = np.minimum(adj, 1.0)
     return out
+
+
+def spread_stability(resid: np.ndarray) -> dict:
+    """Structural-break screen for a spread: compare its two halves. mean_shift_sd = |mean2 - mean1| / overall sd,
+    var_ratio = var2 / var1. (A residual CUSUM test is NOT used: it assumes iid residuals and rejects every
+    mean-reverting, i.e. autocorrelated, spread.)"""
+    r = np.asarray(resid, float)
+    h = len(r) // 2
+    a, b = r[:h], r[h:]
+    sd = r.std(ddof=1) or 1e-12
+    va = a.var(ddof=1) or 1e-12
+    return {"mean_shift_sd": float(abs(b.mean() - a.mean()) / sd), "var_ratio": float(b.var(ddof=1) / va)}

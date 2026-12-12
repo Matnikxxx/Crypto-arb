@@ -1,39 +1,97 @@
-name: Run research on collected data
-# Manual, secret-free: reads data previously collected on the market-data branch. Independent of collection.
+name: 3. Strategy research
+
+# Manual only. Runs on the cached historical database; the two families are researched separately.
 on:
   workflow_dispatch:
     inputs:
-      strategy:
+      family:
+        description: "Strategy family"
         type: choice
-        options: [statarb, xarb]
+        options: [statarb, xarb, both]
         default: statarb
+      exchange:
+        description: "Exchange for statarb (empty = statarb.exchange)"
+        type: string
+        default: ""
+      timeframe:
+        description: "Timeframe (empty = statarb.timeframe)"
+        type: string
+        default: ""
+      assets:
+        description: "Restrict to assets, e.g. BTC,ETH,SOL (empty = all stored)"
+        type: string
+        default: ""
+      search:
+        description: "Parameter search"
+        type: choice
+        options: [grid, random]
+        default: grid
+      n_random:
+        description: "Configurations per pair for random search"
+        type: string
+        default: "40"
+      capital:
+        description: "Simulated starting capital"
+        type: string
+        default: "100"
+      set:
+        description: "Config overrides, space separated key=value (e.g. research.min_trades=5 fees.default_taker_bps=20)"
+        type: string
+        default: ""
+
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: research
+  cancel-in-progress: false
+
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - uses: actions/checkout@v4
+      - run: scripts/results_branch.sh pull
+      - run: python -m reporting.results research running run_id=${{ github.run_id }}
+      - name: Restore market database
+        uses: actions/cache/restore@v4
         with:
-          ref: market-data
-          path: _md
-          persist-credentials: false
-      - run: cp -r _md/data .
-      - run: |
-          if [ "${{ inputs.strategy }}" = "statarb" ]; then python run_research.py --source local --out results_real; else python run_xarb.py --source twelvedata --out results_xarb_real; fi
+          path: data/market.sqlite
+          key: market-db-none
+          restore-keys: market-db-
+      - name: Research
+        env:
+          FAMILY: ${{ inputs.family }}
+          EXCHANGE: ${{ inputs.exchange }}
+          TF: ${{ inputs.timeframe }}
+          ASSETS: ${{ inputs.assets }}
+          SEARCH: ${{ inputs.search }}
+          NRAND: ${{ inputs.n_random }}
+          CAPITAL: ${{ inputs.capital }}
+          SETS: ${{ inputs.set }}
+        run: |
+          test -f data/market.sqlite || { echo "No market database in cache: run '2. Historical data collection' first."; exit 1; }
+          args="--family $FAMILY --search $SEARCH --n-random $NRAND --capital $CAPITAL --workers 4"
+          [ -n "$EXCHANGE" ] && args="$args --exchange $EXCHANGE"
+          [ -n "$TF" ] && args="$args --timeframe $TF"
+          [ -n "$ASSETS" ] && args="$args --assets $ASSETS"
+          for s in $SETS; do args="$args --set $s"; done
+          python -m research.run $args
+      - name: Record status and persist results
+        if: always()
+        run: |
+          python -m reporting.results research ${{ job.status == 'success' && 'completed' || 'failed' }} run_id=${{ github.run_id }}
+          scripts/results_branch.sh push "research run ${{ github.run_id }}"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: research-${{ inputs.strategy }}
-          path: |
-            results_real
-            results_xarb_real
+          name: research-reports
+          path: results/research
+          retention-days: 60
           if-no-files-found: ignore
