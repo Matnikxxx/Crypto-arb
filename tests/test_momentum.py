@@ -1,0 +1,124 @@
+"""Consensus Momentum v6 port: Pine built-in semantics, causality, trading rules, forward ledger. No network."""
+from __future__ import annotations
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from momentum import pine as P
+from momentum.cm6 import TF_MS, Account, Params, signals, step
+
+
+def walk(n, seed=0, drift=0.0):
+    r = np.random.default_rng(seed)
+    c = 100 * np.exp(np.cumsum(drift + 0.01 * r.standard_normal(n)))
+    o = np.r_[c[0], c[:-1]]
+    h = np.maximum(o, c) * (1 + 0.003 * r.random(n))
+    l = np.minimum(o, c) * (1 - 0.003 * r.random(n))
+    return pd.DataFrame({"ts": np.arange(n) * TF_MS, "open": o, "high": h, "low": l, "close": c, "volume": 1 + r.random(n)})
+
+
+def test_pine_builtins():
+    x = np.array([1.0, 2, 3, 4, 2])
+    pr = P.percentrank(x, 3)
+    assert np.isnan(pr[:3]).all() and pr[3] == 100.0 and pr[4] == pytest.approx(100 / 3)   # current bar excluded
+    assert P.stdev(x, 4)[3] == pytest.approx(np.std([1, 2, 3, 4]))                                 # population
+    assert P.roc(x, 2)[3] == pytest.approx(100.0)
+    assert P.highest(x, 2)[4] == 4 and P.lowest(x, 3)[4] == 2
+    assert P.rsi(np.arange(1, 40, dtype=float), 14)[-1] == 100.0
+    assert P.rma(np.ones(30) * 5, 10)[9] == 5 and np.isnan(P.rma(np.ones(30), 10)[8])           # SMA seed
+    src = np.random.default_rng(1).random(50)
+    m = src[-20:].mean()
+    assert P.cci(src, 20)[-1] == pytest.approx((src[-1] - m) / (0.015 * np.abs(src[-20:] - m).mean()))
+    up = walk(400, drift=0.01)
+    dn = walk(400, drift=-0.01)
+    assert P.supertrend(*(up[k].to_numpy() for k in ("high", "low", "close")), 3.0, 10)[1][-1] == -1   # -1 = uptrend
+    assert P.supertrend(*(dn[k].to_numpy() for k in ("high", "low", "close")), 3.0, 10)[1][-1] == 1
+
+
+def test_signals_are_causal_and_warm_up():
+    df = walk(3700, seed=3)
+    full = signals(df)
+    assert not full.ready[:3200].any() and full.ready.iloc[-1]          # ~3300 bars of warm-up, as the spec says
+    part = signals(df.iloc[:3500])
+    cols = ["raw", "r14", "score"]
+    pd.testing.assert_frame_equal(full[cols].iloc[:3500], part[cols])   # appending future bars changes nothing
+
+
+def bar(on=False, short_in=False, short_out=False, close=100.0, ts=0, ready=True):
+    return {"ts": ts, "close": close, "on": on, "short_in": short_in, "short_out": short_out, "ready": ready}
+
+
+def test_rules_long_short_reversal_and_limits():
+    p = Params(qty_step=0.001)
+    a, tr = Account(cash=1000.0), []
+    assert step(a, bar(on=True), p, tr) == "enter_long" and a.qty == pytest.approx(10.0)
+    assert step(a, bar(on=True, close=110), p, tr) == ""                    # no adding while on
+    assert step(a, bar(close=120, short_in=True), p, tr) == "exit_long" and a.qty == 0   # no short on the exit candle
+    assert tr[-1]["net_pnl"] == pytest.approx(10 * 20 - 10 * 100 * 5e-4 - 10 * 120 * 5e-4)
+    assert step(a, bar(short_in=True, close=120), p, tr) == "enter_short" and a.qty < 0 and a.in_short
+    for i in range(59):
+        assert step(a, bar(close=120), p, tr) == ""
+    assert step(a, bar(close=120), p, tr) == "cover_short" and tr[-1]["reason"] == "max_60_candles"
+    step(a, bar(short_in=True, close=100), p, tr)
+    assert step(a, bar(on=True, close=90), p, tr) == "close_short+enter_long" and a.qty > 0 and not a.in_short
+    step(a, bar(close=90), p, tr)
+    step(a, bar(short_in=True, close=90), p, tr)
+    assert step(a, bar(short_out=True, close=80), p, tr) == "cover_short" and tr[-1]["reason"] == "rsi_below_40"
+    assert step(a, bar(on=True, ready=False), p, tr) == "warming_up" and a.qty == 0
+
+
+def test_funding_paid_by_longs_received_by_shorts():
+    p = Params(fee_rate=0.0)
+    a, tr = Account(cash=1000.0), []
+    step(a, bar(on=True), p, tr)
+    step(a, bar(on=True), p, tr, funding_events=[(1, 0.001)])
+    assert a.funding == pytest.approx(10 * 100 * 0.001) and a.cash == pytest.approx(999.0)
+    b = Account(cash=1000.0, qty=-10, entry_px=100, in_short=True)
+    step(b, bar(), p, [], funding_events=[(1, 0.001)])
+    assert b.cash == pytest.approx(1001.0)
+
+
+class FakeEx:
+    def __init__(self, df):
+        self.df = df
+
+    def fetch_ohlcv(self, sym, tf, since, limit):
+        d = self.df[self.df.ts >= since].head(limit)
+        return d[["ts", "open", "high", "low", "close", "volume"]].values.tolist()
+
+    def fetch_funding_rate_history(self, sym, since, limit):
+        return [{"timestamp": int(t), "fundingRate": 0.0001} for t in self.df.ts[-100:]]
+
+    def market(self, sym):
+        return {"contractSize": 0.01, "precision": {"amount": 0.1}, "limits": {"amount": {"min": 0.1}}}
+
+
+class FakeClient:
+    def __init__(self, df):
+        self.ex = FakeEx(df)
+
+    def _call(self, cap, fn, *a, **k):
+        return fn(*a, **k)
+
+
+def test_forward_ledger_is_persistent_and_idempotent(tmp_path, monkeypatch):
+    import datetime as dt
+
+    from momentum import run as R
+    from reporting import results
+    df = walk(3700 + 12, seed=5, drift=0.001)
+    t0 = int(dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc).timestamp() * 1000)
+    df["ts"] = t0 - 3700 * TF_MS + np.arange(len(df)) * TF_MS
+    monkeypatch.setattr(results, "ROOT", str(tmp_path))
+    monkeypatch.setattr(R, "STATE", str(tmp_path / "state.json"))
+    c = FakeClient(df)
+    r1 = R.forward("2026-12-01", capital=1000, coins=["BTC"], client=c)
+    rows = r1["coins"]["BTC"]["rows"]
+    assert len(rows) == 6 and rows[0]["close_time"] == "2026-12-01T04:00:00Z" and rows[-1]["close_time"] == "2026-12-02T00:00:00Z"
+    again = R.forward("2026-12-01", client=c)
+    assert again["coins"]["BTC"]["rows"] == [] and again["total_equity"] == pytest.approx(r1["total_equity"])
+    r2 = R.forward("2026-12-02", client=c)
+    assert len(r2["coins"]["BTC"]["rows"]) == 6 and r2["coins"]["BTC"]["rows"][0]["close_time"] == "2026-12-02T04:00:00Z"
+    st = R.read_json(str(tmp_path / "state.json"))
+    assert [d["date"] for d in st["daily"]] == ["2026-12-01", "2026-12-02"] and st["capital"] == 1000
