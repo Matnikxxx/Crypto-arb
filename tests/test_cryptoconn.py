@@ -90,8 +90,8 @@ def test_real_ccxt_instance_reused_and_pooled():
 
 def test_config_enable_disable_and_env(monkeypatch, tmp_path):
     c = C.load()
-    assert {"binance", "bybit", "okx", "kraken", "coinbase", "kucoin", "gate", "bitget", "bitstamp", "mexc"} <= set(c["exchanges"])
-    assert "whitebit" not in c["exchanges"] and "whitebit" in c["all"]
+    assert {"binance", "okx", "kraken", "coinbase", "kucoin", "gate", "bitget", "bitstamp", "mexc"} <= set(c["exchanges"])
+    assert "whitebit" not in c["exchanges"] and "whitebit" in c["all"] and "bybit" not in c["exchanges"]
     assert list(C.load(only=["okx"])["exchanges"]) == ["okx"]
     assert "binance" not in C.load(exclude=["binance"])["exchanges"]
     monkeypatch.setenv("CRYPTO_EXCHANGES_DISABLED", "kraken,okx")
