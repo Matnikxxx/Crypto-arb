@@ -1,0 +1,82 @@
+{
+ "strategy": "Consensus Momentum v6 (4h)",
+ "spec": "strategies/CONSENSUS_MOMENTUM_V6_STRATEGY.md",
+ "exchange": "okx",
+ "mode": "PAPER (simulated fills at candle close on public data; no orders)",
+ "started": "2026-12-14",
+ "capital": 1000.0,
+ "allocation": "equal slice per coin",
+ "coins": {
+  "BTC": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "in_short": false,
+    "nb": 0,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797292800000,
+   "last_equity": 250.0
+  },
+  "ETH": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "in_short": false,
+    "nb": 0,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797292800000,
+   "last_equity": 250.0
+  },
+  "SOL": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "in_short": false,
+    "nb": 0,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797292800000,
+   "last_equity": 250.0
+  },
+  "XRP": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "in_short": false,
+    "nb": 0,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797292800000,
+   "last_equity": 250.0
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-12-14",
+   "equity": 1000.0
+  }
+ ],
+ "updated": "2026-12-15T14:16:01Z"
+}
