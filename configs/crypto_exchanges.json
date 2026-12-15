@@ -5,7 +5,7 @@
   "exchanges": {
     "binance":   {"ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
     "binanceus": {"ws": true, "ws_host": "stream.binance.us:9443", "test_symbols": ["BTC/USDT", "BTC/USD"]},
-    "bybit":     {"ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
+    "bybit":     {"enabled": false, "ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
     "okx":       {"ws": true, "test_symbols": ["BTC/USDT", "ETH/USDT"]},
     "kraken":    {"ws": true, "test_symbols": ["BTC/USD", "BTC/USDT", "ETH/USD"]},
     "coinbase":  {"ws": true, "test_symbols": ["BTC/USD", "BTC/USDT", "ETH/USD"]},
