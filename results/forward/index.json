@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "s77-2026-12-16",
+   "generated": "2026-12-17T21:42:53Z",
+   "through": "2026-12-16",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
+   "id": "s76-2026-12-16",
+   "generated": "2026-12-17T21:42:29Z",
+   "through": "2026-12-16",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
+   "id": "cm6-2026-12-16",
+   "generated": "2026-12-17T21:42:05Z",
+   "through": "2026-12-16",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
    "id": "cm6-2026-12-14",
    "generated": "2026-12-15T14:16:01Z",
    "through": "2026-12-14",
