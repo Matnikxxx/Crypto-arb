@@ -102,7 +102,8 @@ class FakeClient:
         return fn(*a, **k)
 
 
-def test_forward_ledger_is_persistent_and_idempotent(tmp_path, monkeypatch):
+@pytest.mark.parametrize("strategy", ["cm6", "s76", "s77"])
+def test_forward_ledger_is_persistent_and_idempotent(tmp_path, monkeypatch, strategy):
     import datetime as dt
 
     from momentum import run as R
@@ -111,14 +112,66 @@ def test_forward_ledger_is_persistent_and_idempotent(tmp_path, monkeypatch):
     t0 = int(dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc).timestamp() * 1000)
     df["ts"] = t0 - 3700 * TF_MS + np.arange(len(df)) * TF_MS
     monkeypatch.setattr(results, "ROOT", str(tmp_path))
-    monkeypatch.setattr(R, "STATE", str(tmp_path / "state.json"))
+    monkeypatch.setattr(R, "ROOT", str(tmp_path))
     c = FakeClient(df)
-    r1 = R.forward("2026-12-01", capital=1000, coins=["BTC"], client=c)
+    r1 = R.forward("2026-12-01", capital=1000, coins=["BTC"], client=c, strategy=strategy)
     rows = r1["coins"]["BTC"]["rows"]
     assert len(rows) == 6 and rows[0]["close_time"] == "2026-12-01T04:00:00Z" and rows[-1]["close_time"] == "2026-12-02T00:00:00Z"
-    again = R.forward("2026-12-01", client=c)
+    again = R.forward("2026-12-01", client=c, strategy=strategy)
     assert again["coins"]["BTC"]["rows"] == [] and again["total_equity"] == pytest.approx(r1["total_equity"])
-    r2 = R.forward("2026-12-02", client=c)
+    r2 = R.forward("2026-12-02", client=c, strategy=strategy)
     assert len(r2["coins"]["BTC"]["rows"]) == 6 and r2["coins"]["BTC"]["rows"][0]["close_time"] == "2026-12-02T04:00:00Z"
-    st = R.read_json(str(tmp_path / "state.json"))
+    st = R.read_json(str(tmp_path / "forward" / strategy / "state.json"))
     assert [d["date"] for d in st["daily"]] == ["2026-12-01", "2026-12-02"] and st["capital"] == 1000
+
+
+# ---- S76 / S77 shared breakout engine ----
+
+from momentum import breakout as B  # noqa: E402
+
+
+@pytest.mark.parametrize("kind", ["s76", "s77"])
+def test_breakout_signals_are_causal(kind):
+    df = walk(3000, seed=3, drift=0.0005)
+    full = B.signals(df, kind)
+    part = B.signals(df.iloc[:2700].reset_index(drop=True), kind)
+    for col in ("long", "short", "ready", "atr", "vol_rank", "band_up", "band_dn"):
+        a, b = full[col].to_numpy()[:2700], part[col].to_numpy()
+        assert np.array_equal(a, b, equal_nan=True) if a.dtype.kind == "f" else (a == b).all(), col
+    assert not full.ready[:2300].any() and full.ready[2400:].all()
+
+
+def _bar(o, h, l, c, a=1.0, long=False, short=False, ready=True, ts=0):
+    return {"ts": ts, "open": o, "high": h, "low": l, "close": c, "atr": a, "long": long, "short": short, "ready": ready}
+
+
+def test_breakout_sizing_stops_trailing_and_reversal():
+    p, tr = B.Params(fee_rate=0.0), []
+    acct = B.Account(cash=1000.0)
+    assert B.step(acct, _bar(100, 101, 99, 100, a=1.0, long=True), p, tr) == "enter_long"
+    assert acct.qty == pytest.approx(5.0)                        # 1% of 1000 / (2*1) = 5 < 98% cap 9.8
+    assert acct.long_stop == 98 and acct.best_high == 101
+    B.step(acct, _bar(100, 106, 100, 105), p, tr)                # trail: max(98, 106-4) = 102
+    assert acct.long_stop == 102
+    B.step(acct, _bar(104, 105, 103, 104), p, tr)                # best high stays 106: stop unchanged
+    assert acct.long_stop == 102
+    assert B.step(acct, _bar(103, 103, 101, 102), p, tr) == "stop_long"
+    assert tr[-1]["exit_px"] == 102 and tr[-1]["net_pnl"] == pytest.approx(5 * 2) and acct.qty == 0
+    acct = B.Account(cash=1000.0)
+    B.step(acct, _bar(100, 101, 99, 100, a=0.1, long=True), p, tr)
+    assert acct.qty == pytest.approx(9.8)                        # capped at 98% of equity / close
+    assert B.step(acct, _bar(97, 98, 96, 97, a=1.0, short=True), p, tr) == "stop_long+enter_short"
+    assert tr[-1]["exit_px"] == 97 and tr[-1]["reason"] == "stop_gap_open"   # gapped below 99.8: filled at the open
+    assert acct.qty < 0 and acct.short_stop == 99 and acct.best_low == 96
+    assert B.step(acct, _bar(96, 97, 95, 96, a=1.0, long=True), p, tr) == "reverse+enter_long"
+    assert tr[-1]["side"] == "short" and tr[-1]["exit_px"] == 96 and acct.qty > 0
+
+
+def test_breakout_no_short_reentry_and_fees():
+    p, tr = B.Params(), []
+    acct = B.Account(cash=1000.0)
+    B.step(acct, _bar(100, 101, 99, 100, short=True), p, tr)
+    q = -acct.qty
+    assert acct.cash == pytest.approx(1000 - q * 100 * 0.0005)
+    assert B.step(acct, _bar(100, 100.5, 99, 100, short=True), p, tr) == ""   # already short: trail, no pyramiding
+    assert acct.qty == -q

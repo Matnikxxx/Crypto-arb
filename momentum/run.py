@@ -1,11 +1,12 @@
-"""Consensus Momentum v6 paper forward test and port validation, on OKX USDT perpetuals (public data, no keys).
+"""Paper forward tests and port validation of the 4h strategies (CM6, S76, S77) on OKX USDT perpetuals (public data,
+no keys). Each strategy keeps its own ledger and capital in results/forward/<strategy>/state.json.
 
-  python -m momentum.run forward  --through 2026-12-14 [--start 2026-12-14] [--capital 1000]
+  python -m momentum.run forward  --strategy cm6 --through 2026-12-14 [--start 2026-12-14] [--capital 1000]
       Replays every completed 4h candle not yet processed, up to the end of --through (UTC), and updates the paper
-      ledger in results/forward/cm6/state.json. Re-running the same date changes nothing (idempotent).
-  python -m momentum.run validate --start 2026-01-01 --end 2026-12-12 [--capital 10000]
-      Historical run with the Pine backtest's settings (fill at close, 0.05% fee, qty step 0.001, no slippage, no
-      funding) to compare with the spec's results table.
+      ledger. Re-running the same date changes nothing (idempotent).
+  python -m momentum.run validate --strategy cm6 --start 2026-01-01 --end 2026-12-12 [--capital 10000]
+      Historical run with the Pine backtest's settings (fill at close, 0.05% fee, no slippage, no funding) to compare
+      with the spec's results table.
 Paper simulation only: nothing here can place an order."""
 from __future__ import annotations
 
@@ -19,12 +20,37 @@ import pandas as pd
 from core.util import iso, now_ms, read_json, write_json
 from reporting.results import ROOT, save
 
-from .cm6 import TF_MS, Account, Params, run, signals, stats
+from . import breakout, cm6
+from .cm6 import TF_MS, stats
 
 EXCHANGE = "okx"
 COINS = ["BTC", "ETH", "SOL", "XRP"]
-WARMUP_BARS = 3600                    # spec needs ~3300 completed 4h bars before the first valid signal
-STATE = os.path.join(ROOT, "forward", "cm6", "state.json")
+
+@dc.dataclass(frozen=True)
+class Strategy:
+    name: str
+    title: str
+    spec: str
+    signals: object
+    account: type
+    params: type
+    run: object
+    warmup: int                       # completed 4h bars fetched before the first processed candle
+    validate_params: dict
+
+
+STRATEGIES = {
+    "cm6": Strategy("cm6", "Consensus Momentum v6 (4h)", "strategies/CONSENSUS_MOMENTUM_V6_STRATEGY.md", cm6.signals,
+                    cm6.Account, cm6.Params, cm6.run, 3600, {}),        # ~3300 bars before the first valid signal
+    "s76": Strategy("s76", "S76 Keltner + Volume + Regime (4h)", "strategies/S76_KELTNER_VOLUME_REGIME_STRATEGY.md",
+                    lambda df: breakout.signals(df, "s76"), breakout.Account, breakout.Params, breakout.run, 3000, {}),
+    "s77": Strategy("s77", "S77 Donchian + Variance Ratio + Regime (4h)", "strategies/S77_DONCHIAN_VR_REGIME_STRATEGY.md",
+                    lambda df: breakout.signals(df, "s77"), breakout.Account, breakout.Params, breakout.run, 3000, {}),
+}                                     # s76/s77: percentrank(stdev(roc,180),2190) needs ~2370 bars
+
+
+def state_path(name):
+    return os.path.join(ROOT, "forward", name, "state.json")
 FORWARD = dict(slippage_bps=2.0)      # fee 0.05% = OKX regular taker for USDT swaps; funding applied separately
 
 
@@ -80,39 +106,41 @@ def _client():
     return c
 
 
-def forward(through: str, start: str | None = None, capital: float = 1000.0, coins=None, client=None) -> dict:
+def forward(through: str, start: str | None = None, capital: float = 1000.0, coins=None, client=None, strategy="cm6") -> dict:
+    S = STRATEGIES[strategy]
+    STATE = state_path(strategy)
     state = read_json(STATE, None)
     end = day_ms(through) + 86_400_000
     if state is None:
         coins = coins or COINS
         start = start or through
-        state = {"strategy": "Consensus Momentum v6 (4h)", "spec": "strategies/CONSENSUS_MOMENTUM_V6_STRATEGY.md",
+        state = {"strategy": S.title, "spec": S.spec,
                  "exchange": EXCHANGE, "mode": "PAPER (simulated fills at candle close on public data; no orders)",
                  "started": start, "capital": capital, "allocation": "equal slice per coin",
-                 "coins": {c: {"account": dc.asdict(Account(cash=capital / len(coins))), "last_close_ts": day_ms(start)}
+                 "coins": {c: {"account": dc.asdict(S.account(cash=capital / len(coins))), "last_close_ts": day_ms(start)}
                            for c in coins},
                  "daily": []}
     client = client or _client()
-    report = {"through": through, "coins": {}, "warnings": []}
+    report = {"strategy": strategy, "title": S.title, "through": through, "coins": {}, "warnings": []}
     new_coins = {}
     for coin, cs in state["coins"].items():
         sym = symbol(coin)
         step_, mn = lot(client, sym)
-        p = Params(qty_step=step_, min_qty=mn, **FORWARD)
+        p = S.params(qty_step=step_, min_qty=mn, **FORWARD)
         frm = cs["last_close_ts"]
         if frm >= end:
             report["coins"][coin] = {"note": "already processed", "rows": [], "trades": []}
             new_coins[coin] = cs
             continue
-        df, gaps = fetch_candles(client, sym, frm - WARMUP_BARS * TF_MS, end - TF_MS + 1)
+        df, gaps = fetch_candles(client, sym, frm - S.warmup * TF_MS, end - TF_MS + 1)
         fund, complete = fetch_funding(client, sym, frm)
         if not complete:
             report["warnings"].append(f"{coin}: funding history may not cover the whole period")
         if gaps:
             report["warnings"].append(f"{coin}: missing candles {gaps[:5]}")
-        sig = signals(df)
-        acct = Account(**cs["account"])
-        trades, rows, curve = run(sig, acct, p, frm, end, fund)
+        sig = S.signals(df)
+        acct = S.account(**cs["account"])
+        trades, rows, curve = S.run(sig, acct, p, frm, end, fund)
         last = rows[-1]["close_ts"] if rows else frm
         if rows and any(r["action"] == "warming_up" for r in rows):
             report["warnings"].append(f"{coin}: not enough history for valid signals on some candles (no trades on them)")
@@ -131,27 +159,29 @@ def forward(through: str, start: str | None = None, capital: float = 1000.0, coi
     state["daily"] = [d for d in state["daily"] if d["date"] != through] + [{"date": through, "equity": total}]
     state["updated"] = iso(now_ms())
     write_json(STATE, state)
-    save("forward", {**report, "data_mode": "public OKX USDT-perp 4h candles + funding"}, rid=f"cm6-{through}",
+    save("forward", {**report, "data_mode": "public OKX USDT-perp 4h candles + funding"}, rid=f"{strategy}-{through}",
          summary_keys=("through", "total_equity", "total_return"))
     return report
 
 
-def validate(start: str, end: str, capital=10000.0, coins=None, client=None) -> dict:
+def validate(start: str, end: str, capital=10000.0, coins=None, client=None, strategy="cm6", warmup=None) -> dict:
+    S = STRATEGIES[strategy]
+    warmup = S.warmup if warmup is None else warmup
     client = client or _client()
     s, e = day_ms(start), day_ms(end) + 86_400_000
-    out = {"start": start, "end": end, "capital_per_coin": capital, "settings": "Pine backtest settings (fill at close, "
-           "0.05% fee, qty step 0.001, no slippage, no funding)", "exchange": EXCHANGE, "coins": {}}
+    out = {"strategy": strategy, "warmup_bars": warmup, "start": start, "end": end, "capital_per_coin": capital, "settings": "Pine backtest settings (fill at close, "
+           "0.05% fee, no slippage, no funding)", "exchange": EXCHANGE, "coins": {}}
     for coin in coins or COINS:
-        df, gaps = fetch_candles(client, symbol(coin), s - WARMUP_BARS * TF_MS, e)
-        sig = signals(df)
-        acct = Account(cash=capital)
-        trades, rows, curve = run(sig, acct, Params(), s, e)
+        df, gaps = fetch_candles(client, symbol(coin), s - warmup * TF_MS, e)
+        sig = S.signals(df)
+        acct = S.account(cash=capital)
+        trades, rows, curve = S.run(sig, acct, S.params(**S.validate_params), s, e)
         st = stats(trades, curve, capital)
         st["warming_candles"] = sum(r["action"] == "warming_up" for r in rows)
         st["first_candle"] = iso(int(df.ts.iloc[0])) if len(df) else None
         st["gaps"] = gaps[:10]
         out["coins"][coin] = {**st, "trades_list": [{**t, "entry_time": iso(t["entry_ts"]), "exit_time": iso(t["exit_ts"])} for t in trades]}
-    save("forward_validation", out, rid=f"cm6-validate-{start}-{end}")
+    save("forward_validation", out, rid=f"{strategy}-validate-{start}-{end}-w{warmup}")
     return out
 
 
@@ -161,13 +191,24 @@ def main(argv=None):
     f = sub.add_parser("forward")
     f.add_argument("--through", help="UTC date to process up to (default: yesterday)")
     f.add_argument("--start"); f.add_argument("--capital", type=float, default=1000.0)
+    f.add_argument("--strategy", default="cm6", help="cm6, s76, s77 or all")
     v = sub.add_parser("validate")
     v.add_argument("--start", required=True); v.add_argument("--end", required=True)
     v.add_argument("--capital", type=float, default=10000.0); v.add_argument("--coins")
+    v.add_argument("--strategy", default="cm6", help="cm6, s76, s77 or all")
+    v.add_argument("--warmup", type=int, help="bars fetched before --start (0 = data starts at --start)")
     a = ap.parse_args(argv)
+    names = list(STRATEGIES) if a.strategy == "all" else a.strategy.split(",")
+    for name in names:
+        print(f"=== {STRATEGIES[name].title} ===")
+        _one(a, name)
+    return 0
+
+
+def _one(a, name):
     if a.cmd == "forward":
         through = a.through or (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)).isoformat()
-        r = forward(through, a.start, a.capital)
+        r = forward(through, a.start, a.capital, strategy=name)
         print(f"through {through}: total equity {r['total_equity']:.2f} ({r['total_return']:+.2%})")
         for c, d in r["coins"].items():
             acts = [f"{x['close_time']} {x['action']}" for x in d["rows"] if x["action"] and x["action"] != "warming_up"]
@@ -175,11 +216,10 @@ def main(argv=None):
         for w in r["warnings"]:
             print("  WARNING", w)
     else:
-        r = validate(a.start, a.end, a.capital, a.coins.split(",") if a.coins else None)
+        r = validate(a.start, a.end, a.capital, a.coins.split(",") if a.coins else None, strategy=name, warmup=a.warmup)
         for c, d in r["coins"].items():
             print(f"{c}: return {d['return']:+.1%} trades {d['trades']} win {d['win_rate'] or 0:.0%} maxDD {d['max_drawdown']:.1%} "
                   f"warming {d['warming_candles']} first {d['first_candle']}")
-    return 0
 
 
 if __name__ == "__main__":
