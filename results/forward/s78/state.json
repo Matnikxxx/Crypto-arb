@@ -1,0 +1,90 @@
+{
+ "strategy": "S78 Bollinger Breakout + Regime (4h)",
+ "spec": "strategies/S78_BOLLINGER_REGIME_STRATEGY.md",
+ "exchange": "okx",
+ "mode": "PAPER (simulated fills at candle close on public data; no orders)",
+ "started": "2026-12-18",
+ "capital": 1000.0,
+ "allocation": "equal slice per coin",
+ "coins": {
+  "BTC": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "long_stop": null,
+    "short_stop": null,
+    "best_high": null,
+    "best_low": null,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797638400000,
+   "last_equity": 250.0
+  },
+  "ETH": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "long_stop": null,
+    "short_stop": null,
+    "best_high": null,
+    "best_low": null,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797638400000,
+   "last_equity": 250.0
+  },
+  "SOL": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "long_stop": null,
+    "short_stop": null,
+    "best_high": null,
+    "best_low": null,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797638400000,
+   "last_equity": 250.0
+  },
+  "XRP": {
+   "account": {
+    "cash": 250.0,
+    "qty": 0.0,
+    "entry_px": 0.0,
+    "entry_ts": null,
+    "long_stop": null,
+    "short_stop": null,
+    "best_high": null,
+    "best_low": null,
+    "fees": 0.0,
+    "funding": 0.0,
+    "trade_fees": 0.0,
+    "trade_funding": 0.0
+   },
+   "last_close_ts": 1797638400000,
+   "last_equity": 250.0
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-12-18",
+   "equity": 1000.0
+  }
+ ],
+ "updated": "2026-12-19T16:32:50Z"
+}
