@@ -102,7 +102,7 @@ class FakeClient:
         return fn(*a, **k)
 
 
-@pytest.mark.parametrize("strategy", ["cm6", "s76", "s77"])
+@pytest.mark.parametrize("strategy", ["cm6", "s72", "s76", "s77", "s78"])
 def test_forward_ledger_is_persistent_and_idempotent(tmp_path, monkeypatch, strategy):
     import datetime as dt
 
@@ -130,7 +130,7 @@ def test_forward_ledger_is_persistent_and_idempotent(tmp_path, monkeypatch, stra
 from momentum import breakout as B  # noqa: E402
 
 
-@pytest.mark.parametrize("kind", ["s76", "s77"])
+@pytest.mark.parametrize("kind", ["s72", "s76", "s77", "s78"])
 def test_breakout_signals_are_causal(kind):
     df = walk(3000, seed=3, drift=0.0005)
     full = B.signals(df, kind)
@@ -138,7 +138,39 @@ def test_breakout_signals_are_causal(kind):
     for col in ("long", "short", "ready", "atr", "vol_rank", "band_up", "band_dn"):
         a, b = full[col].to_numpy()[:2700], part[col].to_numpy()
         assert np.array_equal(a, b, equal_nan=True) if a.dtype.kind == "f" else (a == b).all(), col
-    assert not full.ready[:2300].any() and full.ready[2400:].all()
+    if kind != "s72":
+        assert not full.ready[:2300].any() and full.ready[2400:].all()
+    else:
+        assert not full.ready[:199].any() and full.ready[200:].all()
+
+
+def test_adx_matches_reference_loop():
+    df = walk(400, seed=9)
+    h, l, c = (df[x].to_numpy() for x in ("high", "low", "close"))
+    n = 14
+
+    def rma(x):                       # reference: Pine rma over a list with a leading None
+        out, prev = [None] * len(x), None
+        vals = [v for v in x if v is not None]
+        first = next(i for i, v in enumerate(x) if v is not None)
+        for i in range(first, len(x)):
+            if i - first + 1 < n:
+                continue
+            prev = sum(vals[:n]) / n if prev is None else (prev * (n - 1) + x[i]) / n
+            out[i] = prev
+        return out
+    tr = [None] + [max(h[i] - l[i], abs(h[i] - c[i - 1]), abs(l[i] - c[i - 1])) for i in range(1, len(c))]
+    pdm, mdm = [None], [None]
+    for i in range(1, len(c)):
+        up, dn = h[i] - h[i - 1], l[i - 1] - l[i]
+        pdm.append(up if up > dn and up > 0 else 0.0)
+        mdm.append(dn if dn > up and dn > 0 else 0.0)
+    t, p, m = rma(tr), rma(pdm), rma(mdm)
+    dx = [None if t[i] is None else abs(p[i] - m[i]) / (p[i] + m[i]) for i in range(len(c))]
+    ref = [None if v is None else 100 * v for v in rma(dx)]
+    got = B.adx(h, l, c, n)
+    assert np.isnan(got[2 * n - 2]) and got[2 * n - 1] == pytest.approx(ref[2 * n - 1])
+    assert np.allclose(got[2 * n - 1:], np.array(ref[2 * n - 1:], dtype=float))
 
 
 def _bar(o, h, l, c, a=1.0, long=False, short=False, ready=True, ts=0):

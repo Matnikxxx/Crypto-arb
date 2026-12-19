@@ -1,5 +1,5 @@
-"""S76 Keltner + Volume + Regime and S77 Donchian + Variance-Ratio + Regime (4h, long + short).
-Specs: strategies/S76_KELTNER_VOLUME_REGIME_STRATEGY.md, strategies/S77_DONCHIAN_VR_REGIME_STRATEGY.md (their Pine
+"""S72 Keltner + ADX, S76 Keltner + Volume + Regime, S77 Donchian + Variance-Ratio + Regime and S78 Bollinger +
+Regime (4h, long + short). Specs: strategies/S72_*, S76_*, S77_*, S78_*_STRATEGY.md (their Pine
 code is the authority). Shared body: reversal entries at the candle close sized to risk 1% of equity to a 2xATR(14)
 stop (capped at 98% of equity), exits only by a stop that trails 4xATR(14) behind the best price since entry.
 Paper simulation only: nothing here can place an order."""
@@ -53,12 +53,43 @@ def signals(df: pd.DataFrame, kind: str) -> pd.DataFrame:
         long_ = base & (c > ku) & (P.shift(c, 1) <= P.shift(ku, 1)) & (c > e)
         short = base & (c < kl) & (P.shift(c, 1) >= P.shift(kl, 1)) & (c < e) & (c < s)
         out["band_up"], out["band_dn"], out["rvol"] = ku, kl, rvol
+    elif kind == "s72":
+        mid, a10 = P.ema(c, 20), P.rma(tr, 10)
+        ku, kl = mid + 2.5 * a10, mid - 2.5 * a10
+        adx_prev = P.shift(adx(h, l, c, 14), 1)
+        sq = adx_prev < 30
+        long_ = sq & (c > ku) & (P.shift(c, 1) <= P.shift(ku, 1)) & (c > e)
+        short = sq & (c < kl) & (P.shift(c, 1) >= P.shift(kl, 1)) & (c < e)
+        out["band_up"], out["band_dn"], out["adx_prev"] = ku, kl, adx_prev
+    elif kind == "s78":
+        mid, sd = P.sma(c, 20), P.stdev(c, 20)
+        bu, bl = mid + 2.5 * sd, mid - 2.5 * sd
+        long_ = calm & (c > bu) & (P.shift(c, 1) <= P.shift(bu, 1)) & (c > e)
+        short = calm & (c < bl) & (P.shift(c, 1) >= P.shift(bl, 1)) & (c < e) & (c < s)
+        out["band_up"], out["band_dn"] = bu, bl
     else:
         raise ValueError(kind)
     out["atr"], out["ema200"], out["sma1200"], out["vol_rank"], out["calm"] = a, e, s, vol_rank, calm
     out["long"], out["short"] = long_, short
-    out["ready"] = ~np.isnan(vol_rank) & ~np.isnan(s) & ~np.isnan(a)
+    # s72 uses no volatility rank or SMA 1200 (its Pine computes them but never reads them)
+    out["ready"] = ~np.isnan(a) & ~np.isnan(e) if kind == "s72" else ~np.isnan(vol_rank) & ~np.isnan(s) & ~np.isnan(a)
     return out
+
+
+def adx(h, l, c, n=14):
+    """Pine ta.dmi(n, n) ADX. Pine ta.tr is na on the first bar, so the smoothing seeds from bar 1."""
+    tr = P.tr(h, l, c)
+    tr[0] = np.nan
+    up, dn = h - P.shift(h, 1), P.shift(l, 1) - l
+    pdm = np.where((up > dn) & (up > 0), up, 0.0)
+    mdm = np.where((dn > up) & (dn > 0), dn, 0.0)
+    pdm[0] = mdm[0] = np.nan
+    t, pp, mm = P.rma(tr, n), P.rma(pdm, n), P.rma(mdm, n)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        pi, mi = 100 * pp / t, 100 * mm / t
+        tot = pi + mi
+        dx = np.abs(pi - mi) / np.where(tot == 0, 1, tot)
+    return 100 * P.rma(dx, n)
 
 
 @dc.dataclass
@@ -153,6 +184,7 @@ def fields(bar: dict) -> dict:
     return {"high": r(bar["high"], 6), "low": r(bar["low"], 6), "band_up": r(bar["band_up"], 6), "band_dn": r(bar["band_dn"], 6),
             "ema200": r(bar["ema200"], 6), "sma1200": r(bar["sma1200"], 6), "atr": r(bar["atr"], 6),
             "vol_rank": r(bar["vol_rank"]), "vr": r(bar.get("vr"), 3), "rvol": r(bar.get("rvol"), 2),
+            "adx_prev": r(bar.get("adx_prev")),
             "long_signal": bool(bar["long"]), "short_signal": bool(bar["short"])}
 
 

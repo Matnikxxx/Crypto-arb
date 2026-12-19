@@ -1,4 +1,4 @@
-"""Paper forward tests and port validation of the 4h strategies (CM6, S76, S77) on OKX USDT perpetuals (public data,
+"""Paper forward tests and port validation of the 4h strategies (CM6, S72, S76, S77, S78) on OKX USDT perpetuals (public data,
 no keys). Each strategy keeps its own ledger and capital in results/forward/<strategy>/state.json.
 
   python -m momentum.run forward  --strategy cm6 --through 2026-12-14 [--start 2026-12-14] [--capital 1000]
@@ -46,7 +46,11 @@ STRATEGIES = {
                     lambda df: breakout.signals(df, "s76"), breakout.Account, breakout.Params, breakout.run, 3000, {}),
     "s77": Strategy("s77", "S77 Donchian + Variance Ratio + Regime (4h)", "strategies/S77_DONCHIAN_VR_REGIME_STRATEGY.md",
                     lambda df: breakout.signals(df, "s77"), breakout.Account, breakout.Params, breakout.run, 3000, {}),
-}                                     # s76/s77: percentrank(stdev(roc,180),2190) needs ~2370 bars
+    "s72": Strategy("s72", "S72 Keltner + ADX Compression (4h)", "strategies/S72_KELTNER_ADX_COMPRESSION_STRATEGY.md",
+                    lambda df: breakout.signals(df, "s72"), breakout.Account, breakout.Params, breakout.run, 3000, {}),
+    "s78": Strategy("s78", "S78 Bollinger Breakout + Regime (4h)", "strategies/S78_BOLLINGER_REGIME_STRATEGY.md",
+                    lambda df: breakout.signals(df, "s78"), breakout.Account, breakout.Params, breakout.run, 3000, {}),
+}                                     # s76/s77/s78: percentrank(stdev(roc,180),2190) needs ~2370 bars
 
 
 def state_path(name):
@@ -191,11 +195,11 @@ def main(argv=None):
     f = sub.add_parser("forward")
     f.add_argument("--through", help="UTC date to process up to (default: yesterday)")
     f.add_argument("--start"); f.add_argument("--capital", type=float, default=1000.0)
-    f.add_argument("--strategy", default="cm6", help="cm6, s76, s77 or all")
+    f.add_argument("--strategy", default="cm6", help="cm6, s72, s76, s77, s78 or all")
     v = sub.add_parser("validate")
     v.add_argument("--start", required=True); v.add_argument("--end", required=True)
     v.add_argument("--capital", type=float, default=10000.0); v.add_argument("--coins")
-    v.add_argument("--strategy", default="cm6", help="cm6, s76, s77 or all")
+    v.add_argument("--strategy", default="cm6", help="cm6, s72, s76, s77, s78 or all")
     v.add_argument("--warmup", type=int, help="bars fetched before --start (0 = data starts at --start)")
     a = ap.parse_args(argv)
     names = list(STRATEGIES) if a.strategy == "all" else a.strategy.split(",")
