@@ -9,67 +9,67 @@
  "coins": {
   "BTC": {
    "account": {
-    "cash": 250.0,
-    "qty": 0.0,
-    "entry_px": 0.0,
-    "entry_ts": null,
-    "in_short": false,
-    "nb": 0,
-    "fees": 0.0,
-    "funding": 0.0,
-    "trade_fees": 0.0,
-    "trade_funding": 0.0
+    "cash": 249.9111140928491,
+    "qty": -0.0053,
+    "entry_px": 46902.41764000001,
+    "entry_ts": 1797652800000,
+    "in_short": true,
+    "nb": 5,
+    "fees": 0.12429140674600002,
+    "funding": -0.03540549959510884,
+    "trade_fees": 0.12429140674600002,
+    "trade_funding": -0.03540549959510884
    },
-   "last_close_ts": 1797552000000,
-   "last_equity": 250.0
+   "last_close_ts": 1797724800000,
+   "last_equity": 249.08069758484913
   },
   "ETH": {
    "account": {
-    "cash": 249.88638376337855,
+    "cash": 249.92535275173262,
     "qty": -0.168,
     "entry_px": 1487.7623879999999,
     "entry_ts": 1797537600000,
     "in_short": true,
-    "nb": 1,
+    "nb": 13,
     "fees": 0.124972040592,
-    "funding": -0.011355803970559642,
+    "funding": -0.05032479232459539,
     "trade_fees": 0.124972040592,
-    "trade_funding": -0.011355803970559642
+    "trade_funding": -0.05032479232459539
    },
-   "last_close_ts": 1797552000000,
-   "last_equity": 258.39766494737853
+   "last_close_ts": 1797724800000,
+   "last_equity": 237.2199139357326
   },
   "SOL": {
    "account": {
-    "cash": 250.0,
-    "qty": 0.0,
-    "entry_px": 0.0,
-    "entry_ts": null,
-    "in_short": false,
-    "nb": 0,
-    "fees": 0.0,
-    "funding": 0.0,
-    "trade_fees": 0.0,
-    "trade_funding": 0.0
+    "cash": 249.9247079605523,
+    "qty": -4.17,
+    "entry_px": 59.798038000000005,
+    "entry_ts": 1797652800000,
+    "in_short": true,
+    "nb": 5,
+    "fees": 0.12467890923000001,
+    "funding": -0.04938686978229134,
+    "trade_fees": 0.12467890923000001,
+    "trade_funding": -0.04938686978229134
    },
-   "last_close_ts": 1797552000000,
-   "last_equity": 250.0
+   "last_close_ts": 1797724800000,
+   "last_equity": 247.9566264205523
   },
   "XRP": {
    "account": {
-    "cash": 249.8995609696,
+    "cash": 250.04049565242187,
     "qty": -320.0,
     "entry_px": 0.78014394,
     "entry_ts": 1797537600000,
     "in_short": true,
-    "nb": 1,
+    "nb": 13,
     "fees": 0.12482303039999999,
-    "funding": -0.024384000000000003,
+    "funding": -0.1653186828218595,
     "trade_fees": 0.12482303039999999,
-    "trade_funding": -0.024384000000000003
+    "trade_funding": -0.1653186828218595
    },
-   "last_close_ts": 1797552000000,
-   "last_equity": 255.7056217696
+   "last_close_ts": 1797724800000,
+   "last_equity": 245.89455645242185
   }
  },
  "daily": [
@@ -84,7 +84,11 @@
   {
    "date": "2026-12-17",
    "equity": 1014.1032867169786
+  },
+  {
+   "date": "2026-12-19",
+   "equity": 980.1517943935559
   }
  ],
- "updated": "2026-12-18T11:43:02Z"
+ "updated": "2026-12-20T11:00:44Z"
 }

@@ -22,7 +22,7 @@
     "trade_fees": 0.0,
     "trade_funding": 0.0
    },
-   "last_close_ts": 1797552000000,
+   "last_close_ts": 1797724800000,
    "last_equity": 250.0
   },
   "ETH": {
@@ -40,7 +40,7 @@
     "trade_fees": 0.0,
     "trade_funding": 0.0
    },
-   "last_close_ts": 1797552000000,
+   "last_close_ts": 1797724800000,
    "last_equity": 250.0
   },
   "SOL": {
@@ -58,7 +58,7 @@
     "trade_fees": 0.0,
     "trade_funding": 0.0
    },
-   "last_close_ts": 1797552000000,
+   "last_close_ts": 1797724800000,
    "last_equity": 250.0
   },
   "XRP": {
@@ -76,7 +76,7 @@
     "trade_fees": 0.0,
     "trade_funding": 0.0
    },
-   "last_close_ts": 1797552000000,
+   "last_close_ts": 1797724800000,
    "last_equity": 250.0
   }
  },
@@ -88,7 +88,11 @@
   {
    "date": "2026-12-17",
    "equity": 1000.0
+  },
+  {
+   "date": "2026-12-19",
+   "equity": 1000.0
   }
  ],
- "updated": "2026-12-18T11:43:18Z"
+ "updated": "2026-12-20T11:01:08Z"
 }
