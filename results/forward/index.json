@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "s78-2026-12-21",
+   "generated": "2026-12-22T10:47:17Z",
+   "through": "2026-12-21",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
+   "id": "s72-2026-12-21",
+   "generated": "2026-12-22T10:46:52Z",
+   "through": "2026-12-21",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
+   "id": "s77-2026-12-21",
+   "generated": "2026-12-22T10:46:28Z",
+   "through": "2026-12-21",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
+   "id": "s76-2026-12-21",
+   "generated": "2026-12-22T10:46:04Z",
+   "through": "2026-12-21",
+   "total_equity": 1000.0,
+   "total_return": 0.0
+  },
+  {
+   "id": "cm6-2026-12-21",
+   "generated": "2026-12-22T10:45:39Z",
+   "through": "2026-12-21",
+   "total_equity": 1028.38602536607,
+   "total_return": 0.028386025366069934
+  },
+  {
    "id": "s78-2026-12-19",
    "generated": "2026-12-20T11:02:21Z",
    "through": "2026-12-19",
